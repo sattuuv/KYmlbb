@@ -8,9 +8,14 @@ import {
   generateDraftSequence,
   simulateDraft,
   DRAFT_FORMATS,
-  DraftState,
 } from "@/lib/engine/draftEngine";
 import { getDraftRecommendations } from "@/lib/engine/aiEngine";
+import { loadHeroes } from "@/lib/data/loadHeroes";
+import {
+  createDraftSession,
+  getDraftSession,
+  updateDraftSession,
+} from "@/lib/draft/sessionStore";
 
 /**
  * POST /api/draft
@@ -26,19 +31,9 @@ import { getDraftRecommendations } from "@/lib/engine/aiEngine";
 export async function POST(request: NextRequest) {
   try {
     const body = await request.json();
-    const { action, format = 'classic', heroId, blueTeamHeroes, redTeamHeroes, state: incomingState } = body;
+    const { action, format = 'classic', heroId, blueTeamHeroes, redTeamHeroes, draftId } = body;
 
-    // Load heroes data
-    let allHeroes;
-    try {
-      const { connectToDatabase } = await import("@/lib/db/mongodb");
-      await connectToDatabase();
-      const Hero = (await import("@/lib/models/Hero")).default;
-      allHeroes = await Hero.find({}).lean();
-    } catch {
-      const heroesData = await import("@/data/heroes.json").then(m => m.default);
-      allHeroes = heroesData as unknown as any[];
-    }
+    const allHeroes = await loadHeroes();
 
     if (!allHeroes || allHeroes.length === 0) {
       return NextResponse.json(
@@ -52,10 +47,12 @@ export async function POST(request: NextRequest) {
         const state = createDraftState(format);
         const sequence = generateDraftSequence(state.config);
         const availableHeroes = getAvailableHeroes(allHeroes, state);
+        const newDraftId = await createDraftSession(state);
         
         return NextResponse.json({
           success: true,
           data: {
+            draftId: newDraftId,
             state,
             sequence,
             availableHeroes: availableHeroes.map(h => ({ id: h.heroId, name: h.name, role: h.role })),
@@ -67,9 +64,9 @@ export async function POST(request: NextRequest) {
 
       case 'pick':
       case 'ban': {
-        if (!incomingState) {
+        if (!draftId || typeof draftId !== 'string') {
           return NextResponse.json(
-            { success: false, error: "Draft state required for pick/ban action" },
+            { success: false, error: "Draft ID required for pick/ban action" },
             { status: 400 }
           );
         }
@@ -81,7 +78,15 @@ export async function POST(request: NextRequest) {
           );
         }
 
-        const result = executeDraftAction(incomingState, heroId, allHeroes);
+        const currentState = await getDraftSession(draftId);
+        if (!currentState) {
+          return NextResponse.json(
+            { success: false, error: "Draft session not found or expired" },
+            { status: 404 }
+          );
+        }
+
+        const result = executeDraftAction(currentState, Number(heroId), allHeroes);
         
         if (result.error) {
           return NextResponse.json(
@@ -91,12 +96,21 @@ export async function POST(request: NextRequest) {
         }
 
         const newState = result.state;
+        const updated = await updateDraftSession(draftId, newState);
+        if (!updated) {
+          return NextResponse.json(
+            { success: false, error: "Failed to persist draft session" },
+            { status: 500 }
+          );
+        }
+
         const sequence = generateDraftSequence(newState.config);
         const availableHeroes = getAvailableHeroes(allHeroes, newState);
 
         return NextResponse.json({
           success: true,
           data: {
+            draftId,
             state: newState,
             sequence,
             availableHeroes: availableHeroes.map(h => ({ id: h.heroId, name: h.name, role: h.role })),
@@ -133,21 +147,29 @@ export async function POST(request: NextRequest) {
       }
 
       case 'recommend': {
-        if (!incomingState) {
+        if (!draftId || typeof draftId !== 'string') {
           return NextResponse.json(
-            { success: false, error: "Draft state required for recommendations" },
+            { success: false, error: "Draft ID required for recommendations" },
             { status: 400 }
           );
         }
 
-        const enemyPicks = allHeroes.filter(h => incomingState.redPicks.includes(h.heroId));
-        const teamPicks = allHeroes.filter(h => incomingState.bluePicks.includes(h.heroId));
-        const bannedHeroesList = allHeroes.filter(h => 
-          incomingState.blueBans.includes(h.heroId) || incomingState.redBans.includes(h.heroId)
-        );
-        const availableHeroesList = getAvailableHeroes(allHeroes, incomingState);
+        const currentState = await getDraftSession(draftId);
+        if (!currentState) {
+          return NextResponse.json(
+            { success: false, error: "Draft session not found or expired" },
+            { status: 404 }
+          );
+        }
 
-        const turn = incomingState.phase === 'ban' ? 'ban' : 'pick';
+        const enemyPicks = allHeroes.filter(h => currentState.redPicks.includes(h.heroId));
+        const teamPicks = allHeroes.filter(h => currentState.bluePicks.includes(h.heroId));
+        const bannedHeroesList = allHeroes.filter(h => 
+          currentState.blueBans.includes(h.heroId) || currentState.redBans.includes(h.heroId)
+        );
+        const availableHeroesList = getAvailableHeroes(allHeroes, currentState);
+
+        const turn = currentState.phase === 'ban' ? 'ban' : 'pick';
         
         // Get AI recommendations (if API key is configured)
         const recommendations = await getDraftRecommendations(
@@ -171,8 +193,8 @@ export async function POST(request: NextRequest) {
           data: {
             aiRecommendations: recommendations,
             basicRecommendations,
-            currentTurn: incomingState.currentTurn,
-            phase: incomingState.phase,
+            currentTurn: currentState.currentTurn,
+            phase: currentState.phase,
           },
         });
       }

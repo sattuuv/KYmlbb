@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 import { analyzeEnemyTeam } from "@/lib/engine/counterEngine";
 import { getEnhancedCounterAnalysis } from "@/lib/engine/aiEngine";
+import { loadHeroes } from "@/lib/data/loadHeroes";
 
 /**
  * POST /api/counter
@@ -55,8 +56,11 @@ export async function POST(request: NextRequest) {
       );
     }
 
-    // Run the counter engine - it handles MongoDB fallback internally
-    const standardResult = await analyzeEnemyTeam(sanitizedHeroes);
+    const allHeroes = await loadHeroes();
+    const standardResult = await analyzeEnemyTeam(sanitizedHeroes, allHeroes);
+    const enemyHeroDetails = sanitizedHeroes
+      .map((name) => allHeroes.find((hero) => hero.name.toLowerCase() === name.toLowerCase()))
+      .filter((hero): hero is NonNullable<typeof hero> => Boolean(hero));
     
     // Try to enhance with AI analysis if Gemini API key is configured
     let enhancedResult = standardResult;
@@ -65,7 +69,7 @@ export async function POST(request: NextRequest) {
     
     try {
       const enhanced = await getEnhancedCounterAnalysis(
-        standardResult.enemyTeam as any[],
+        enemyHeroDetails,
         standardResult.heroCounters,
         standardResult.sameRoleCounters,
         standardResult.itemRecommendations

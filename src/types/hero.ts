@@ -122,6 +122,7 @@ export interface DraftStep {
 }
 
 export interface DraftResponse {
+  draftId?: string;
   state: DraftState;
   sequence: DraftStep[];
   availableHeroes?: Array<{ id: number; name: string; role: string }>;
@@ -170,7 +171,16 @@ export interface FrontendCounterResult {
     isAiEnhanced?: boolean;
     analysisType?: string;
   };
-  aiAnalysis?: any;
+  aiAnalysis?: {
+    overallConfidence?: number;
+    teamStrategy?: {
+      earlyGame?: string;
+      midGame?: string;
+      lateGame?: string;
+      teamfightApproach?: string;
+      objectiveControl?: string;
+    };
+  } | null;
 }
 
 export interface FrontendHeroesResult {

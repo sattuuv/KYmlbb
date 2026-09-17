@@ -13,7 +13,14 @@ export async function POST(request: NextRequest) {
   const apiKey = request.headers.get("x-api-key");
   const expectedKey = process.env.SEED_API_KEY;
 
-  if (expectedKey && apiKey !== expectedKey) {
+  if (!expectedKey) {
+    return NextResponse.json(
+      { success: false, error: "Seed API is disabled: SEED_API_KEY is not configured" },
+      { status: 503 }
+    );
+  }
+
+  if (apiKey !== expectedKey) {
     return NextResponse.json(
       { success: false, error: "Unauthorized: invalid API key" },
       { status: 401 }
@@ -44,8 +51,11 @@ export async function POST(request: NextRequest) {
  * Returns the status of seeded data.
  */
 export async function GET() {
+  const isConfigured = Boolean(process.env.SEED_API_KEY);
+
   return NextResponse.json({
     message: "MLBB Counter Pro - Seed API",
+    enabled: isConfigured,
     usage: {
       method: "POST",
       headers: { "x-api-key": "<SEED_API_KEY>" },

@@ -85,6 +85,17 @@ export interface AIAnalysisResponse {
   alternativeStrategies?: string[];
 }
 
+interface DraftRecommendationPayload {
+  recommendations?: Array<{
+    heroName?: string;
+    priority?: number;
+    confidence?: number;
+    reasoning?: string;
+    synergyWithTeam?: string[];
+    role?: string;
+  }>;
+}
+
 // ---------------------------------------------------------------------------
 // Gemini API Configuration
 // ---------------------------------------------------------------------------
@@ -181,6 +192,164 @@ Provide your analysis now.`;
   return prompt;
 }
 
+function extractJsonPayload(textResponse: string): string | null {
+  let jsonStr = textResponse.trim();
+  if (jsonStr.includes("```json")) {
+    jsonStr = jsonStr.split("```json")[1].split("```")[0].trim();
+  } else if (jsonStr.includes("```")) {
+    jsonStr = jsonStr.split("```")[1].split("```")[0].trim();
+  }
+
+  return jsonStr || null;
+}
+
+function normalizeAIAnalysis(payload: unknown): AIAnalysisResponse | null {
+  if (!payload || typeof payload !== "object") {
+    return null;
+  }
+
+  const raw = payload as Partial<AIAnalysisResponse>;
+  const recommendedHeroes = Array.isArray(raw.counterAnalysis?.recommendedHeroes)
+    ? raw.counterAnalysis.recommendedHeroes
+        .filter((hero) => hero && typeof hero.name === "string" && typeof hero.role === "string")
+        .map((hero) => ({
+          name: hero.name,
+          role: hero.role,
+          confidence: Number(hero.confidence ?? 0),
+          reasons: Array.isArray(hero.reasons) ? hero.reasons.map(String) : [],
+          matchupScore: Number(hero.matchupScore ?? 0),
+        }))
+    : [];
+
+  const laneMatchups = Array.isArray(raw.counterAnalysis?.laneMatchups)
+    ? raw.counterAnalysis.laneMatchups
+        .filter(
+          (matchup) =>
+            matchup &&
+            typeof matchup.lane === "string" &&
+            typeof matchup.recommendedHero === "string"
+        )
+        .map((matchup) => ({
+          lane: matchup.lane,
+          recommendedHero: matchup.recommendedHero,
+          reasoning: String(matchup.reasoning ?? ""),
+          advantage: Number(matchup.advantage ?? 0),
+        }))
+    : [];
+
+  const items = Array.isArray(raw.buildRecommendations?.items)
+    ? raw.buildRecommendations.items
+        .filter((item) => item && typeof item.name === "string")
+        .map((item) => ({
+          name: item.name,
+          priority:
+            item.priority === "core" || item.priority === "situational" || item.priority === "luxury"
+              ? item.priority
+              : "situational",
+          timing:
+            item.timing === "early" || item.timing === "mid" || item.timing === "late"
+              ? item.timing
+              : "mid",
+          reasoning: String(item.reasoning ?? ""),
+          against: Array.isArray(item.against) ? item.against.map(String) : [],
+        }))
+    : [];
+
+  if (recommendedHeroes.length === 0 && items.length === 0) {
+    return null;
+  }
+
+  return {
+    counterAnalysis: {
+      recommendedHeroes,
+      laneMatchups,
+    },
+    buildRecommendations: {
+      items,
+      emblemRecommendation: raw.buildRecommendations?.emblemRecommendation,
+      spellRecommendation: raw.buildRecommendations?.spellRecommendation,
+    },
+    teamStrategy: {
+      earlyGame: String(raw.teamStrategy?.earlyGame ?? ""),
+      midGame: String(raw.teamStrategy?.midGame ?? ""),
+      lateGame: String(raw.teamStrategy?.lateGame ?? ""),
+      teamfightApproach: String(raw.teamStrategy?.teamfightApproach ?? ""),
+      objectiveControl: String(raw.teamStrategy?.objectiveControl ?? ""),
+    },
+    overallConfidence: Number(raw.overallConfidence ?? 0),
+    alternativeStrategies: Array.isArray(raw.alternativeStrategies)
+      ? raw.alternativeStrategies.map(String)
+      : [],
+  };
+}
+
+function normalizeDraftRecommendations(
+  payload: unknown,
+  availableHeroes: IHero[],
+  turn: "ban" | "pick"
+): DraftAIRecommendation | null {
+  if (!payload || typeof payload !== "object") {
+    return null;
+  }
+
+  const parsed = payload as DraftRecommendationPayload;
+  const recommendations = Array.isArray(parsed.recommendations) ? parsed.recommendations : [];
+  const normalized = recommendations
+    .filter((recommendation) => recommendation && typeof recommendation.heroName === "string")
+    .map((recommendation, index) => {
+      const hero = availableHeroes.find(
+        (availableHero) =>
+          availableHero.name.toLowerCase() === recommendation.heroName!.toLowerCase()
+      );
+
+      return {
+        heroName: hero?.name || recommendation.heroName!,
+        priority:
+          typeof recommendation.priority === "number" && Number.isFinite(recommendation.priority)
+            ? recommendation.priority
+            : index + 1,
+        confidence:
+          typeof recommendation.confidence === "number" && Number.isFinite(recommendation.confidence)
+            ? recommendation.confidence
+            : 0.7,
+        reasoning: String(recommendation.reasoning ?? "AI recommendation"),
+        role: hero?.role || recommendation.role || "Unknown",
+        synergyWithTeam: Array.isArray(recommendation.synergyWithTeam)
+          ? recommendation.synergyWithTeam.map(String)
+          : [],
+      };
+    })
+    .slice(0, 3);
+
+  if (normalized.length === 0) {
+    return null;
+  }
+
+  if (turn === "ban") {
+    return {
+      banRecommendations: normalized.map(({ heroName, priority, reasoning }) => ({
+        heroName,
+        priority,
+        reasoning,
+      })),
+      pickRecommendations: [],
+    };
+  }
+
+  return {
+    banRecommendations: [],
+    pickRecommendations: normalized.map(
+      ({ heroName, role, confidence, reasoning, synergyWithTeam }) => ({
+        heroName,
+        role,
+        confidence,
+        reasoning,
+        synergyWithTeam,
+      })
+    ),
+  };
+}
+
 // ---------------------------------------------------------------------------
 // API Functions
 // ---------------------------------------------------------------------------
@@ -230,15 +399,12 @@ export async function analyzeWithGemini(request: AIAnalysisRequest): Promise<AIA
       return null;
     }
 
-    // Parse JSON from response (handle markdown code blocks)
-    let jsonStr = textResponse;
-    if (jsonStr.includes('```json')) {
-      jsonStr = jsonStr.split('```json')[1].split('```')[0].trim();
-    } else if (jsonStr.includes('```')) {
-      jsonStr = jsonStr.split('```')[1].split('```')[0].trim();
+    const jsonStr = extractJsonPayload(textResponse);
+    if (!jsonStr) {
+      return null;
     }
 
-    const analysis: AIAnalysisResponse = JSON.parse(jsonStr);
+    const analysis = normalizeAIAnalysis(JSON.parse(jsonStr));
     return analysis;
 
   } catch (error) {
@@ -417,36 +583,12 @@ Respond with JSON:
     const textResponse = data.candidates?.[0]?.content?.parts?.[0]?.text;
     if (!textResponse) return null;
 
-    let jsonStr = textResponse;
-    if (jsonStr.includes('```json')) {
-      jsonStr = jsonStr.split('```json')[1].split('```')[0].trim();
-    } else if (jsonStr.includes('```')) {
-      jsonStr = jsonStr.split('```')[1].split('```')[0].trim();
+    const jsonStr = extractJsonPayload(textResponse);
+    if (!jsonStr) {
+      return null;
     }
 
-    const parsed = JSON.parse(jsonStr);
-    
-    if (turn === 'ban') {
-      return {
-        banRecommendations: parsed.recommendations.map((r: any) => ({
-          heroName: r.heroName,
-          priority: r.priority,
-          reasoning: r.reasoning,
-        })),
-        pickRecommendations: [],
-      };
-    } else {
-      return {
-        banRecommendations: [],
-        pickRecommendations: parsed.recommendations.map((r: any) => ({
-          heroName: r.heroName,
-          role: r.role || 'Unknown',
-          confidence: r.confidence,
-          reasoning: r.reasoning,
-          synergyWithTeam: r.synergyWithTeam || [],
-        })),
-      };
-    }
+    return normalizeDraftRecommendations(JSON.parse(jsonStr), availableHeroes, turn);
   } catch (error) {
     console.error('Error getting draft recommendations:', error);
     return null;

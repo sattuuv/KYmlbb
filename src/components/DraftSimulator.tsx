@@ -1,12 +1,10 @@
 'use client'
 
 import { useEffect, useState } from 'react'
-import { Hero, DraftState, DraftResponse, DraftRecommendation } from '@/types/hero'
-import { getRoleColor, getRoleColorHex } from '@/lib/utils'
+import { Hero, DraftState, DraftRecommendation } from '@/types/hero'
+import { getRoleColorHex } from '@/lib/utils'
 import { 
-  Sword, Shield, Users, Brain, RefreshCw, Play, 
-  ChevronRight, Trophy, XCircle, CheckCircle, Sparkles,
-  AlertTriangle, Info
+  Sword, Brain, RefreshCw, Trophy, XCircle
 } from 'lucide-react'
 
 interface DraftSimulatorProps {
@@ -14,6 +12,7 @@ interface DraftSimulatorProps {
 }
 
 export default function DraftSimulator({ allHeroes }: DraftSimulatorProps) {
+  const [draftId, setDraftId] = useState<string | null>(null)
   const [draftState, setDraftState] = useState<DraftState | null>(null)
   const [availableHeroes, setAvailableHeroes] = useState<Array<{ id: number; name: string; role: string }>>([])
   const [blueTeam, setBlueTeam] = useState<Array<{ id: number; name: string; role: string }>>([])
@@ -43,6 +42,7 @@ export default function DraftSimulator({ allHeroes }: DraftSimulatorProps) {
       if (!response.ok) throw new Error('Failed to create draft')
 
       const result = await response.json()
+      setDraftId(result.data.draftId || null)
       setDraftState(result.data.state)
       setAvailableHeroes(result.data.availableHeroes || [])
       setBlueTeam([])
@@ -59,7 +59,7 @@ export default function DraftSimulator({ allHeroes }: DraftSimulatorProps) {
 
   // Handle pick/ban action
   const handleAction = async (heroId: number) => {
-    if (!draftState) return
+    if (!draftState || !draftId) return
 
     setLoading(true)
     setError(null)
@@ -69,7 +69,7 @@ export default function DraftSimulator({ allHeroes }: DraftSimulatorProps) {
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
           action: draftState.phase,
-          state: draftState,
+          draftId,
           heroId,
         }),
       })
@@ -77,6 +77,7 @@ export default function DraftSimulator({ allHeroes }: DraftSimulatorProps) {
       if (!response.ok) throw new Error('Action failed')
 
       const result = await response.json()
+      setDraftId(result.data.draftId || draftId)
       setDraftState(result.data.state)
       setAvailableHeroes(result.data.availableHeroes || [])
       setCurrentStep(result.data.currentStep)
@@ -94,7 +95,7 @@ export default function DraftSimulator({ allHeroes }: DraftSimulatorProps) {
 
       // Get recommendations for next turn
       if (!result.data.state.isComplete) {
-        getRecommendations(result.data.state)
+        getRecommendations(result.data.draftId || draftId)
       }
     } catch (err: any) {
       setError(err.message)
@@ -104,23 +105,21 @@ export default function DraftSimulator({ allHeroes }: DraftSimulatorProps) {
   }
 
   // Get draft recommendations
-  const getRecommendations = async (state: DraftState) => {
+  const getRecommendations = async (currentDraftId: string) => {
     try {
       const response = await fetch('/api/draft', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
           action: 'recommend',
-          state: state,
+          draftId: currentDraftId,
         }),
       })
 
       if (!response.ok) return
 
       const result = await response.json()
-      if (result.data.basicRecommendations) {
-        setRecommendations(result.data.basicRecommendations)
-      }
+      setRecommendations(result.data.aiRecommendations || result.data.basicRecommendations || null)
     } catch (err) {
       console.error('Failed to get recommendations:', err)
     }
@@ -140,6 +139,7 @@ export default function DraftSimulator({ allHeroes }: DraftSimulatorProps) {
       if (!response.ok) throw new Error('Simulation failed')
 
       const result = await response.json()
+      setDraftId(null)
       setDraftState(result.data.state)
       setBlueTeam(result.data.blueTeam || [])
       setRedTeam(result.data.redTeam || [])
@@ -396,7 +396,12 @@ export default function DraftSimulator({ allHeroes }: DraftSimulatorProps) {
         <div className="mb-4 p-3 bg-gaming-accent/5 border border-gaming-accent/20 rounded-lg">
           <div className="flex items-center gap-2 mb-2">
             <Brain className="w-4 h-4 text-gaming-accent" />
-            <span className="text-xs font-semibold text-gaming-accent">AI Recommendations</span>
+            <span className="text-xs font-semibold text-gaming-accent">
+              {recommendations.pickRecommendations.some((rec) => rec.confidence) ||
+              recommendations.banRecommendations.some((rec) => rec.priority)
+                ? 'Draft Recommendations'
+                : 'Recommendations'}
+            </span>
           </div>
           <div className="space-y-1">
             {(isBanPhase ? recommendations.banRecommendations : recommendations.pickRecommendations)
