@@ -130,3 +130,12 @@ This project is licensed under the MIT License.
 ---
 
 Built with ❤️ for the Mobile Legends community
+
+## Cloudflare deploy (kymlbb.karyonailabs.org)
+- Build command: `npx opennextjs-cloudflare build`
+- Deploy command: `npx wrangler deploy`
+- Worker secrets (dashboard, never commit): `GROQ_API_KEY` (primary AI), `OPENROUTER_API_KEY` (fallback)
+- Custom domain: `kymlbb.karyonailabs.org`
+- Hero/item data: static JSON in `src/data/`, refreshed daily 12:00 UTC by
+  `.github/workflows/daily-sync.yml` (scraper validates before overwriting;
+  junk data never replaces good data). No database needed.

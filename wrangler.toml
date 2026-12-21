@@ -1,0 +1,14 @@
+name = "kymlbb"
+main = ".open-next/worker.js"
+compatibility_date = "2025-03-25"
+compatibility_flags = ["nodejs_compat", "global_fetch_strictly_public"]
+
+[assets]
+directory = ".open-next/assets"
+binding = "ASSETS"
+
+# Secrets (set in Cloudflare dashboard / wrangler secret put, never commit):
+#   GROQ_API_KEY        (primary AI)
+#   OPENROUTER_API_KEY  (fallback AI)
+[vars]
+NEXT_PUBLIC_APP_URL = "https://kymlbb.karyonailabs.org"

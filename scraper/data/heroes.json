@@ -1,114 +1,322 @@
 [
   {
     "heroId": 1,
-    "name": "History",
-    "title": "",
-    "role": "Fighter",
-    "damageType": "physical",
-    "playStyle": "sustain",
-    "mobility": "medium",
-    "crowdControl": "soft",
-    "range": "melee",
-    "survivability": "medium",
-    "powerSpike": "mid",
-    "tags": [],
-    "imageUrl": "",
-    "stats": {
-      "hp": 2500,
-      "physicalAttack": 0,
-      "magicPower": 0,
-      "physicalDef": 0,
-      "magicDef": 0
-    },
-    "skills": [],
-    "updatedAt": "2026-05-31T06:24:04.631223+00:00"
-  },
-  {
-    "heroId": 2,
-    "name": "Purge",
-    "title": "",
-    "role": "Fighter",
-    "damageType": "physical",
-    "playStyle": "sustain",
-    "mobility": "medium",
-    "crowdControl": "soft",
-    "range": "melee",
-    "survivability": "medium",
-    "powerSpike": "mid",
-    "tags": [],
-    "imageUrl": "",
-    "stats": {
-      "hp": 2500,
-      "physicalAttack": 0,
-      "magicPower": 0,
-      "physicalDef": 0,
-      "magicDef": 0
-    },
-    "skills": [],
-    "updatedAt": "2026-05-31T06:24:07.839335+00:00"
-  },
-  {
-    "heroId": 3,
-    "name": "Official Server",
-    "title": "",
-    "role": "Fighter",
-    "damageType": "physical",
-    "playStyle": "sustain",
-    "mobility": "medium",
-    "crowdControl": "soft",
-    "range": "melee",
-    "survivability": "medium",
-    "powerSpike": "mid",
-    "tags": [],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/8/8c/Hero011-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145035",
-    "stats": {
-      "hp": 2500,
-      "physicalAttack": 0,
-      "magicPower": 0,
-      "physicalDef": 0,
-      "magicDef": 0
-    },
-    "skills": [],
-    "updatedAt": "2026-05-31T06:24:11.420921+00:00"
-  },
-  {
-    "heroId": 4,
-    "name": "Advanced Server",
-    "title": "",
-    "role": "Fighter",
-    "damageType": "physical",
-    "playStyle": "sustain",
-    "mobility": "medium",
-    "crowdControl": "soft",
-    "range": "melee",
-    "survivability": "medium",
-    "powerSpike": "mid",
-    "tags": [],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/8/8c/Hero011-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145035",
-    "stats": {
-      "hp": 2500,
-      "physicalAttack": 0,
-      "magicPower": 0,
-      "physicalDef": 0,
-      "magicDef": 0
-    },
-    "skills": [],
-    "updatedAt": "2026-05-31T06:24:15.411757+00:00"
-  },
-  {
-    "heroId": 5,
-    "name": "Marksman",
-    "title": "",
+    "name": "Miya",
+    "title": "the Moonlight Archer",
     "role": "Marksman",
     "damageType": "physical",
     "playStyle": "poke",
+    "mobility": "medium",
+    "crowdControl": "none",
+    "range": "ranged",
+    "survivability": "low",
+    "powerSpike": "late",
+    "tags": [
+      "finisher",
+      "damage"
+    ],
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/8/8c/Hero011-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145035",
+    "stats": {
+      "hp": 2500,
+      "physicalAttack": 0,
+      "magicPower": 0,
+      "physicalDef": 0,
+      "magicDef": 0
+    },
+    "skills": [],
+    "updatedAt": "2026-12-21T18:44:29.067244+00:00"
+  },
+  {
+    "heroId": 2,
+    "name": "Balmond",
+    "title": "the Bloody Beast",
+    "role": "Fighter",
+    "damageType": "physical",
+    "playStyle": "sustain",
+    "mobility": "medium",
+    "crowdControl": "soft",
+    "range": "melee",
+    "survivability": "medium",
+    "powerSpike": "mid",
+    "tags": [
+      "damage",
+      "regen",
+      "true_damage",
+      "anti_heal"
+    ],
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/9/93/Hero021-icon.png/revision/latest/scale-to-width-down/50?cb=20251110110542",
+    "stats": {
+      "hp": 2500,
+      "physicalAttack": 0,
+      "magicPower": 0,
+      "physicalDef": 0,
+      "magicDef": 0
+    },
+    "skills": [],
+    "updatedAt": "2026-12-21T18:44:29.550983+00:00"
+  },
+  {
+    "heroId": 3,
+    "name": "Saber",
+    "title": "the Wandering Sword",
+    "role": "Assassin",
+    "damageType": "physical",
+    "playStyle": "burst",
+    "mobility": "medium",
+    "crowdControl": "hard",
+    "range": "melee",
+    "survivability": "low",
+    "powerSpike": "early",
+    "tags": [
+      "charge",
+      "finisher"
+    ],
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/8/87/Hero031-icon.png/revision/latest/scale-to-width-down/50?cb=20250406000724",
+    "stats": {
+      "hp": 2500,
+      "physicalAttack": 0,
+      "magicPower": 0,
+      "physicalDef": 0,
+      "magicDef": 0
+    },
+    "skills": [],
+    "updatedAt": "2026-12-21T18:44:30.040372+00:00"
+  },
+  {
+    "heroId": 4,
+    "name": "Alice",
+    "title": "the Queen of Blood",
+    "role": "Tank",
+    "damageType": "physical",
+    "playStyle": "burst",
+    "mobility": "medium",
+    "crowdControl": "soft",
+    "range": "melee",
+    "survivability": "medium",
+    "powerSpike": "mid",
+    "tags": [
+      "charge",
+      "regen"
+    ],
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/f/fd/Hero041-icon.png/revision/latest/scale-to-width-down/50?cb=20250917073910",
+    "stats": {
+      "hp": 2500,
+      "physicalAttack": 0,
+      "magicPower": 0,
+      "physicalDef": 0,
+      "magicDef": 0
+    },
+    "skills": [],
+    "updatedAt": "2026-12-21T18:44:30.651521+00:00"
+  },
+  {
+    "heroId": 5,
+    "name": "Nana",
+    "title": "the Sweet Leonin",
+    "role": "Mage",
+    "damageType": "magic",
+    "playStyle": "poke",
     "mobility": "low",
+    "crowdControl": "hard",
+    "range": "ranged",
+    "survivability": "low",
+    "powerSpike": "mid",
+    "tags": [
+      "poke",
+      "burst",
+      "summon"
+    ],
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/c/c3/Hero051-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145100",
+    "stats": {
+      "hp": 2500,
+      "physicalAttack": 0,
+      "magicPower": 0,
+      "physicalDef": 0,
+      "magicDef": 0
+    },
+    "skills": [],
+    "updatedAt": "2026-12-21T18:44:31.264482+00:00"
+  },
+  {
+    "heroId": 6,
+    "name": "Tigreal",
+    "title": "the Warrior of Dawn",
+    "role": "Tank",
+    "damageType": "physical",
+    "playStyle": "sustain",
+    "mobility": "medium",
+    "crowdControl": "hard",
+    "range": "melee",
+    "survivability": "medium",
+    "powerSpike": "mid",
+    "tags": [
+      "crowd control"
+    ],
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/f/f2/Hero061-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145106",
+    "stats": {
+      "hp": 2500,
+      "physicalAttack": 0,
+      "magicPower": 0,
+      "physicalDef": 0,
+      "magicDef": 0
+    },
+    "skills": [],
+    "updatedAt": "2026-12-21T18:44:32.046541+00:00"
+  },
+  {
+    "heroId": 7,
+    "name": "Alucard",
+    "title": "the Demon Hunter",
+    "role": "Fighter",
+    "damageType": "physical",
+    "playStyle": "sustain",
+    "mobility": "medium",
+    "crowdControl": "soft",
+    "range": "melee",
+    "survivability": "medium",
+    "powerSpike": "early",
+    "tags": [
+      "chase",
+      "damage"
+    ],
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/c/c7/Hero071-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145111",
+    "stats": {
+      "hp": 2500,
+      "physicalAttack": 0,
+      "magicPower": 0,
+      "physicalDef": 0,
+      "magicDef": 0
+    },
+    "skills": [],
+    "updatedAt": "2026-12-21T18:44:32.644271+00:00"
+  },
+  {
+    "heroId": 8,
+    "name": "Karina",
+    "title": "the Shadow Blade",
+    "role": "Assassin",
+    "damageType": "physical",
+    "playStyle": "burst",
+    "mobility": "high",
+    "crowdControl": "none",
+    "range": "melee",
+    "survivability": "low",
+    "powerSpike": "mid",
+    "tags": [
+      "finisher",
+      "magic damage",
+      "stealth"
+    ],
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/8/8a/Hero081-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145117",
+    "stats": {
+      "hp": 2500,
+      "physicalAttack": 0,
+      "magicPower": 0,
+      "physicalDef": 0,
+      "magicDef": 0
+    },
+    "skills": [],
+    "updatedAt": "2026-12-21T18:44:33.362030+00:00"
+  },
+  {
+    "heroId": 9,
+    "name": "Akai",
+    "title": "the Panda Warrior",
+    "role": "Tank",
+    "damageType": "physical",
+    "playStyle": "sustain",
+    "mobility": "medium",
+    "crowdControl": "hard",
+    "range": "melee",
+    "survivability": "medium",
+    "powerSpike": "mid",
+    "tags": [
+      "guard",
+      "crowd control",
+      "anti_heal"
+    ],
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/b/be/Hero091-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145133",
+    "stats": {
+      "hp": 2500,
+      "physicalAttack": 0,
+      "magicPower": 0,
+      "physicalDef": 0,
+      "magicDef": 0
+    },
+    "skills": [],
+    "updatedAt": "2026-12-21T18:44:33.962391+00:00"
+  },
+  {
+    "heroId": 10,
+    "name": "Franco",
+    "title": "the Frozen Warrior",
+    "role": "Tank",
+    "damageType": "physical",
+    "playStyle": "sustain",
+    "mobility": "medium",
+    "crowdControl": "hard",
+    "range": "melee",
+    "survivability": "medium",
+    "powerSpike": "mid",
+    "tags": [
+      "initiator",
+      "control"
+    ],
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/2/25/Hero101-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145139",
+    "stats": {
+      "hp": 2500,
+      "physicalAttack": 0,
+      "magicPower": 0,
+      "physicalDef": 0,
+      "magicDef": 0
+    },
+    "skills": [],
+    "updatedAt": "2026-12-21T18:44:34.433880+00:00"
+  },
+  {
+    "heroId": 11,
+    "name": "Bane",
+    "title": "the Frozen King",
+    "role": "Fighter",
+    "damageType": "physical",
+    "playStyle": "sustain",
+    "mobility": "medium",
+    "crowdControl": "soft",
+    "range": "melee",
+    "survivability": "medium",
+    "powerSpike": "mid",
+    "tags": [
+      "push",
+      "burst"
+    ],
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/e/e7/Hero111-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145146",
+    "stats": {
+      "hp": 2500,
+      "physicalAttack": 0,
+      "magicPower": 0,
+      "physicalDef": 0,
+      "magicDef": 0
+    },
+    "skills": [],
+    "updatedAt": "2026-12-21T18:44:34.998300+00:00"
+  },
+  {
+    "heroId": 12,
+    "name": "Bruno",
+    "title": "the  Protector",
+    "role": "Marksman",
+    "damageType": "physical",
+    "playStyle": "poke",
+    "mobility": "medium",
     "crowdControl": "none",
     "range": "ranged",
     "survivability": "low",
     "powerSpike": "mid",
-    "tags": [],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/8/8c/Hero011-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145035",
+    "tags": [
+      "finisher",
+      "burst"
+    ],
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/f/f9/Hero121-icon.png/revision/latest/scale-to-width-down/50?cb=20260916132625",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -117,22 +325,25 @@
       "magicDef": 0
     },
     "skills": [],
-    "updatedAt": "2026-05-31T06:24:19.752503+00:00"
+    "updatedAt": "2026-12-21T18:44:35.545523+00:00"
   },
   {
-    "heroId": 6,
-    "name": "Finisher",
-    "title": "",
-    "role": "Fighter",
+    "heroId": 13,
+    "name": "Clint",
+    "title": "the West Justice",
+    "role": "Marksman",
     "damageType": "physical",
-    "playStyle": "sustain",
+    "playStyle": "poke",
     "mobility": "medium",
-    "crowdControl": "soft",
-    "range": "melee",
-    "survivability": "medium",
+    "crowdControl": "hard",
+    "range": "ranged",
+    "survivability": "low",
     "powerSpike": "mid",
-    "tags": [],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/8/8c/Hero011-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145035",
+    "tags": [
+      "finisher",
+      "burst"
+    ],
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/7/73/Hero131-icon.png/revision/latest/scale-to-width-down/50?cb=20260918135606",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -141,12 +352,41 @@
       "magicDef": 0
     },
     "skills": [],
-    "updatedAt": "2026-05-31T06:24:25.824678+00:00"
+    "updatedAt": "2026-12-21T18:44:35.990391+00:00"
   },
   {
-    "heroId": 7,
-    "name": "Damage",
-    "title": "",
+    "heroId": 14,
+    "name": "Rafaela",
+    "title": "the Wings of Holiness",
+    "role": "Support",
+    "damageType": "physical",
+    "playStyle": "poke",
+    "mobility": "low",
+    "crowdControl": "soft",
+    "range": "ranged",
+    "survivability": "low",
+    "powerSpike": "late",
+    "tags": [
+      "regen",
+      "guard",
+      "heal",
+      "shield"
+    ],
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/5/5e/Hero141-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145203",
+    "stats": {
+      "hp": 2500,
+      "physicalAttack": 0,
+      "magicPower": 0,
+      "physicalDef": 0,
+      "magicDef": 0
+    },
+    "skills": [],
+    "updatedAt": "2026-12-21T18:44:36.532027+00:00"
+  },
+  {
+    "heroId": 15,
+    "name": "Eudora",
+    "title": "the Lightning Weaver",
     "role": "Mage",
     "damageType": "magic",
     "playStyle": "burst",
@@ -155,8 +395,11 @@
     "range": "ranged",
     "survivability": "low",
     "powerSpike": "mid",
-    "tags": [],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/8/8c/Hero011-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145035",
+    "tags": [
+      "control",
+      "burst"
+    ],
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/2/2a/Hero151-icon.png/revision/latest/scale-to-width-down/50?cb=20260129103003",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -165,12 +408,12 @@
       "magicDef": 0
     },
     "skills": [],
-    "updatedAt": "2026-05-31T06:24:29.453299+00:00"
+    "updatedAt": "2026-12-21T18:44:37.089536+00:00"
   },
   {
-    "heroId": 8,
-    "name": "Gold Lane",
-    "title": "",
+    "heroId": 16,
+    "name": "Zilong",
+    "title": "the Spear of Dragon",
     "role": "Fighter",
     "damageType": "physical",
     "playStyle": "sustain",
@@ -178,9 +421,12 @@
     "crowdControl": "soft",
     "range": "melee",
     "survivability": "medium",
-    "powerSpike": "mid",
-    "tags": [],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/8/8c/Hero011-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145035",
+    "powerSpike": "late",
+    "tags": [
+      "chase",
+      "damage"
+    ],
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/5/5f/Hero161-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145216",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -189,166 +435,25 @@
       "magicDef": 0
     },
     "skills": [],
-    "updatedAt": "2026-05-31T06:24:36.267957+00:00"
+    "updatedAt": "2026-12-21T18:44:37.679839+00:00"
   },
   {
-    "heroId": 9,
-    "name": "Azrya Woodlands",
-    "title": "",
-    "role": "Fighter",
-    "damageType": "physical",
-    "playStyle": "sustain",
-    "mobility": "medium",
-    "crowdControl": "soft",
-    "range": "melee",
-    "survivability": "medium",
-    "powerSpike": "mid",
-    "tags": [],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/8/8c/Hero011-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145035",
-    "stats": {
-      "hp": 2500,
-      "physicalAttack": 0,
-      "magicPower": 0,
-      "physicalDef": 0,
-      "magicDef": 0
-    },
-    "skills": [],
-    "updatedAt": "2026-05-31T06:24:40.243185+00:00"
-  },
-  {
-    "heroId": 10,
-    "name": "Fighter",
-    "title": "",
-    "role": "Fighter",
-    "damageType": "physical",
-    "playStyle": "sustain",
-    "mobility": "medium",
-    "crowdControl": "soft",
-    "range": "melee",
-    "survivability": "medium",
-    "powerSpike": "mid",
-    "tags": [],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/8/8c/Hero011-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145035",
-    "stats": {
-      "hp": 2500,
-      "physicalAttack": 0,
-      "magicPower": 0,
-      "physicalDef": 0,
-      "magicDef": 0
-    },
-    "skills": [],
-    "updatedAt": "2026-05-31T06:24:44.672142+00:00"
-  },
-  {
-    "heroId": 11,
-    "name": "Regen",
-    "title": "",
-    "role": "Fighter",
-    "damageType": "physical",
-    "playStyle": "sustain",
-    "mobility": "medium",
-    "crowdControl": "none",
-    "range": "melee",
-    "survivability": "medium",
-    "powerSpike": "mid",
-    "tags": [],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/8/8c/Hero011-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145035",
-    "stats": {
-      "hp": 2500,
-      "physicalAttack": 100,
-      "magicPower": 0,
-      "physicalDef": 15,
-      "magicDef": 10
-    },
-    "skills": [],
-    "updatedAt": "2026-05-31T06:24:56.498679+00:00"
-  },
-  {
-    "heroId": 12,
-    "name": "Jungle",
-    "title": "",
-    "role": "Fighter",
-    "damageType": "physical",
-    "playStyle": "sustain",
-    "mobility": "medium",
-    "crowdControl": "soft",
-    "range": "melee",
-    "survivability": "medium",
-    "powerSpike": "mid",
-    "tags": [],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/8/8c/Hero011-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145035",
-    "stats": {
-      "hp": 2500,
-      "physicalAttack": 0,
-      "magicPower": 0,
-      "physicalDef": 0,
-      "magicDef": 0
-    },
-    "skills": [],
-    "updatedAt": "2026-05-31T06:25:00.118132+00:00"
-  },
-  {
-    "heroId": 13,
-    "name": "EXP Lane",
-    "title": "",
-    "role": "Fighter",
-    "damageType": "physical",
-    "playStyle": "sustain",
-    "mobility": "medium",
-    "crowdControl": "soft",
-    "range": "melee",
-    "survivability": "medium",
-    "powerSpike": "mid",
-    "tags": [],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/8/8c/Hero011-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145035",
-    "stats": {
-      "hp": 2500,
-      "physicalAttack": 0,
-      "magicPower": 0,
-      "physicalDef": 0,
-      "magicDef": 0
-    },
-    "skills": [],
-    "updatedAt": "2026-05-31T06:25:07.558176+00:00"
-  },
-  {
-    "heroId": 14,
-    "name": "The Barren Lands",
-    "title": "",
-    "role": "Fighter",
-    "damageType": "physical",
-    "playStyle": "sustain",
-    "mobility": "medium",
-    "crowdControl": "soft",
-    "range": "melee",
-    "survivability": "medium",
-    "powerSpike": "mid",
-    "tags": [],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/8/8c/Hero011-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145035",
-    "stats": {
-      "hp": 2500,
-      "physicalAttack": 0,
-      "magicPower": 0,
-      "physicalDef": 0,
-      "magicDef": 0
-    },
-    "skills": [],
-    "updatedAt": "2026-05-31T06:25:11.981750+00:00"
-  },
-  {
-    "heroId": 15,
-    "name": "Assassin",
-    "title": "",
+    "heroId": 17,
+    "name": "Fanny",
+    "title": "the Blade Dancer",
     "role": "Assassin",
     "damageType": "physical",
     "playStyle": "burst",
-    "mobility": "medium",
+    "mobility": "high",
     "crowdControl": "none",
     "range": "melee",
     "survivability": "low",
     "powerSpike": "mid",
-    "tags": [],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/8/8c/Hero011-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145035",
+    "tags": [
+      "chase",
+      "finisher"
+    ],
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/7/78/Hero171-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145223",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -357,70 +462,25 @@
       "magicDef": 0
     },
     "skills": [],
-    "updatedAt": "2026-05-31T06:25:17.152470+00:00"
-  },
-  {
-    "heroId": 16,
-    "name": "Charge",
-    "title": "",
-    "role": "Fighter",
-    "damageType": "physical",
-    "playStyle": "sustain",
-    "mobility": "medium",
-    "crowdControl": "soft",
-    "range": "melee",
-    "survivability": "medium",
-    "powerSpike": "mid",
-    "tags": [],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/8/8c/Hero011-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145035",
-    "stats": {
-      "hp": 2500,
-      "physicalAttack": 0,
-      "magicPower": 0,
-      "physicalDef": 0,
-      "magicDef": 0
-    },
-    "skills": [],
-    "updatedAt": "2026-05-31T06:25:25.653323+00:00"
-  },
-  {
-    "heroId": 17,
-    "name": "Roaming",
-    "title": "",
-    "role": "Fighter",
-    "damageType": "physical",
-    "playStyle": "sustain",
-    "mobility": "medium",
-    "crowdControl": "soft",
-    "range": "melee",
-    "survivability": "medium",
-    "powerSpike": "mid",
-    "tags": [],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/8/8c/Hero011-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145035",
-    "stats": {
-      "hp": 2500,
-      "physicalAttack": 0,
-      "magicPower": 0,
-      "physicalDef": 0,
-      "magicDef": 0
-    },
-    "skills": [],
-    "updatedAt": "2026-05-31T06:25:33.307441+00:00"
+    "updatedAt": "2026-12-21T18:44:38.229566+00:00"
   },
   {
     "heroId": 18,
-    "name": "Laboratory 1718",
-    "title": "",
-    "role": "Fighter",
+    "name": "Layla",
+    "title": "the Energy Gunner",
+    "role": "Marksman",
     "damageType": "physical",
-    "playStyle": "sustain",
+    "playStyle": "poke",
     "mobility": "medium",
-    "crowdControl": "soft",
-    "range": "melee",
-    "survivability": "medium",
-    "powerSpike": "mid",
-    "tags": [],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/8/8c/Hero011-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145035",
+    "crowdControl": "none",
+    "range": "ranged",
+    "survivability": "low",
+    "powerSpike": "late",
+    "tags": [
+      "finisher",
+      "damage"
+    ],
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/0/02/Hero181-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145229",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -429,12 +489,1116 @@
       "magicDef": 0
     },
     "skills": [],
-    "updatedAt": "2026-05-31T06:25:38.015812+00:00"
+    "updatedAt": "2026-12-21T18:44:38.868953+00:00"
   },
   {
     "heroId": 19,
-    "name": "Tank",
-    "title": "",
+    "name": "Minotaur",
+    "title": "the Son of Minos",
+    "role": "Tank",
+    "damageType": "physical",
+    "playStyle": "sustain",
+    "mobility": "medium",
+    "crowdControl": "hard",
+    "range": "melee",
+    "survivability": "medium",
+    "powerSpike": "mid",
+    "tags": [
+      "crowd control",
+      "heal"
+    ],
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/0/08/Hero191-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145234",
+    "stats": {
+      "hp": 2500,
+      "physicalAttack": 0,
+      "magicPower": 0,
+      "physicalDef": 0,
+      "magicDef": 0
+    },
+    "skills": [],
+    "updatedAt": "2026-12-21T18:44:39.409985+00:00"
+  },
+  {
+    "heroId": 20,
+    "name": "Lolita",
+    "title": "the Steel Elf",
+    "role": "Support",
+    "damageType": "physical",
+    "playStyle": "sustain",
+    "mobility": "low",
+    "crowdControl": "hard",
+    "range": "ranged",
+    "survivability": "low",
+    "powerSpike": "mid",
+    "tags": [
+      "guard",
+      "crowd control",
+      "shield"
+    ],
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/1/17/Hero201-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145241",
+    "stats": {
+      "hp": 2500,
+      "physicalAttack": 0,
+      "magicPower": 0,
+      "physicalDef": 0,
+      "magicDef": 0
+    },
+    "skills": [],
+    "updatedAt": "2026-12-21T18:44:39.949716+00:00"
+  },
+  {
+    "heroId": 21,
+    "name": "Hayabusa",
+    "title": "the Crimson Shadow",
+    "role": "Assassin",
+    "damageType": "physical",
+    "playStyle": "burst",
+    "mobility": "high",
+    "crowdControl": "none",
+    "range": "melee",
+    "survivability": "low",
+    "powerSpike": "mid",
+    "tags": [
+      "chase",
+      "burst",
+      "stealth",
+      "true_damage"
+    ],
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/c/cb/Hero211-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145247",
+    "stats": {
+      "hp": 2500,
+      "physicalAttack": 0,
+      "magicPower": 0,
+      "physicalDef": 0,
+      "magicDef": 0
+    },
+    "skills": [],
+    "updatedAt": "2026-12-21T18:44:40.489724+00:00"
+  },
+  {
+    "heroId": 22,
+    "name": "Freya",
+    "title": "the Valkyrie",
+    "role": "Fighter",
+    "damageType": "physical",
+    "playStyle": "sustain",
+    "mobility": "medium",
+    "crowdControl": "soft",
+    "range": "melee",
+    "survivability": "medium",
+    "powerSpike": "mid",
+    "tags": [
+      "chase",
+      "damage"
+    ],
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/4/4e/Hero221-icon.png/revision/latest/scale-to-width-down/50?cb=20251110105914",
+    "stats": {
+      "hp": 2500,
+      "physicalAttack": 0,
+      "magicPower": 0,
+      "physicalDef": 0,
+      "magicDef": 0
+    },
+    "skills": [],
+    "updatedAt": "2026-12-21T18:44:41.074450+00:00"
+  },
+  {
+    "heroId": 23,
+    "name": "Gord",
+    "title": "the Professor of the Mystics",
+    "role": "Mage",
+    "damageType": "magic",
+    "playStyle": "burst",
+    "mobility": "low",
+    "crowdControl": "none",
+    "range": "ranged",
+    "survivability": "low",
+    "powerSpike": "mid",
+    "tags": [
+      "poke",
+      "burst"
+    ],
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/2/27/Hero231-icon.png/revision/latest/scale-to-width-down/50?cb=20250109162109",
+    "stats": {
+      "hp": 2500,
+      "physicalAttack": 0,
+      "magicPower": 0,
+      "physicalDef": 0,
+      "magicDef": 0
+    },
+    "skills": [],
+    "updatedAt": "2026-12-21T18:44:41.662278+00:00"
+  },
+  {
+    "heroId": 24,
+    "name": "Natalia",
+    "title": "the Bright Claw",
+    "role": "Assassin",
+    "damageType": "physical",
+    "playStyle": "burst",
+    "mobility": "high",
+    "crowdControl": "none",
+    "range": "melee",
+    "survivability": "low",
+    "powerSpike": "mid",
+    "tags": [
+      "chase",
+      "finisher",
+      "stealth"
+    ],
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/6/6a/Hero241-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145304",
+    "stats": {
+      "hp": 2500,
+      "physicalAttack": 0,
+      "magicPower": 0,
+      "physicalDef": 0,
+      "magicDef": 0
+    },
+    "skills": [],
+    "updatedAt": "2026-12-21T18:44:42.269033+00:00"
+  },
+  {
+    "heroId": 25,
+    "name": "Kagura",
+    "title": "the Onmyouji Master",
+    "role": "Mage",
+    "damageType": "magic",
+    "playStyle": "burst",
+    "mobility": "high",
+    "crowdControl": "none",
+    "range": "ranged",
+    "survivability": "low",
+    "powerSpike": "late",
+    "tags": [
+      "poke",
+      "finisher"
+    ],
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/e/ef/Hero251-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145310",
+    "stats": {
+      "hp": 2500,
+      "physicalAttack": 0,
+      "magicPower": 0,
+      "physicalDef": 0,
+      "magicDef": 0
+    },
+    "skills": [],
+    "updatedAt": "2026-12-21T18:44:42.945982+00:00"
+  },
+  {
+    "heroId": 26,
+    "name": "Chou",
+    "title": "the Kung Fu Boy",
+    "role": "Fighter",
+    "damageType": "physical",
+    "playStyle": "sustain",
+    "mobility": "high",
+    "crowdControl": "hard",
+    "range": "melee",
+    "survivability": "medium",
+    "powerSpike": "early",
+    "tags": [
+      "chase",
+      "control"
+    ],
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/a/a9/Hero261-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145315",
+    "stats": {
+      "hp": 2500,
+      "physicalAttack": 0,
+      "magicPower": 0,
+      "physicalDef": 0,
+      "magicDef": 0
+    },
+    "skills": [],
+    "updatedAt": "2026-12-21T18:44:43.387057+00:00"
+  },
+  {
+    "heroId": 27,
+    "name": "Sun",
+    "title": "the Monkey King",
+    "role": "Fighter",
+    "damageType": "physical",
+    "playStyle": "sustain",
+    "mobility": "medium",
+    "crowdControl": "soft",
+    "range": "melee",
+    "survivability": "medium",
+    "powerSpike": "late",
+    "tags": [
+      "push",
+      "damage",
+      "summon"
+    ],
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/f/fe/Hero271-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145321",
+    "stats": {
+      "hp": 2500,
+      "physicalAttack": 0,
+      "magicPower": 0,
+      "physicalDef": 0,
+      "magicDef": 0
+    },
+    "skills": [],
+    "updatedAt": "2026-12-21T18:44:43.903273+00:00"
+  },
+  {
+    "heroId": 28,
+    "name": "Alpha",
+    "title": "the Blade of Enmity",
+    "role": "Fighter",
+    "damageType": "physical",
+    "playStyle": "sustain",
+    "mobility": "high",
+    "crowdControl": "soft",
+    "range": "melee",
+    "survivability": "medium",
+    "powerSpike": "mid",
+    "tags": [
+      "charge",
+      "damage",
+      "true_damage",
+      "anti_heal"
+    ],
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/3/38/Hero281-icon.png/revision/latest/scale-to-width-down/50?cb=20250802155834",
+    "stats": {
+      "hp": 2500,
+      "physicalAttack": 0,
+      "magicPower": 0,
+      "physicalDef": 0,
+      "magicDef": 0
+    },
+    "skills": [],
+    "updatedAt": "2026-12-21T18:44:44.435818+00:00"
+  },
+  {
+    "heroId": 29,
+    "name": "Ruby",
+    "title": "the Little Red Hood",
+    "role": "Fighter",
+    "damageType": "physical",
+    "playStyle": "sustain",
+    "mobility": "medium",
+    "crowdControl": "hard",
+    "range": "melee",
+    "survivability": "medium",
+    "powerSpike": "mid",
+    "tags": [
+      "crowd control",
+      "regen",
+      "anti_heal"
+    ],
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/1/1d/Hero291-icon.png/revision/latest/scale-to-width-down/50?cb=20250802152451",
+    "stats": {
+      "hp": 2500,
+      "physicalAttack": 0,
+      "magicPower": 0,
+      "physicalDef": 0,
+      "magicDef": 0
+    },
+    "skills": [],
+    "updatedAt": "2026-12-21T18:44:44.885694+00:00"
+  },
+  {
+    "heroId": 30,
+    "name": "Yi Sun-shin",
+    "title": "the Paenlong Legend",
+    "role": "Assassin",
+    "damageType": "physical",
+    "playStyle": "sustain",
+    "mobility": "medium",
+    "crowdControl": "none",
+    "range": "melee",
+    "survivability": "low",
+    "powerSpike": "late",
+    "tags": [
+      "finisher",
+      "chase",
+      "summon"
+    ],
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/e/ed/Hero301-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145338",
+    "stats": {
+      "hp": 2500,
+      "physicalAttack": 0,
+      "magicPower": 0,
+      "physicalDef": 0,
+      "magicDef": 0
+    },
+    "skills": [],
+    "updatedAt": "2026-12-21T18:44:45.470169+00:00"
+  },
+  {
+    "heroId": 31,
+    "name": "Moskov",
+    "title": "the Spear of Quiescence",
+    "role": "Marksman",
+    "damageType": "physical",
+    "playStyle": "poke",
+    "mobility": "medium",
+    "crowdControl": "none",
+    "range": "ranged",
+    "survivability": "low",
+    "powerSpike": "late",
+    "tags": [
+      "finisher",
+      "chase"
+    ],
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/2/2e/Hero311-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145343",
+    "stats": {
+      "hp": 2500,
+      "physicalAttack": 0,
+      "magicPower": 0,
+      "physicalDef": 0,
+      "magicDef": 0
+    },
+    "skills": [],
+    "updatedAt": "2026-12-21T18:44:46.332721+00:00"
+  },
+  {
+    "heroId": 32,
+    "name": "Johnson",
+    "title": "the Wild Engine",
+    "role": "Tank",
+    "damageType": "physical",
+    "playStyle": "sustain",
+    "mobility": "medium",
+    "crowdControl": "hard",
+    "range": "melee",
+    "survivability": "medium",
+    "powerSpike": "mid",
+    "tags": [
+      "support",
+      "crowd control",
+      "shield"
+    ],
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/7/73/Hero321-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145350",
+    "stats": {
+      "hp": 2500,
+      "physicalAttack": 0,
+      "magicPower": 0,
+      "physicalDef": 0,
+      "magicDef": 0
+    },
+    "skills": [],
+    "updatedAt": "2026-12-21T18:44:46.965233+00:00"
+  },
+  {
+    "heroId": 33,
+    "name": "Cyclops",
+    "title": "the Starsoul Magician",
+    "role": "Mage",
+    "damageType": "magic",
+    "playStyle": "burst",
+    "mobility": "low",
+    "crowdControl": "none",
+    "range": "ranged",
+    "survivability": "low",
+    "powerSpike": "mid",
+    "tags": [
+      "poke",
+      "control"
+    ],
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/9/96/Hero331-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145355",
+    "stats": {
+      "hp": 2500,
+      "physicalAttack": 0,
+      "magicPower": 0,
+      "physicalDef": 0,
+      "magicDef": 0
+    },
+    "skills": [],
+    "updatedAt": "2026-12-21T18:44:47.734263+00:00"
+  },
+  {
+    "heroId": 34,
+    "name": "Estes",
+    "title": "the Moon Elf King",
+    "role": "Support",
+    "damageType": "physical",
+    "playStyle": "poke",
+    "mobility": "low",
+    "crowdControl": "soft",
+    "range": "ranged",
+    "survivability": "low",
+    "powerSpike": "late",
+    "tags": [
+      "regen",
+      "guard",
+      "heal"
+    ],
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/9/92/Hero341-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145400",
+    "stats": {
+      "hp": 2500,
+      "physicalAttack": 0,
+      "magicPower": 0,
+      "physicalDef": 0,
+      "magicDef": 0
+    },
+    "skills": [],
+    "updatedAt": "2026-12-21T18:44:48.255690+00:00"
+  },
+  {
+    "heroId": 35,
+    "name": "Hilda",
+    "title": "the Power of Megalith",
+    "role": "Fighter",
+    "damageType": "physical",
+    "playStyle": "sustain",
+    "mobility": "medium",
+    "crowdControl": "soft",
+    "range": "melee",
+    "survivability": "medium",
+    "powerSpike": "mid",
+    "tags": [
+      "damage",
+      "regen",
+      "anti_heal"
+    ],
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/1/11/Hero351-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145405",
+    "stats": {
+      "hp": 2500,
+      "physicalAttack": 0,
+      "magicPower": 0,
+      "physicalDef": 0,
+      "magicDef": 0
+    },
+    "skills": [],
+    "updatedAt": "2026-12-21T18:44:48.860020+00:00"
+  },
+  {
+    "heroId": 36,
+    "name": "Aurora",
+    "title": "the Maiden of the Glacier",
+    "role": "Mage",
+    "damageType": "magic",
+    "playStyle": "burst",
+    "mobility": "low",
+    "crowdControl": "hard",
+    "range": "ranged",
+    "survivability": "low",
+    "powerSpike": "mid",
+    "tags": [
+      "crowd control",
+      "poke"
+    ],
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/2/2c/Hero361-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145411",
+    "stats": {
+      "hp": 2500,
+      "physicalAttack": 0,
+      "magicPower": 0,
+      "physicalDef": 0,
+      "magicDef": 0
+    },
+    "skills": [],
+    "updatedAt": "2026-12-21T18:44:49.452464+00:00"
+  },
+  {
+    "heroId": 37,
+    "name": "Lapu-Lapu",
+    "title": "the Courageous Blade",
+    "role": "Fighter",
+    "damageType": "physical",
+    "playStyle": "sustain",
+    "mobility": "medium",
+    "crowdControl": "soft",
+    "range": "melee",
+    "survivability": "medium",
+    "powerSpike": "mid",
+    "tags": [
+      "chase",
+      "burst",
+      "anti_heal"
+    ],
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/e/ee/Hero371-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145417",
+    "stats": {
+      "hp": 2500,
+      "physicalAttack": 0,
+      "magicPower": 0,
+      "physicalDef": 0,
+      "magicDef": 0
+    },
+    "skills": [],
+    "updatedAt": "2026-12-21T18:44:50.073718+00:00"
+  },
+  {
+    "heroId": 38,
+    "name": "Vexana",
+    "title": "the Shimmer of Hope",
+    "role": "Mage",
+    "damageType": "magic",
+    "playStyle": "burst",
+    "mobility": "low",
+    "crowdControl": "none",
+    "range": "ranged",
+    "survivability": "low",
+    "powerSpike": "mid",
+    "tags": [
+      "poke",
+      "control",
+      "summon"
+    ],
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/6/6d/Hero381-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145423",
+    "stats": {
+      "hp": 2500,
+      "physicalAttack": 0,
+      "magicPower": 0,
+      "physicalDef": 0,
+      "magicDef": 0
+    },
+    "skills": [],
+    "updatedAt": "2026-12-21T18:44:50.846761+00:00"
+  },
+  {
+    "heroId": 39,
+    "name": "Roger",
+    "title": "the Dire Wolf Hunter",
+    "role": "Fighter",
+    "damageType": "physical",
+    "playStyle": "poke",
+    "mobility": "high",
+    "crowdControl": "soft",
+    "range": "melee",
+    "survivability": "medium",
+    "powerSpike": "late",
+    "tags": [
+      "finisher",
+      "burst"
+    ],
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/9/97/Hero391-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145430",
+    "stats": {
+      "hp": 2500,
+      "physicalAttack": 0,
+      "magicPower": 0,
+      "physicalDef": 0,
+      "magicDef": 0
+    },
+    "skills": [],
+    "updatedAt": "2026-12-21T18:44:51.555107+00:00"
+  },
+  {
+    "heroId": 40,
+    "name": "Karrie",
+    "title": "the Lost Star",
+    "role": "Marksman",
+    "damageType": "physical",
+    "playStyle": "poke",
+    "mobility": "medium",
+    "crowdControl": "none",
+    "range": "ranged",
+    "survivability": "low",
+    "powerSpike": "late",
+    "tags": [
+      "finisher",
+      "damage",
+      "true_damage"
+    ],
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/d/de/Hero401-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145437",
+    "stats": {
+      "hp": 2500,
+      "physicalAttack": 0,
+      "magicPower": 0,
+      "physicalDef": 0,
+      "magicDef": 0
+    },
+    "skills": [],
+    "updatedAt": "2026-12-21T18:44:52.189765+00:00"
+  },
+  {
+    "heroId": 41,
+    "name": "Gatotkaca",
+    "title": "the Mighty Legend",
+    "role": "Tank",
+    "damageType": "physical",
+    "playStyle": "sustain",
+    "mobility": "medium",
+    "crowdControl": "hard",
+    "range": "melee",
+    "survivability": "medium",
+    "powerSpike": "mid",
+    "tags": [
+      "crowd control",
+      "burst"
+    ],
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/c/cb/Hero411-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145443",
+    "stats": {
+      "hp": 2500,
+      "physicalAttack": 0,
+      "magicPower": 0,
+      "physicalDef": 0,
+      "magicDef": 0
+    },
+    "skills": [],
+    "updatedAt": "2026-12-21T18:44:52.756519+00:00"
+  },
+  {
+    "heroId": 42,
+    "name": "Harley",
+    "title": "the Mage Genius",
+    "role": "Assassin",
+    "damageType": "physical",
+    "playStyle": "burst",
+    "mobility": "high",
+    "crowdControl": "none",
+    "range": "melee",
+    "survivability": "low",
+    "powerSpike": "early",
+    "tags": [
+      "burst",
+      "poke"
+    ],
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/9/92/Hero421-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145449",
+    "stats": {
+      "hp": 2500,
+      "physicalAttack": 0,
+      "magicPower": 0,
+      "physicalDef": 0,
+      "magicDef": 0
+    },
+    "skills": [],
+    "updatedAt": "2026-12-21T18:44:53.303866+00:00"
+  },
+  {
+    "heroId": 43,
+    "name": "Irithel",
+    "title": "the Jungle Heart",
+    "role": "Marksman",
+    "damageType": "physical",
+    "playStyle": "poke",
+    "mobility": "medium",
+    "crowdControl": "none",
+    "range": "ranged",
+    "survivability": "low",
+    "powerSpike": "late",
+    "tags": [
+      "finisher",
+      "burst"
+    ],
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/5/58/Hero431-icon.png/revision/latest/scale-to-width-down/50?cb=20260618090441",
+    "stats": {
+      "hp": 2500,
+      "physicalAttack": 0,
+      "magicPower": 0,
+      "physicalDef": 0,
+      "magicDef": 0
+    },
+    "skills": [],
+    "updatedAt": "2026-12-21T18:44:53.960022+00:00"
+  },
+  {
+    "heroId": 44,
+    "name": "Grock",
+    "title": "the Fortress Titan",
+    "role": "Tank",
+    "damageType": "physical",
+    "playStyle": "sustain",
+    "mobility": "medium",
+    "crowdControl": "hard",
+    "range": "melee",
+    "survivability": "medium",
+    "powerSpike": "mid",
+    "tags": [
+      "crowd control",
+      "initiator",
+      "shield"
+    ],
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/d/dd/Hero441-icon.png/revision/latest/scale-to-width-down/50?cb=20250811073945",
+    "stats": {
+      "hp": 2500,
+      "physicalAttack": 0,
+      "magicPower": 0,
+      "physicalDef": 0,
+      "magicDef": 0
+    },
+    "skills": [],
+    "updatedAt": "2026-12-21T18:44:54.635731+00:00"
+  },
+  {
+    "heroId": 45,
+    "name": "Argus",
+    "title": "the Dark Angel",
+    "role": "Fighter",
+    "damageType": "physical",
+    "playStyle": "sustain",
+    "mobility": "medium",
+    "crowdControl": "soft",
+    "range": "melee",
+    "survivability": "medium",
+    "powerSpike": "mid",
+    "tags": [
+      "charge",
+      "burst"
+    ],
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/c/c7/Hero451-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145507",
+    "stats": {
+      "hp": 2500,
+      "physicalAttack": 0,
+      "magicPower": 0,
+      "physicalDef": 0,
+      "magicDef": 0
+    },
+    "skills": [],
+    "updatedAt": "2026-12-21T18:44:55.262434+00:00"
+  },
+  {
+    "heroId": 46,
+    "name": "Odette",
+    "title": "the Swan Princess",
+    "role": "Mage",
+    "damageType": "magic",
+    "playStyle": "poke",
+    "mobility": "low",
+    "crowdControl": "none",
+    "range": "ranged",
+    "survivability": "low",
+    "powerSpike": "mid",
+    "tags": [
+      "burst",
+      "poke"
+    ],
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/a/a9/Hero461-icon.png/revision/latest/scale-to-width-down/50?cb=20250118142124",
+    "stats": {
+      "hp": 2500,
+      "physicalAttack": 0,
+      "magicPower": 0,
+      "physicalDef": 0,
+      "magicDef": 0
+    },
+    "skills": [],
+    "updatedAt": "2026-12-21T18:44:55.833999+00:00"
+  },
+  {
+    "heroId": 47,
+    "name": "Lancelot",
+    "title": "the Blade of Roses",
+    "role": "Assassin",
+    "damageType": "physical",
+    "playStyle": "burst",
+    "mobility": "high",
+    "crowdControl": "none",
+    "range": "melee",
+    "survivability": "low",
+    "powerSpike": "mid",
+    "tags": [
+      "chase",
+      "burst"
+    ],
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/2/29/Hero471-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145518",
+    "stats": {
+      "hp": 2500,
+      "physicalAttack": 0,
+      "magicPower": 0,
+      "physicalDef": 0,
+      "magicDef": 0
+    },
+    "skills": [],
+    "updatedAt": "2026-12-21T18:44:56.365045+00:00"
+  },
+  {
+    "heroId": 48,
+    "name": "Diggie",
+    "title": "the Timekeeper",
+    "role": "Support",
+    "damageType": "physical",
+    "playStyle": "poke",
+    "mobility": "low",
+    "crowdControl": "hard",
+    "range": "ranged",
+    "survivability": "low",
+    "powerSpike": "mid",
+    "tags": [
+      "guard",
+      "poke",
+      "heal"
+    ],
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/e/e3/Hero481-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145524",
+    "stats": {
+      "hp": 2500,
+      "physicalAttack": 0,
+      "magicPower": 0,
+      "physicalDef": 0,
+      "magicDef": 0
+    },
+    "skills": [],
+    "updatedAt": "2026-12-21T18:44:56.932787+00:00"
+  },
+  {
+    "heroId": 49,
+    "name": "Hylos",
+    "title": "the Grand Warden",
+    "role": "Tank",
+    "damageType": "physical",
+    "playStyle": "sustain",
+    "mobility": "medium",
+    "crowdControl": "hard",
+    "range": "melee",
+    "survivability": "medium",
+    "powerSpike": "mid",
+    "tags": [
+      "guard",
+      "initiator",
+      "shield"
+    ],
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/0/0c/Hero491-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145529",
+    "stats": {
+      "hp": 2500,
+      "physicalAttack": 0,
+      "magicPower": 0,
+      "physicalDef": 0,
+      "magicDef": 0
+    },
+    "skills": [],
+    "updatedAt": "2026-12-21T18:44:57.429333+00:00"
+  },
+  {
+    "heroId": 50,
+    "name": "Zhask",
+    "title": "the  King of Swarms",
+    "role": "Mage",
+    "damageType": "magic",
+    "playStyle": "burst",
+    "mobility": "low",
+    "crowdControl": "none",
+    "range": "ranged",
+    "survivability": "low",
+    "powerSpike": "mid",
+    "tags": [
+      "chase",
+      "damage",
+      "summon"
+    ],
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/5/54/Hero501-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145534",
+    "stats": {
+      "hp": 2500,
+      "physicalAttack": 0,
+      "magicPower": 0,
+      "physicalDef": 0,
+      "magicDef": 0
+    },
+    "skills": [],
+    "updatedAt": "2026-12-21T18:44:57.978568+00:00"
+  },
+  {
+    "heroId": 51,
+    "name": "Helcurt",
+    "title": "the Shadowbringer",
+    "role": "Assassin",
+    "damageType": "physical",
+    "playStyle": "burst",
+    "mobility": "high",
+    "crowdControl": "hard",
+    "range": "melee",
+    "survivability": "low",
+    "powerSpike": "early",
+    "tags": [
+      "push",
+      "burst",
+      "stealth"
+    ],
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/e/eb/Hero511-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145541",
+    "stats": {
+      "hp": 2500,
+      "physicalAttack": 0,
+      "magicPower": 0,
+      "physicalDef": 0,
+      "magicDef": 0
+    },
+    "skills": [],
+    "updatedAt": "2026-12-21T18:44:58.792103+00:00"
+  },
+  {
+    "heroId": 52,
+    "name": "Pharsa",
+    "title": "the Wings of Vengeance",
+    "role": "Mage",
+    "damageType": "magic",
+    "playStyle": "poke",
+    "mobility": "low",
+    "crowdControl": "hard",
+    "range": "ranged",
+    "survivability": "low",
+    "powerSpike": "late",
+    "tags": [
+      "burst",
+      "poke"
+    ],
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/e/ef/Hero521-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145546",
+    "stats": {
+      "hp": 2500,
+      "physicalAttack": 0,
+      "magicPower": 0,
+      "physicalDef": 0,
+      "magicDef": 0
+    },
+    "skills": [],
+    "updatedAt": "2026-12-21T18:44:59.346570+00:00"
+  },
+  {
+    "heroId": 53,
+    "name": "Lesley",
+    "title": "the Deadly Sniper",
+    "role": "Marksman",
+    "damageType": "physical",
+    "playStyle": "poke",
+    "mobility": "medium",
+    "crowdControl": "none",
+    "range": "ranged",
+    "survivability": "low",
+    "powerSpike": "late",
+    "tags": [
+      "finisher",
+      "burst",
+      "stealth"
+    ],
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/8/82/Hero531-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145551",
+    "stats": {
+      "hp": 2500,
+      "physicalAttack": 0,
+      "magicPower": 0,
+      "physicalDef": 0,
+      "magicDef": 0
+    },
+    "skills": [],
+    "updatedAt": "2026-12-21T18:44:59.879378+00:00"
+  },
+  {
+    "heroId": 54,
+    "name": "Jawhead",
+    "title": "the Steel Sweetheart",
+    "role": "Fighter",
+    "damageType": "physical",
+    "playStyle": "sustain",
+    "mobility": "high",
+    "crowdControl": "hard",
+    "range": "melee",
+    "survivability": "medium",
+    "powerSpike": "early",
+    "tags": [
+      "charge",
+      "burst"
+    ],
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/1/1c/Hero541-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145558",
+    "stats": {
+      "hp": 2500,
+      "physicalAttack": 0,
+      "magicPower": 0,
+      "physicalDef": 0,
+      "magicDef": 0
+    },
+    "skills": [],
+    "updatedAt": "2026-12-21T18:45:00.560707+00:00"
+  },
+  {
+    "heroId": 55,
+    "name": "Angela",
+    "title": "the Bunnylove",
+    "role": "Support",
+    "damageType": "physical",
+    "playStyle": "poke",
+    "mobility": "low",
+    "crowdControl": "soft",
+    "range": "ranged",
+    "survivability": "low",
+    "powerSpike": "late",
+    "tags": [
+      "guard",
+      "support",
+      "heal",
+      "shield"
+    ],
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/1/13/Hero551-icon.png/revision/latest/scale-to-width-down/50?cb=20250406000608",
+    "stats": {
+      "hp": 2500,
+      "physicalAttack": 0,
+      "magicPower": 0,
+      "physicalDef": 0,
+      "magicDef": 0
+    },
+    "skills": [],
+    "updatedAt": "2026-12-21T18:45:01.177071+00:00"
+  },
+  {
+    "heroId": 56,
+    "name": "Gusion",
+    "title": "the Holy Blade",
+    "role": "Assassin",
+    "damageType": "physical",
+    "playStyle": "burst",
+    "mobility": "high",
+    "crowdControl": "none",
+    "range": "melee",
+    "survivability": "low",
+    "powerSpike": "mid",
+    "tags": [
+      "burst",
+      "magic damage"
+    ],
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/9/94/Hero561-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145610",
+    "stats": {
+      "hp": 2500,
+      "physicalAttack": 0,
+      "magicPower": 0,
+      "physicalDef": 0,
+      "magicDef": 0
+    },
+    "skills": [],
+    "updatedAt": "2026-12-21T18:45:01.984966+00:00"
+  },
+  {
+    "heroId": 57,
+    "name": "Valir",
+    "title": "the Son of Flames",
+    "role": "Mage",
+    "damageType": "magic",
+    "playStyle": "burst",
+    "mobility": "medium",
+    "crowdControl": "hard",
+    "range": "ranged",
+    "survivability": "low",
+    "powerSpike": "mid",
+    "tags": [
+      "damage",
+      "guard"
+    ],
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/6/60/Hero571-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145616",
+    "stats": {
+      "hp": 2500,
+      "physicalAttack": 0,
+      "magicPower": 0,
+      "physicalDef": 0,
+      "magicDef": 0
+    },
+    "skills": [],
+    "updatedAt": "2026-12-21T18:45:02.541722+00:00"
+  },
+  {
+    "heroId": 58,
+    "name": "Martis",
+    "title": "the Ashura King",
+    "role": "Fighter",
+    "damageType": "physical",
+    "playStyle": "sustain",
+    "mobility": "medium",
+    "crowdControl": "soft",
+    "range": "melee",
+    "survivability": "medium",
+    "powerSpike": "mid",
+    "tags": [
+      "finisher",
+      "charge",
+      "true_damage"
+    ],
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/a/ac/Hero581-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145622",
+    "stats": {
+      "hp": 2500,
+      "physicalAttack": 0,
+      "magicPower": 0,
+      "physicalDef": 0,
+      "magicDef": 0
+    },
+    "skills": [],
+    "updatedAt": "2026-12-21T18:45:03.102715+00:00"
+  },
+  {
+    "heroId": 59,
+    "name": "Uranus",
+    "title": "the Aesthereal Defender",
     "role": "Tank",
     "damageType": "physical",
     "playStyle": "sustain",
@@ -443,610 +1607,10 @@
     "range": "melee",
     "survivability": "medium",
     "powerSpike": "mid",
-    "tags": [],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/8/8c/Hero011-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145035",
-    "stats": {
-      "hp": 2500,
-      "physicalAttack": 0,
-      "magicPower": 0,
-      "physicalDef": 0,
-      "magicDef": 0
-    },
-    "skills": [],
-    "updatedAt": "2026-05-31T06:25:42.951925+00:00"
-  },
-  {
-    "heroId": 20,
-    "name": "Mage",
-    "title": "",
-    "role": "Mage",
-    "damageType": "magic",
-    "playStyle": "burst",
-    "mobility": "low",
-    "crowdControl": "none",
-    "range": "ranged",
-    "survivability": "low",
-    "powerSpike": "mid",
-    "tags": [],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/8/8c/Hero011-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145035",
-    "stats": {
-      "hp": 2500,
-      "physicalAttack": 0,
-      "magicPower": 0,
-      "physicalDef": 0,
-      "magicDef": 0
-    },
-    "skills": [],
-    "updatedAt": "2026-05-31T06:25:48.199941+00:00"
-  },
-  {
-    "heroId": 21,
-    "name": "Abyss",
-    "title": "",
-    "role": "Fighter",
-    "damageType": "physical",
-    "playStyle": "sustain",
-    "mobility": "medium",
-    "crowdControl": "soft",
-    "range": "melee",
-    "survivability": "medium",
-    "powerSpike": "mid",
-    "tags": [],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/8/8c/Hero011-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145035",
-    "stats": {
-      "hp": 2500,
-      "physicalAttack": 0,
-      "magicPower": 0,
-      "physicalDef": 0,
-      "magicDef": 0
-    },
-    "skills": [],
-    "updatedAt": "2026-05-31T06:25:53.443509+00:00"
-  },
-  {
-    "heroId": 22,
-    "name": "Poke",
-    "title": "",
-    "role": "Fighter",
-    "damageType": "physical",
-    "playStyle": "sustain",
-    "mobility": "medium",
-    "crowdControl": "soft",
-    "range": "melee",
-    "survivability": "medium",
-    "powerSpike": "mid",
-    "tags": [],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/8/8c/Hero011-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145035",
-    "stats": {
-      "hp": 2500,
-      "physicalAttack": 0,
-      "magicPower": 0,
-      "physicalDef": 0,
-      "magicDef": 0
-    },
-    "skills": [],
-    "updatedAt": "2026-05-31T06:26:01.909999+00:00"
-  },
-  {
-    "heroId": 23,
-    "name": "Burst",
-    "title": "",
-    "role": "Fighter",
-    "damageType": "physical",
-    "playStyle": "sustain",
-    "mobility": "medium",
-    "crowdControl": "soft",
-    "range": "melee",
-    "survivability": "medium",
-    "powerSpike": "mid",
-    "tags": [],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/8/8c/Hero011-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145035",
-    "stats": {
-      "hp": 2500,
-      "physicalAttack": 0,
-      "magicPower": 0,
-      "physicalDef": 0,
-      "magicDef": 0
-    },
-    "skills": [],
-    "updatedAt": "2026-05-31T06:26:10.073516+00:00"
-  },
-  {
-    "heroId": 24,
-    "name": "Mid Lane",
-    "title": "",
-    "role": "Fighter",
-    "damageType": "physical",
-    "playStyle": "sustain",
-    "mobility": "medium",
-    "crowdControl": "soft",
-    "range": "melee",
-    "survivability": "medium",
-    "powerSpike": "mid",
-    "tags": [],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/8/8c/Hero011-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145035",
-    "stats": {
-      "hp": 2500,
-      "physicalAttack": 0,
-      "magicPower": 0,
-      "physicalDef": 0,
-      "magicDef": 0
-    },
-    "skills": [],
-    "updatedAt": "2026-05-31T06:26:19.147877+00:00"
-  },
-  {
-    "heroId": 25,
-    "name": "Crowd Control",
-    "title": "",
-    "role": "Fighter",
-    "damageType": "physical",
-    "playStyle": "sustain",
-    "mobility": "medium",
-    "crowdControl": "soft",
-    "range": "melee",
-    "survivability": "medium",
-    "powerSpike": "mid",
-    "tags": [],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/8/8c/Hero011-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145035",
-    "stats": {
-      "hp": 2500,
-      "physicalAttack": 0,
-      "magicPower": 0,
-      "physicalDef": 0,
-      "magicDef": 0
-    },
-    "skills": [],
-    "updatedAt": "2026-05-31T06:26:28.173280+00:00"
-  },
-  {
-    "heroId": 26,
-    "name": "Moniyan Empire",
-    "title": "",
-    "role": "Fighter",
-    "damageType": "physical",
-    "playStyle": "sustain",
-    "mobility": "medium",
-    "crowdControl": "soft",
-    "range": "melee",
-    "survivability": "medium",
-    "powerSpike": "mid",
-    "tags": [],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/8/8c/Hero011-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145035",
-    "stats": {
-      "hp": 2500,
-      "physicalAttack": 0,
-      "magicPower": 0,
-      "physicalDef": 0,
-      "magicDef": 0
-    },
-    "skills": [],
-    "updatedAt": "2026-05-31T06:26:33.918323+00:00"
-  },
-  {
-    "heroId": 27,
-    "name": "Chase",
-    "title": "",
-    "role": "Fighter",
-    "damageType": "physical",
-    "playStyle": "sustain",
-    "mobility": "medium",
-    "crowdControl": "soft",
-    "range": "melee",
-    "survivability": "medium",
-    "powerSpike": "mid",
-    "tags": [],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/8/8c/Hero011-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145035",
-    "stats": {
-      "hp": 2500,
-      "physicalAttack": 0,
-      "magicPower": 0,
-      "physicalDef": 0,
-      "magicDef": 0
-    },
-    "skills": [],
-    "updatedAt": "2026-05-31T06:26:41.656878+00:00"
-  },
-  {
-    "heroId": 28,
-    "name": "Magic Damage",
-    "title": "",
-    "role": "Mage",
-    "damageType": "magic",
-    "playStyle": "burst",
-    "mobility": "low",
-    "crowdControl": "none",
-    "range": "ranged",
-    "survivability": "low",
-    "powerSpike": "mid",
-    "tags": [],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/8/8c/Hero011-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145035",
-    "stats": {
-      "hp": 2500,
-      "physicalAttack": 0,
-      "magicPower": 0,
-      "physicalDef": 0,
-      "magicDef": 0
-    },
-    "skills": [],
-    "updatedAt": "2026-05-31T06:26:49.839469+00:00"
-  },
-  {
-    "heroId": 29,
-    "name": "Guard",
-    "title": "",
-    "role": "Fighter",
-    "damageType": "physical",
-    "playStyle": "sustain",
-    "mobility": "medium",
-    "crowdControl": "soft",
-    "range": "melee",
-    "survivability": "medium",
-    "powerSpike": "mid",
-    "tags": [],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/8/8c/Hero011-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145035",
-    "stats": {
-      "hp": 2500,
-      "physicalAttack": 0,
-      "magicPower": 0,
-      "physicalDef": 0,
-      "magicDef": 0
-    },
-    "skills": [],
-    "updatedAt": "2026-05-31T06:26:56.971197+00:00"
-  },
-  {
-    "heroId": 30,
-    "name": "Cadia Riverlands",
-    "title": "",
-    "role": "Fighter",
-    "damageType": "physical",
-    "playStyle": "sustain",
-    "mobility": "medium",
-    "crowdControl": "soft",
-    "range": "melee",
-    "survivability": "medium",
-    "powerSpike": "mid",
-    "tags": [],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/8/8c/Hero011-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145035",
-    "stats": {
-      "hp": 2500,
-      "physicalAttack": 0,
-      "magicPower": 0,
-      "physicalDef": 0,
-      "magicDef": 0
-    },
-    "skills": [],
-    "updatedAt": "2026-05-31T06:27:01.406197+00:00"
-  },
-  {
-    "heroId": 31,
-    "name": "Initiator",
-    "title": "",
-    "role": "Fighter",
-    "damageType": "physical",
-    "playStyle": "sustain",
-    "mobility": "medium",
-    "crowdControl": "soft",
-    "range": "melee",
-    "survivability": "medium",
-    "powerSpike": "mid",
-    "tags": [],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/8/8c/Hero011-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145035",
-    "stats": {
-      "hp": 2500,
-      "physicalAttack": 0,
-      "magicPower": 0,
-      "physicalDef": 0,
-      "magicDef": 0
-    },
-    "skills": [],
-    "updatedAt": "2026-05-31T06:27:09.275590+00:00"
-  },
-  {
-    "heroId": 32,
-    "name": "Control",
-    "title": "",
-    "role": "Fighter",
-    "damageType": "physical",
-    "playStyle": "sustain",
-    "mobility": "medium",
-    "crowdControl": "soft",
-    "range": "melee",
-    "survivability": "medium",
-    "powerSpike": "mid",
-    "tags": [],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/8/8c/Hero011-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145035",
-    "stats": {
-      "hp": 2500,
-      "physicalAttack": 0,
-      "magicPower": 0,
-      "physicalDef": 0,
-      "magicDef": 0
-    },
-    "skills": [],
-    "updatedAt": "2026-05-31T06:27:16.277580+00:00"
-  },
-  {
-    "heroId": 33,
-    "name": "Northern Vale",
-    "title": "",
-    "role": "Fighter",
-    "damageType": "physical",
-    "playStyle": "burst",
-    "mobility": "medium",
-    "crowdControl": "hard",
-    "range": "melee",
-    "survivability": "medium",
-    "powerSpike": "late",
-    "tags": [],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/8/8c/Hero011-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145035",
-    "stats": {
-      "hp": 2500,
-      "physicalAttack": 0,
-      "magicPower": 0,
-      "physicalDef": 0,
-      "magicDef": 0
-    },
-    "skills": [],
-    "updatedAt": "2026-05-31T06:27:21.462466+00:00"
-  },
-  {
-    "heroId": 34,
-    "name": "Push",
-    "title": "",
-    "role": "Fighter",
-    "damageType": "physical",
-    "playStyle": "sustain",
-    "mobility": "medium",
-    "crowdControl": "soft",
-    "range": "melee",
-    "survivability": "medium",
-    "powerSpike": "mid",
-    "tags": [],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/8/8c/Hero011-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145035",
-    "stats": {
-      "hp": 2500,
-      "physicalAttack": 0,
-      "magicPower": 0,
-      "physicalDef": 0,
-      "magicDef": 0
-    },
-    "skills": [],
-    "updatedAt": "2026-05-31T06:27:29.149674+00:00"
-  },
-  {
-    "heroId": 35,
-    "name": "Eruditio",
-    "title": "",
-    "role": "Fighter",
-    "damageType": "physical",
-    "playStyle": "sustain",
-    "mobility": "medium",
-    "crowdControl": "soft",
-    "range": "melee",
-    "survivability": "medium",
-    "powerSpike": "mid",
-    "tags": [],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/8/8c/Hero011-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145035",
-    "stats": {
-      "hp": 2500,
-      "physicalAttack": 0,
-      "magicPower": 0,
-      "physicalDef": 0,
-      "magicDef": 0
-    },
-    "skills": [],
-    "updatedAt": "2026-05-31T06:27:33.147156+00:00"
-  },
-  {
-    "heroId": 36,
-    "name": "Agelta Drylands",
-    "title": "",
-    "role": "Fighter",
-    "damageType": "physical",
-    "playStyle": "sustain",
-    "mobility": "medium",
-    "crowdControl": "soft",
-    "range": "melee",
-    "survivability": "medium",
-    "powerSpike": "mid",
-    "tags": [],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/8/8c/Hero011-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145035",
-    "stats": {
-      "hp": 2500,
-      "physicalAttack": 0,
-      "magicPower": 0,
-      "physicalDef": 0,
-      "magicDef": 0
-    },
-    "skills": [],
-    "updatedAt": "2026-05-31T06:27:37.570885+00:00"
-  },
-  {
-    "heroId": 37,
-    "name": "Support",
-    "title": "",
-    "role": "Support",
-    "damageType": "physical",
-    "playStyle": "poke",
-    "mobility": "low",
-    "crowdControl": "soft",
-    "range": "ranged",
-    "survivability": "low",
-    "powerSpike": "mid",
-    "tags": [],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/8/8c/Hero011-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145035",
-    "stats": {
-      "hp": 2500,
-      "physicalAttack": 0,
-      "magicPower": 0,
-      "physicalDef": 0,
-      "magicDef": 0
-    },
-    "skills": [],
-    "updatedAt": "2026-05-31T06:27:41.486844+00:00"
-  },
-  {
-    "heroId": 38,
-    "name": "Vonetis Sea",
-    "title": "",
-    "role": "Fighter",
-    "damageType": "physical",
-    "playStyle": "sustain",
-    "mobility": "medium",
-    "crowdControl": "soft",
-    "range": "melee",
-    "survivability": "medium",
-    "powerSpike": "mid",
-    "tags": [],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/8/8c/Hero011-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145035",
-    "stats": {
-      "hp": 2500,
-      "physicalAttack": 0,
-      "magicPower": 0,
-      "physicalDef": 0,
-      "magicDef": 0
-    },
-    "skills": [],
-    "updatedAt": "2026-05-31T06:27:45.724553+00:00"
-  },
-  {
-    "heroId": 39,
-    "name": "Alaghat",
-    "title": "",
-    "role": "Fighter",
-    "damageType": "physical",
-    "playStyle": "sustain",
-    "mobility": "medium",
-    "crowdControl": "soft",
-    "range": "melee",
-    "survivability": "medium",
-    "powerSpike": "mid",
-    "tags": [],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/8/8c/Hero011-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145035",
-    "stats": {
-      "hp": 2500,
-      "physicalAttack": 0,
-      "magicPower": 0,
-      "physicalDef": 0,
-      "magicDef": 0
-    },
-    "skills": [],
-    "updatedAt": "2026-05-31T06:27:49.976154+00:00"
-  },
-  {
-    "heroId": 40,
-    "name": "Celestial Palace",
-    "title": "",
-    "role": "Fighter",
-    "damageType": "physical",
-    "playStyle": "sustain",
-    "mobility": "medium",
-    "crowdControl": "soft",
-    "range": "melee",
-    "survivability": "medium",
-    "powerSpike": "mid",
-    "tags": [],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/8/8c/Hero011-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145035",
-    "stats": {
-      "hp": 2500,
-      "physicalAttack": 0,
-      "magicPower": 0,
-      "physicalDef": 0,
-      "magicDef": 0
-    },
-    "skills": [],
-    "updatedAt": "2026-05-31T06:27:55.465651+00:00"
-  },
-  {
-    "heroId": 41,
-    "name": "Los Pecados",
-    "title": "",
-    "role": "Fighter",
-    "damageType": "physical",
-    "playStyle": "sustain",
-    "mobility": "medium",
-    "crowdControl": "soft",
-    "range": "melee",
-    "survivability": "medium",
-    "powerSpike": "mid",
-    "tags": [],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/8/8c/Hero011-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145035",
-    "stats": {
-      "hp": 2500,
-      "physicalAttack": 0,
-      "magicPower": 0,
-      "physicalDef": 0,
-      "magicDef": 0
-    },
-    "skills": [],
-    "updatedAt": "2026-05-31T06:28:00.348215+00:00"
-  },
-  {
-    "heroId": 42,
-    "name": "Mixed Damage",
-    "title": "",
-    "role": "Mage",
-    "damageType": "magic",
-    "playStyle": "burst",
-    "mobility": "low",
-    "crowdControl": "none",
-    "range": "ranged",
-    "survivability": "low",
-    "powerSpike": "mid",
-    "tags": [],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/8/8c/Hero011-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145035",
-    "stats": {
-      "hp": 2500,
-      "physicalAttack": 0,
-      "magicPower": 0,
-      "physicalDef": 0,
-      "magicDef": 0
-    },
-    "skills": [],
-    "updatedAt": "2026-05-31T06:28:08.166698+00:00"
-  },
-  {
-    "heroId": 43,
-    "name": "22 March 2022",
-    "title": "",
-    "role": "Fighter",
-    "damageType": "physical",
-    "playStyle": "sustain",
-    "mobility": "medium",
-    "crowdControl": "soft",
-    "range": "melee",
-    "survivability": "medium",
-    "powerSpike": "mid",
-    "tags": [],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/8/8c/Hero011-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145035",
-    "stats": {
-      "hp": 2500,
-      "physicalAttack": 0,
-      "magicPower": 0,
-      "physicalDef": 0,
-      "magicDef": 0
-    },
-    "skills": [],
-    "updatedAt": "2026-05-31T06:28:14.020517+00:00"
-  },
-  {
-    "heroId": 44,
-    "name": "Akai",
-    "title": "",
-    "role": "Fighter",
-    "damageType": "physical",
-    "playStyle": "sustain",
-    "mobility": "medium",
-    "crowdControl": "hard",
-    "range": "melee",
-    "survivability": "medium",
-    "powerSpike": "mid",
     "tags": [
-      "anti_heal"
+      "regen"
     ],
-    "imageUrl": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/b/ba/Hero591-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145629",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -1055,397 +1619,25 @@
       "magicDef": 0
     },
     "skills": [],
-    "updatedAt": "2026-05-31T06:28:19.189756+00:00"
-  },
-  {
-    "heroId": 45,
-    "name": "Atlas",
-    "title": "",
-    "role": "Fighter",
-    "damageType": "physical",
-    "playStyle": "sustain",
-    "mobility": "medium",
-    "crowdControl": "hard",
-    "range": "melee",
-    "survivability": "medium",
-    "powerSpike": "mid",
-    "tags": [
-      "shield"
-    ],
-    "imageUrl": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
-    "stats": {
-      "hp": 2500,
-      "physicalAttack": 0,
-      "magicPower": 0,
-      "physicalDef": 0,
-      "magicDef": 0
-    },
-    "skills": [],
-    "updatedAt": "2026-05-31T06:28:24.238741+00:00"
-  },
-  {
-    "heroId": 46,
-    "name": "Franco",
-    "title": "",
-    "role": "Fighter",
-    "damageType": "physical",
-    "playStyle": "sustain",
-    "mobility": "medium",
-    "crowdControl": "hard",
-    "range": "melee",
-    "survivability": "medium",
-    "powerSpike": "mid",
-    "tags": [],
-    "imageUrl": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
-    "stats": {
-      "hp": 2500,
-      "physicalAttack": 0,
-      "magicPower": 0,
-      "physicalDef": 0,
-      "magicDef": 0
-    },
-    "skills": [],
-    "updatedAt": "2026-05-31T06:28:29.300574+00:00"
-  },
-  {
-    "heroId": 47,
-    "name": "Khufra",
-    "title": "",
-    "role": "Fighter",
-    "damageType": "physical",
-    "playStyle": "sustain",
-    "mobility": "medium",
-    "crowdControl": "hard",
-    "range": "melee",
-    "survivability": "medium",
-    "powerSpike": "mid",
-    "tags": [
-      "anti_heal"
-    ],
-    "imageUrl": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
-    "stats": {
-      "hp": 2500,
-      "physicalAttack": 0,
-      "magicPower": 0,
-      "physicalDef": 0,
-      "magicDef": 0
-    },
-    "skills": [],
-    "updatedAt": "2026-05-31T06:28:33.814509+00:00"
-  },
-  {
-    "heroId": 48,
-    "name": "Tigreal",
-    "title": "",
-    "role": "Fighter",
-    "damageType": "physical",
-    "playStyle": "sustain",
-    "mobility": "medium",
-    "crowdControl": "hard",
-    "range": "melee",
-    "survivability": "medium",
-    "powerSpike": "mid",
-    "tags": [],
-    "imageUrl": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
-    "stats": {
-      "hp": 2500,
-      "physicalAttack": 0,
-      "magicPower": 0,
-      "physicalDef": 0,
-      "magicDef": 0
-    },
-    "skills": [],
-    "updatedAt": "2026-05-31T06:28:38.183476+00:00"
-  },
-  {
-    "heroId": 49,
-    "name": "Nana",
-    "title": "",
-    "role": "Fighter",
-    "damageType": "physical",
-    "playStyle": "poke",
-    "mobility": "medium",
-    "crowdControl": "hard",
-    "range": "melee",
-    "survivability": "medium",
-    "powerSpike": "mid",
-    "tags": [
-      "summon"
-    ],
-    "imageUrl": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
-    "stats": {
-      "hp": 2500,
-      "physicalAttack": 0,
-      "magicPower": 0,
-      "physicalDef": 0,
-      "magicDef": 0
-    },
-    "skills": [],
-    "updatedAt": "2026-05-31T06:28:43.040333+00:00"
-  },
-  {
-    "heroId": 50,
-    "name": "Patch Notes 1.6.66",
-    "title": "",
-    "role": "Fighter",
-    "damageType": "physical",
-    "playStyle": "sustain",
-    "mobility": "medium",
-    "crowdControl": "soft",
-    "range": "melee",
-    "survivability": "medium",
-    "powerSpike": "mid",
-    "tags": [],
-    "imageUrl": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
-    "stats": {
-      "hp": 2500,
-      "physicalAttack": 0,
-      "magicPower": 0,
-      "physicalDef": 0,
-      "magicDef": 0
-    },
-    "skills": [],
-    "updatedAt": "2026-05-31T06:28:53.647549+00:00"
-  },
-  {
-    "heroId": 51,
-    "name": "Masha",
-    "title": "",
-    "role": "Fighter",
-    "damageType": "physical",
-    "playStyle": "sustain",
-    "mobility": "medium",
-    "crowdControl": "soft",
-    "range": "melee",
-    "survivability": "medium",
-    "powerSpike": "mid",
-    "tags": [],
-    "imageUrl": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
-    "stats": {
-      "hp": 2500,
-      "physicalAttack": 0,
-      "magicPower": 0,
-      "physicalDef": 0,
-      "magicDef": 0
-    },
-    "skills": [],
-    "updatedAt": "2026-05-31T06:28:59.408151+00:00"
-  },
-  {
-    "heroId": 52,
-    "name": "Patch Notes 1.6.26",
-    "title": "",
-    "role": "Fighter",
-    "damageType": "physical",
-    "playStyle": "sustain",
-    "mobility": "medium",
-    "crowdControl": "soft",
-    "range": "melee",
-    "survivability": "medium",
-    "powerSpike": "mid",
-    "tags": [],
-    "imageUrl": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
-    "stats": {
-      "hp": 2500,
-      "physicalAttack": 0,
-      "magicPower": 0,
-      "physicalDef": 0,
-      "magicDef": 0
-    },
-    "skills": [],
-    "updatedAt": "2026-05-31T06:29:06.203982+00:00"
-  },
-  {
-    "heroId": 53,
-    "name": "Bane",
-    "title": "",
-    "role": "Fighter",
-    "damageType": "physical",
-    "playStyle": "sustain",
-    "mobility": "medium",
-    "crowdControl": "soft",
-    "range": "melee",
-    "survivability": "medium",
-    "powerSpike": "mid",
-    "tags": [],
-    "imageUrl": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
-    "stats": {
-      "hp": 2500,
-      "physicalAttack": 0,
-      "magicPower": 0,
-      "physicalDef": 0,
-      "magicDef": 0
-    },
-    "skills": [],
-    "updatedAt": "2026-05-31T06:29:11.915944+00:00"
-  },
-  {
-    "heroId": 54,
-    "name": "Patch Notes 1.6.18",
-    "title": "",
-    "role": "Fighter",
-    "damageType": "physical",
-    "playStyle": "sustain",
-    "mobility": "medium",
-    "crowdControl": "soft",
-    "range": "melee",
-    "survivability": "medium",
-    "powerSpike": "mid",
-    "tags": [],
-    "imageUrl": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
-    "stats": {
-      "hp": 2500,
-      "physicalAttack": 0,
-      "magicPower": 0,
-      "physicalDef": 0,
-      "magicDef": 0
-    },
-    "skills": [],
-    "updatedAt": "2026-05-31T06:29:19.145770+00:00"
-  },
-  {
-    "heroId": 55,
-    "name": "Yi Sun-shin",
-    "title": "",
-    "role": "Fighter",
-    "damageType": "physical",
-    "playStyle": "sustain",
-    "mobility": "medium",
-    "crowdControl": "soft",
-    "range": "melee",
-    "survivability": "medium",
-    "powerSpike": "late",
-    "tags": [
-      "summon"
-    ],
-    "imageUrl": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
-    "stats": {
-      "hp": 2500,
-      "physicalAttack": 0,
-      "magicPower": 0,
-      "physicalDef": 0,
-      "magicDef": 0
-    },
-    "skills": [],
-    "updatedAt": "2026-05-31T06:29:25.425393+00:00"
-  },
-  {
-    "heroId": 56,
-    "name": "Patch Notes 1.5.46",
-    "title": "",
-    "role": "Fighter",
-    "damageType": "physical",
-    "playStyle": "sustain",
-    "mobility": "medium",
-    "crowdControl": "soft",
-    "range": "melee",
-    "survivability": "medium",
-    "powerSpike": "mid",
-    "tags": [],
-    "imageUrl": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
-    "stats": {
-      "hp": 2500,
-      "physicalAttack": 0,
-      "magicPower": 0,
-      "physicalDef": 0,
-      "magicDef": 0
-    },
-    "skills": [],
-    "updatedAt": "2026-05-31T06:29:31.627900+00:00"
-  },
-  {
-    "heroId": 57,
-    "name": "Balmond",
-    "title": "",
-    "role": "Fighter",
-    "damageType": "physical",
-    "playStyle": "sustain",
-    "mobility": "medium",
-    "crowdControl": "soft",
-    "range": "melee",
-    "survivability": "medium",
-    "powerSpike": "mid",
-    "tags": [
-      "true_damage",
-      "anti_heal"
-    ],
-    "imageUrl": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
-    "stats": {
-      "hp": 2500,
-      "physicalAttack": 0,
-      "magicPower": 0,
-      "physicalDef": 0,
-      "magicDef": 0
-    },
-    "skills": [],
-    "updatedAt": "2026-05-31T06:29:37.730913+00:00"
-  },
-  {
-    "heroId": 58,
-    "name": "Lapu-Lapu",
-    "title": "",
-    "role": "Fighter",
-    "damageType": "physical",
-    "playStyle": "sustain",
-    "mobility": "medium",
-    "crowdControl": "soft",
-    "range": "melee",
-    "survivability": "medium",
-    "powerSpike": "mid",
-    "tags": [
-      "anti_heal"
-    ],
-    "imageUrl": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
-    "stats": {
-      "hp": 2500,
-      "physicalAttack": 0,
-      "magicPower": 0,
-      "physicalDef": 0,
-      "magicDef": 0
-    },
-    "skills": [],
-    "updatedAt": "2026-05-31T06:29:44.678199+00:00"
-  },
-  {
-    "heroId": 59,
-    "name": "Ruby",
-    "title": "",
-    "role": "Fighter",
-    "damageType": "physical",
-    "playStyle": "sustain",
-    "mobility": "medium",
-    "crowdControl": "hard",
-    "range": "melee",
-    "survivability": "medium",
-    "powerSpike": "mid",
-    "tags": [
-      "anti_heal"
-    ],
-    "imageUrl": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
-    "stats": {
-      "hp": 2500,
-      "physicalAttack": 0,
-      "magicPower": 0,
-      "physicalDef": 0,
-      "magicDef": 0
-    },
-    "skills": [],
-    "updatedAt": "2026-05-31T06:29:50.500129+00:00"
+    "updatedAt": "2026-12-21T18:45:03.681334+00:00"
   },
   {
     "heroId": 60,
-    "name": "Patch Notes 1.4.94",
-    "title": "",
-    "role": "Fighter",
+    "name": "Hanabi",
+    "title": "the Scarlet Flower",
+    "role": "Marksman",
     "damageType": "physical",
-    "playStyle": "sustain",
+    "playStyle": "poke",
     "mobility": "medium",
-    "crowdControl": "soft",
-    "range": "melee",
-    "survivability": "medium",
-    "powerSpike": "mid",
-    "tags": [],
-    "imageUrl": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
+    "crowdControl": "none",
+    "range": "ranged",
+    "survivability": "low",
+    "powerSpike": "late",
+    "tags": [
+      "finisher",
+      "damage"
+    ],
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/f/ff/Hero601-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145634",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -1454,22 +1646,25 @@
       "magicDef": 0
     },
     "skills": [],
-    "updatedAt": "2026-05-31T06:29:56.969445+00:00"
+    "updatedAt": "2026-12-21T18:45:04.359232+00:00"
   },
   {
     "heroId": 61,
-    "name": "Alice",
-    "title": "",
-    "role": "Fighter",
-    "damageType": "physical",
-    "playStyle": "burst",
-    "mobility": "medium",
-    "crowdControl": "soft",
-    "range": "melee",
-    "survivability": "medium",
+    "name": "Chang'e",
+    "title": "the Moon Palace Immortal",
+    "role": "Mage",
+    "damageType": "magic",
+    "playStyle": "poke",
+    "mobility": "low",
+    "crowdControl": "none",
+    "range": "ranged",
+    "survivability": "low",
     "powerSpike": "mid",
-    "tags": [],
-    "imageUrl": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
+    "tags": [
+      "poke",
+      "burst"
+    ],
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/5/5c/Hero611-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145640",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -1478,297 +1673,25 @@
       "magicDef": 0
     },
     "skills": [],
-    "updatedAt": "2026-05-31T06:30:03.272174+00:00"
+    "updatedAt": "2026-12-21T18:45:04.969700+00:00"
   },
   {
     "heroId": 62,
-    "name": "Guinevere",
-    "title": "",
-    "role": "Fighter",
-    "damageType": "physical",
-    "playStyle": "sustain",
-    "mobility": "medium",
-    "crowdControl": "hard",
-    "range": "melee",
-    "survivability": "medium",
-    "powerSpike": "mid",
-    "tags": [
-      "shield"
-    ],
-    "imageUrl": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
-    "stats": {
-      "hp": 2500,
-      "physicalAttack": 0,
-      "magicPower": 0,
-      "physicalDef": 0,
-      "magicDef": 0
-    },
-    "skills": [],
-    "updatedAt": "2026-05-31T06:30:09.869139+00:00"
-  },
-  {
-    "heroId": 63,
-    "name": "Gusion",
-    "title": "",
-    "role": "Fighter",
-    "damageType": "physical",
-    "playStyle": "burst",
-    "mobility": "high",
-    "crowdControl": "soft",
-    "range": "melee",
-    "survivability": "medium",
-    "powerSpike": "mid",
-    "tags": [],
-    "imageUrl": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
-    "stats": {
-      "hp": 2500,
-      "physicalAttack": 0,
-      "magicPower": 0,
-      "physicalDef": 0,
-      "magicDef": 0
-    },
-    "skills": [],
-    "updatedAt": "2026-05-31T06:30:17.805899+00:00"
-  },
-  {
-    "heroId": 64,
-    "name": "Kadita",
-    "title": "",
-    "role": "Fighter",
-    "damageType": "physical",
-    "playStyle": "burst",
-    "mobility": "medium",
-    "crowdControl": "hard",
-    "range": "melee",
-    "survivability": "medium",
-    "powerSpike": "mid",
-    "tags": [],
-    "imageUrl": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
-    "stats": {
-      "hp": 2500,
-      "physicalAttack": 0,
-      "magicPower": 0,
-      "physicalDef": 0,
-      "magicDef": 0
-    },
-    "skills": [],
-    "updatedAt": "2026-05-31T06:30:24.990901+00:00"
-  },
-  {
-    "heroId": 65,
-    "name": "Karina",
-    "title": "",
-    "role": "Fighter",
-    "damageType": "physical",
-    "playStyle": "sustain",
-    "mobility": "high",
-    "crowdControl": "soft",
-    "range": "melee",
-    "survivability": "medium",
-    "powerSpike": "mid",
-    "tags": [
-      "stealth"
-    ],
-    "imageUrl": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
-    "stats": {
-      "hp": 2500,
-      "physicalAttack": 0,
-      "magicPower": 0,
-      "physicalDef": 0,
-      "magicDef": 0
-    },
-    "skills": [],
-    "updatedAt": "2026-05-31T06:30:32.656787+00:00"
-  },
-  {
-    "heroId": 66,
-    "name": "Lolita",
-    "title": "",
-    "role": "Fighter",
-    "damageType": "physical",
-    "playStyle": "sustain",
-    "mobility": "medium",
-    "crowdControl": "hard",
-    "range": "melee",
-    "survivability": "medium",
-    "powerSpike": "mid",
-    "tags": [
-      "shield"
-    ],
-    "imageUrl": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
-    "stats": {
-      "hp": 2500,
-      "physicalAttack": 0,
-      "magicPower": 0,
-      "physicalDef": 0,
-      "magicDef": 0
-    },
-    "skills": [],
-    "updatedAt": "2026-05-31T06:30:41.349999+00:00"
-  },
-  {
-    "heroId": 67,
-    "name": "Silvanna",
-    "title": "",
-    "role": "Fighter",
-    "damageType": "physical",
-    "playStyle": "sustain",
-    "mobility": "high",
-    "crowdControl": "hard",
-    "range": "melee",
-    "survivability": "medium",
-    "powerSpike": "mid",
-    "tags": [
-      "shield",
-      "summon",
-      "true_damage",
-      "anti_heal"
-    ],
-    "imageUrl": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
-    "stats": {
-      "hp": 2500,
-      "physicalAttack": 0,
-      "magicPower": 0,
-      "physicalDef": 0,
-      "magicDef": 0
-    },
-    "skills": [],
-    "updatedAt": "2026-05-31T06:30:50.517663+00:00"
-  },
-  {
-    "heroId": 68,
-    "name": "Patch Notes 1.4.86",
-    "title": "",
-    "role": "Fighter",
-    "damageType": "physical",
-    "playStyle": "sustain",
-    "mobility": "medium",
-    "crowdControl": "soft",
-    "range": "melee",
-    "survivability": "medium",
-    "powerSpike": "mid",
-    "tags": [],
-    "imageUrl": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
-    "stats": {
-      "hp": 2500,
-      "physicalAttack": 0,
-      "magicPower": 0,
-      "physicalDef": 0,
-      "magicDef": 0
-    },
-    "skills": [],
-    "updatedAt": "2026-05-31T06:31:00.282864+00:00"
-  },
-  {
-    "heroId": 69,
-    "name": "Gatotkaca",
-    "title": "",
-    "role": "Fighter",
-    "damageType": "physical",
-    "playStyle": "sustain",
-    "mobility": "medium",
-    "crowdControl": "hard",
-    "range": "melee",
-    "survivability": "medium",
-    "powerSpike": "mid",
-    "tags": [],
-    "imageUrl": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
-    "stats": {
-      "hp": 2500,
-      "physicalAttack": 0,
-      "magicPower": 0,
-      "physicalDef": 0,
-      "magicDef": 0
-    },
-    "skills": [],
-    "updatedAt": "2026-05-31T06:31:10.872731+00:00"
-  },
-  {
-    "heroId": 70,
-    "name": "Patch Notes 1.4.76",
-    "title": "",
-    "role": "Fighter",
-    "damageType": "physical",
-    "playStyle": "sustain",
-    "mobility": "medium",
-    "crowdControl": "soft",
-    "range": "melee",
-    "survivability": "medium",
-    "powerSpike": "mid",
-    "tags": [],
-    "imageUrl": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
-    "stats": {
-      "hp": 2500,
-      "physicalAttack": 0,
-      "magicPower": 0,
-      "physicalDef": 0,
-      "magicDef": 0
-    },
-    "skills": [],
-    "updatedAt": "2026-05-31T06:31:22.031499+00:00"
-  },
-  {
-    "heroId": 71,
-    "name": "Harley",
-    "title": "",
-    "role": "Fighter",
-    "damageType": "physical",
-    "playStyle": "burst",
-    "mobility": "high",
-    "crowdControl": "soft",
-    "range": "melee",
-    "survivability": "medium",
-    "powerSpike": "early",
-    "tags": [],
-    "imageUrl": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
-    "stats": {
-      "hp": 2500,
-      "physicalAttack": 0,
-      "magicPower": 0,
-      "physicalDef": 0,
-      "magicDef": 0
-    },
-    "skills": [],
-    "updatedAt": "2026-05-31T06:31:31.937316+00:00"
-  },
-  {
-    "heroId": 72,
-    "name": "Patch Notes 1.4.44",
-    "title": "",
-    "role": "Fighter",
-    "damageType": "physical",
-    "playStyle": "sustain",
-    "mobility": "medium",
-    "crowdControl": "soft",
-    "range": "melee",
-    "survivability": "medium",
-    "powerSpike": "mid",
-    "tags": [],
-    "imageUrl": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
-    "stats": {
-      "hp": 2500,
-      "physicalAttack": 0,
-      "magicPower": 0,
-      "physicalDef": 0,
-      "magicDef": 0
-    },
-    "skills": [],
-    "updatedAt": "2026-05-31T06:31:43.914365+00:00"
-  },
-  {
-    "heroId": 73,
     "name": "Kaja",
-    "title": "",
-    "role": "Fighter",
+    "title": "the Nazar King",
+    "role": "Support",
     "damageType": "physical",
     "playStyle": "poke",
     "mobility": "medium",
     "crowdControl": "hard",
-    "range": "melee",
-    "survivability": "medium",
+    "range": "ranged",
+    "survivability": "low",
     "powerSpike": "early",
-    "tags": [],
-    "imageUrl": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
+    "tags": [
+      "initiator",
+      "charge"
+    ],
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/2/28/Hero621-icon.png/revision/latest/scale-to-width-down/50?cb=20260805104508",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -1777,12 +1700,121 @@
       "magicDef": 0
     },
     "skills": [],
-    "updatedAt": "2026-05-31T06:31:53.979571+00:00"
+    "updatedAt": "2026-12-21T18:45:05.597358+00:00"
   },
   {
-    "heroId": 74,
-    "name": "Patch Notes 1.6.10",
-    "title": "",
+    "heroId": 63,
+    "name": "Selena",
+    "title": "the Abyssal Witch",
+    "role": "Assassin",
+    "damageType": "physical",
+    "playStyle": "burst",
+    "mobility": "high",
+    "crowdControl": "hard",
+    "range": "melee",
+    "survivability": "low",
+    "powerSpike": "early",
+    "tags": [
+      "initiator",
+      "finisher",
+      "stealth"
+    ],
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/d/d4/Hero631-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145650",
+    "stats": {
+      "hp": 2500,
+      "physicalAttack": 0,
+      "magicPower": 0,
+      "physicalDef": 0,
+      "magicDef": 0
+    },
+    "skills": [],
+    "updatedAt": "2026-12-21T18:45:06.183781+00:00"
+  },
+  {
+    "heroId": 64,
+    "name": "Aldous",
+    "title": "the Soul Contractor",
+    "role": "Fighter",
+    "damageType": "physical",
+    "playStyle": "sustain",
+    "mobility": "medium",
+    "crowdControl": "soft",
+    "range": "melee",
+    "survivability": "medium",
+    "powerSpike": "late",
+    "tags": [
+      "burst",
+      "support"
+    ],
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/9/95/Hero641-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145655",
+    "stats": {
+      "hp": 2500,
+      "physicalAttack": 0,
+      "magicPower": 0,
+      "physicalDef": 0,
+      "magicDef": 0
+    },
+    "skills": [],
+    "updatedAt": "2026-12-21T18:45:06.703814+00:00"
+  },
+  {
+    "heroId": 65,
+    "name": "Claude",
+    "title": "the Master Thief",
+    "role": "Marksman",
+    "damageType": "physical",
+    "playStyle": "poke",
+    "mobility": "high",
+    "crowdControl": "none",
+    "range": "ranged",
+    "survivability": "low",
+    "powerSpike": "late",
+    "tags": [
+      "burst",
+      "chase"
+    ],
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/2/29/Hero651-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145701",
+    "stats": {
+      "hp": 2500,
+      "physicalAttack": 0,
+      "magicPower": 0,
+      "physicalDef": 0,
+      "magicDef": 0
+    },
+    "skills": [],
+    "updatedAt": "2026-12-21T18:45:07.291311+00:00"
+  },
+  {
+    "heroId": 66,
+    "name": "Vale",
+    "title": "the Windtalker",
+    "role": "Mage",
+    "damageType": "magic",
+    "playStyle": "burst",
+    "mobility": "low",
+    "crowdControl": "hard",
+    "range": "ranged",
+    "survivability": "low",
+    "powerSpike": "late",
+    "tags": [
+      "burst",
+      "crowd control"
+    ],
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/f/fb/Hero661-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145708",
+    "stats": {
+      "hp": 2500,
+      "physicalAttack": 0,
+      "magicPower": 0,
+      "physicalDef": 0,
+      "magicDef": 0
+    },
+    "skills": [],
+    "updatedAt": "2026-12-21T18:45:07.860584+00:00"
+  },
+  {
+    "heroId": 67,
+    "name": "Leomord",
+    "title": "the Sworn Sword",
     "role": "Fighter",
     "damageType": "physical",
     "playStyle": "sustain",
@@ -1791,8 +1823,11 @@
     "range": "melee",
     "survivability": "medium",
     "powerSpike": "mid",
-    "tags": [],
-    "imageUrl": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
+    "tags": [
+      "chase",
+      "burst"
+    ],
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/8/88/Hero671-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145713",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -1801,12 +1836,96 @@
       "magicDef": 0
     },
     "skills": [],
-    "updatedAt": "2026-05-31T06:32:05.030552+00:00"
+    "updatedAt": "2026-12-21T18:45:08.434198+00:00"
   },
   {
-    "heroId": 75,
+    "heroId": 68,
+    "name": "Lunox",
+    "title": "the Twilight Goddess",
+    "role": "Mage",
+    "damageType": "magic",
+    "playStyle": "burst",
+    "mobility": "medium",
+    "crowdControl": "none",
+    "range": "ranged",
+    "survivability": "low",
+    "powerSpike": "late",
+    "tags": [
+      "burst",
+      "damage",
+      "true_damage"
+    ],
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/f/f6/Hero681-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145719",
+    "stats": {
+      "hp": 2500,
+      "physicalAttack": 0,
+      "magicPower": 0,
+      "physicalDef": 0,
+      "magicDef": 0
+    },
+    "skills": [],
+    "updatedAt": "2026-12-21T18:45:09.039473+00:00"
+  },
+  {
+    "heroId": 69,
+    "name": "Hanzo",
+    "title": "the Akuma Ninja",
+    "role": "Assassin",
+    "damageType": "physical",
+    "playStyle": "burst",
+    "mobility": "high",
+    "crowdControl": "none",
+    "range": "melee",
+    "survivability": "low",
+    "powerSpike": "mid",
+    "tags": [
+      "burst",
+      "poke"
+    ],
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/f/f4/Hero691-icon.png/revision/latest/scale-to-width-down/50?cb=20250118142130",
+    "stats": {
+      "hp": 2500,
+      "physicalAttack": 0,
+      "magicPower": 0,
+      "physicalDef": 0,
+      "magicDef": 0
+    },
+    "skills": [],
+    "updatedAt": "2026-12-21T18:45:09.564898+00:00"
+  },
+  {
+    "heroId": 70,
+    "name": "Belerick",
+    "title": "the Guard of Nature",
+    "role": "Tank",
+    "damageType": "physical",
+    "playStyle": "sustain",
+    "mobility": "medium",
+    "crowdControl": "hard",
+    "range": "melee",
+    "survivability": "medium",
+    "powerSpike": "mid",
+    "tags": [
+      "crowd control",
+      "regen",
+      "shield",
+      "anti_heal"
+    ],
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/d/d7/Hero701-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145730",
+    "stats": {
+      "hp": 2500,
+      "physicalAttack": 0,
+      "magicPower": 0,
+      "physicalDef": 0,
+      "magicDef": 0
+    },
+    "skills": [],
+    "updatedAt": "2026-12-21T18:45:10.122351+00:00"
+  },
+  {
+    "heroId": 71,
     "name": "Kimmy",
-    "title": "",
+    "title": "the Hoverjet Outrider",
     "role": "Marksman",
     "damageType": "physical",
     "playStyle": "poke",
@@ -1815,8 +1934,11 @@
     "range": "ranged",
     "survivability": "low",
     "powerSpike": "mid",
-    "tags": [],
-    "imageUrl": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
+    "tags": [
+      "damage",
+      "magic damage"
+    ],
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/1/15/Hero711-icon.png/revision/latest/scale-to-width-down/50?cb=20250402105900",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -1825,22 +1947,135 @@
       "magicDef": 0
     },
     "skills": [],
-    "updatedAt": "2026-05-31T06:32:15.842424+00:00"
+    "updatedAt": "2026-12-21T18:45:10.616530+00:00"
+  },
+  {
+    "heroId": 72,
+    "name": "Thamuz",
+    "title": "the Lord Lava",
+    "role": "Fighter",
+    "damageType": "physical",
+    "playStyle": "sustain",
+    "mobility": "medium",
+    "crowdControl": "soft",
+    "range": "melee",
+    "survivability": "medium",
+    "powerSpike": "mid",
+    "tags": [
+      "chase",
+      "damage",
+      "anti_heal"
+    ],
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/1/17/Hero721-icon.png/revision/latest/scale-to-width-down/50?cb=20250917080704",
+    "stats": {
+      "hp": 2500,
+      "physicalAttack": 0,
+      "magicPower": 0,
+      "physicalDef": 0,
+      "magicDef": 0
+    },
+    "skills": [],
+    "updatedAt": "2026-12-21T18:45:11.183362+00:00"
+  },
+  {
+    "heroId": 73,
+    "name": "Harith",
+    "title": "the Time Traveler",
+    "role": "Mage",
+    "damageType": "magic",
+    "playStyle": "burst",
+    "mobility": "medium",
+    "crowdControl": "none",
+    "range": "ranged",
+    "survivability": "low",
+    "powerSpike": "mid",
+    "tags": [
+      "chase",
+      "damage"
+    ],
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/5/5a/Hero731-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145748",
+    "stats": {
+      "hp": 2500,
+      "physicalAttack": 0,
+      "magicPower": 0,
+      "physicalDef": 0,
+      "magicDef": 0
+    },
+    "skills": [],
+    "updatedAt": "2026-12-21T18:45:11.668907+00:00"
+  },
+  {
+    "heroId": 74,
+    "name": "Minsitthar",
+    "title": "the Courageous Warrior",
+    "role": "Fighter",
+    "damageType": "physical",
+    "playStyle": "sustain",
+    "mobility": "medium",
+    "crowdControl": "hard",
+    "range": "melee",
+    "survivability": "medium",
+    "powerSpike": "early",
+    "tags": [
+      "initiator",
+      "crowd control"
+    ],
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/1/1e/Hero741-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145754",
+    "stats": {
+      "hp": 2500,
+      "physicalAttack": 0,
+      "magicPower": 0,
+      "physicalDef": 0,
+      "magicDef": 0
+    },
+    "skills": [],
+    "updatedAt": "2026-12-21T18:45:12.295930+00:00"
+  },
+  {
+    "heroId": 75,
+    "name": "Kadita",
+    "title": "the Ocean Goddess",
+    "role": "Mage",
+    "damageType": "magic",
+    "playStyle": "burst",
+    "mobility": "low",
+    "crowdControl": "hard",
+    "range": "ranged",
+    "survivability": "low",
+    "powerSpike": "mid",
+    "tags": [
+      "burst",
+      "charge"
+    ],
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/4/46/Hero751-icon.png/revision/latest/scale-to-width-down/50?cb=20260925052928",
+    "stats": {
+      "hp": 2500,
+      "physicalAttack": 0,
+      "magicPower": 0,
+      "physicalDef": 0,
+      "magicDef": 0
+    },
+    "skills": [],
+    "updatedAt": "2026-12-21T18:45:12.834981+00:00"
   },
   {
     "heroId": 76,
-    "name": "Natan",
-    "title": "",
-    "role": "Fighter",
+    "name": "Faramis",
+    "title": "the Soul Binder",
+    "role": "Support",
     "damageType": "physical",
     "playStyle": "poke",
-    "mobility": "medium",
+    "mobility": "low",
     "crowdControl": "soft",
-    "range": "melee",
-    "survivability": "medium",
-    "powerSpike": "late",
-    "tags": [],
-    "imageUrl": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
+    "range": "ranged",
+    "survivability": "low",
+    "powerSpike": "mid",
+    "tags": [
+      "guard",
+      "charge",
+      "summon"
+    ],
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/3/34/Hero761-icon.png/revision/latest/scale-to-width-down/50?cb=20241021152934",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -1849,12 +2084,12 @@
       "magicDef": 0
     },
     "skills": [],
-    "updatedAt": "2026-05-31T06:32:27.564603+00:00"
+    "updatedAt": "2026-12-21T18:45:13.444299+00:00"
   },
   {
     "heroId": 77,
-    "name": "Aldous",
-    "title": "",
+    "name": "Badang",
+    "title": "the Tribal Warrior",
     "role": "Fighter",
     "damageType": "physical",
     "playStyle": "sustain",
@@ -1862,9 +2097,13 @@
     "crowdControl": "soft",
     "range": "melee",
     "survivability": "medium",
-    "powerSpike": "late",
-    "tags": [],
-    "imageUrl": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
+    "powerSpike": "mid",
+    "tags": [
+      "charge",
+      "burst",
+      "true_damage"
+    ],
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/a/a4/Hero771-icon.png/revision/latest/scale-to-width-down/50?cb=20260919020751",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -1873,22 +2112,26 @@
       "magicDef": 0
     },
     "skills": [],
-    "updatedAt": "2026-05-31T06:32:39.094286+00:00"
+    "updatedAt": "2026-12-21T18:45:13.951326+00:00"
   },
   {
     "heroId": 78,
-    "name": "Alucard",
-    "title": "",
-    "role": "Fighter",
+    "name": "Khufra",
+    "title": "the Desert Tyrant",
+    "role": "Tank",
     "damageType": "physical",
     "playStyle": "sustain",
     "mobility": "medium",
-    "crowdControl": "soft",
+    "crowdControl": "hard",
     "range": "melee",
     "survivability": "medium",
-    "powerSpike": "early",
-    "tags": [],
-    "imageUrl": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
+    "powerSpike": "mid",
+    "tags": [
+      "initiator",
+      "crowd control",
+      "anti_heal"
+    ],
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/c/cd/Hero781-icon.png/revision/latest/scale-to-width-down/50?cb=20241021152946",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -1897,25 +2140,25 @@
       "magicDef": 0
     },
     "skills": [],
-    "updatedAt": "2026-05-31T06:32:50.338195+00:00"
+    "updatedAt": "2026-12-21T18:45:14.524771+00:00"
   },
   {
     "heroId": 79,
-    "name": "Angela",
-    "title": "",
-    "role": "Fighter",
+    "name": "Granger",
+    "title": "the Death Chanter",
+    "role": "Marksman",
     "damageType": "physical",
     "playStyle": "poke",
     "mobility": "medium",
-    "crowdControl": "soft",
-    "range": "melee",
-    "survivability": "medium",
-    "powerSpike": "late",
+    "crowdControl": "none",
+    "range": "ranged",
+    "survivability": "low",
+    "powerSpike": "mid",
     "tags": [
-      "heal",
-      "shield"
+      "burst",
+      "finisher"
     ],
-    "imageUrl": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/7/7c/Hero791-icon.png/revision/latest/scale-to-width-down/50?cb=20241108062800",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -1924,22 +2167,26 @@
       "magicDef": 0
     },
     "skills": [],
-    "updatedAt": "2026-05-31T06:33:01.721944+00:00"
+    "updatedAt": "2026-12-21T18:45:15.032148+00:00"
   },
   {
     "heroId": 80,
-    "name": "Aurora",
-    "title": "",
+    "name": "Guinevere",
+    "title": "the Ms. Violet",
     "role": "Fighter",
     "damageType": "physical",
-    "playStyle": "burst",
+    "playStyle": "sustain",
     "mobility": "medium",
     "crowdControl": "hard",
     "range": "melee",
     "survivability": "medium",
     "powerSpike": "mid",
-    "tags": [],
-    "imageUrl": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
+    "tags": [
+      "burst",
+      "magic damage",
+      "shield"
+    ],
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/f/f1/Hero801-icon.png/revision/latest/scale-to-width-down/50?cb=20241021152957",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -1948,24 +2195,27 @@
       "magicDef": 0
     },
     "skills": [],
-    "updatedAt": "2026-05-31T06:33:12.251679+00:00"
+    "updatedAt": "2026-12-21T18:45:15.726974+00:00"
   },
   {
     "heroId": 81,
-    "name": "Baxia",
-    "title": "",
-    "role": "Fighter",
+    "name": "Esmeralda",
+    "title": "the Astrologer",
+    "role": "Tank",
     "damageType": "physical",
     "playStyle": "sustain",
     "mobility": "medium",
-    "crowdControl": "hard",
+    "crowdControl": "soft",
     "range": "melee",
     "survivability": "medium",
     "powerSpike": "mid",
     "tags": [
+      "regen",
+      "mixed damage",
+      "shield",
       "anti_heal"
     ],
-    "imageUrl": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/8/88/Hero811-icon.png/revision/latest/scale-to-width-down/50?cb=20241021153002",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -1974,25 +2224,26 @@
       "magicDef": 0
     },
     "skills": [],
-    "updatedAt": "2026-05-31T06:33:23.009706+00:00"
+    "updatedAt": "2026-12-21T18:45:16.302526+00:00"
   },
   {
     "heroId": 82,
-    "name": "Belerick",
-    "title": "",
+    "name": "Terizla",
+    "title": "the Executioner",
     "role": "Fighter",
     "damageType": "physical",
     "playStyle": "sustain",
     "mobility": "medium",
-    "crowdControl": "hard",
+    "crowdControl": "soft",
     "range": "melee",
     "survivability": "medium",
     "powerSpike": "mid",
     "tags": [
-      "shield",
+      "burst",
+      "crowd control",
       "anti_heal"
     ],
-    "imageUrl": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/a/ab/Hero821-icon.png/revision/latest/scale-to-width-down/50?cb=20250802150120",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -2001,22 +2252,25 @@
       "magicDef": 0
     },
     "skills": [],
-    "updatedAt": "2026-05-31T06:33:34.867862+00:00"
+    "updatedAt": "2026-12-21T18:45:16.838787+00:00"
   },
   {
     "heroId": 83,
-    "name": "Bruno",
-    "title": "",
+    "name": "X.Borg",
+    "title": "the Firaga Armor",
     "role": "Fighter",
     "damageType": "physical",
-    "playStyle": "poke",
+    "playStyle": "sustain",
     "mobility": "medium",
     "crowdControl": "soft",
     "range": "melee",
     "survivability": "medium",
     "powerSpike": "mid",
-    "tags": [],
-    "imageUrl": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
+    "tags": [
+      "regen",
+      "burst"
+    ],
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/7/7a/Hero831-icon.png/revision/latest/scale-to-width-down/50?cb=20241021153015",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -2025,24 +2279,26 @@
       "magicDef": 0
     },
     "skills": [],
-    "updatedAt": "2026-05-31T06:33:45.857808+00:00"
+    "updatedAt": "2026-12-21T18:45:17.341039+00:00"
   },
   {
     "heroId": 84,
-    "name": "Carmilla",
-    "title": "",
-    "role": "Fighter",
+    "name": "Ling",
+    "title": "the Cyan Finch",
+    "role": "Assassin",
     "damageType": "physical",
-    "playStyle": "poke",
-    "mobility": "medium",
-    "crowdControl": "hard",
+    "playStyle": "burst",
+    "mobility": "high",
+    "crowdControl": "none",
     "range": "melee",
-    "survivability": "medium",
+    "survivability": "low",
     "powerSpike": "mid",
     "tags": [
-      "heal"
+      "chase",
+      "burst",
+      "stealth"
     ],
-    "imageUrl": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/c/ca/Hero841-icon.png/revision/latest/scale-to-width-down/50?cb=20241021153020",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -2051,22 +2307,26 @@
       "magicDef": 0
     },
     "skills": [],
-    "updatedAt": "2026-05-31T06:33:56.608781+00:00"
+    "updatedAt": "2026-12-21T18:45:17.918700+00:00"
   },
   {
     "heroId": 85,
-    "name": "Cecilion",
-    "title": "",
+    "name": "Dyrroth",
+    "title": "the Prince of the Abyss",
     "role": "Fighter",
     "damageType": "physical",
-    "playStyle": "burst",
+    "playStyle": "sustain",
     "mobility": "medium",
     "crowdControl": "soft",
     "range": "melee",
     "survivability": "medium",
-    "powerSpike": "late",
-    "tags": [],
-    "imageUrl": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
+    "powerSpike": "mid",
+    "tags": [
+      "charge",
+      "burst",
+      "true_damage"
+    ],
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/6/62/Hero851-icon.png/revision/latest/scale-to-width-down/50?cb=20250917081355",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -2075,22 +2335,25 @@
       "magicDef": 0
     },
     "skills": [],
-    "updatedAt": "2026-05-31T06:34:08.286730+00:00"
+    "updatedAt": "2026-12-21T18:45:18.483988+00:00"
   },
   {
     "heroId": 86,
-    "name": "Chang'e",
-    "title": "",
-    "role": "Fighter",
-    "damageType": "physical",
-    "playStyle": "poke",
+    "name": "Lylia",
+    "title": "the Little Witch",
+    "role": "Mage",
+    "damageType": "magic",
+    "playStyle": "burst",
     "mobility": "medium",
-    "crowdControl": "soft",
-    "range": "melee",
-    "survivability": "medium",
+    "crowdControl": "none",
+    "range": "ranged",
+    "survivability": "low",
     "powerSpike": "mid",
-    "tags": [],
-    "imageUrl": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
+    "tags": [
+      "push",
+      "damage"
+    ],
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/a/a4/Hero861-icon.png/revision/latest/scale-to-width-down/50?cb=20241021153033",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -2099,22 +2362,26 @@
       "magicDef": 0
     },
     "skills": [],
-    "updatedAt": "2026-05-31T06:34:19.224562+00:00"
+    "updatedAt": "2026-12-21T18:45:19.036389+00:00"
   },
   {
     "heroId": 87,
-    "name": "Chou",
-    "title": "",
-    "role": "Fighter",
+    "name": "Baxia",
+    "title": "the Mystic Tortoise",
+    "role": "Tank",
     "damageType": "physical",
     "playStyle": "sustain",
-    "mobility": "high",
+    "mobility": "medium",
     "crowdControl": "hard",
     "range": "melee",
     "survivability": "medium",
-    "powerSpike": "early",
-    "tags": [],
-    "imageUrl": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
+    "powerSpike": "mid",
+    "tags": [
+      "support",
+      "damage",
+      "anti_heal"
+    ],
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/0/09/Hero871-icon.png/revision/latest/scale-to-width-down/50?cb=20241021153038",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -2123,22 +2390,25 @@
       "magicDef": 0
     },
     "skills": [],
-    "updatedAt": "2026-05-31T06:34:30.612462+00:00"
+    "updatedAt": "2026-12-21T18:45:19.521067+00:00"
   },
   {
     "heroId": 88,
-    "name": "Claude",
-    "title": "",
+    "name": "Masha",
+    "title": "the Wild-oats Fist",
     "role": "Fighter",
     "damageType": "physical",
-    "playStyle": "poke",
-    "mobility": "high",
+    "playStyle": "sustain",
+    "mobility": "medium",
     "crowdControl": "soft",
     "range": "melee",
     "survivability": "medium",
-    "powerSpike": "late",
-    "tags": [],
-    "imageUrl": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
+    "powerSpike": "mid",
+    "tags": [
+      "push",
+      "damage"
+    ],
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/c/c5/Hero881-icon.png/revision/latest/scale-to-width-down/50?cb=20260918142337",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -2147,22 +2417,25 @@
       "magicDef": 0
     },
     "skills": [],
-    "updatedAt": "2026-05-31T06:34:41.333625+00:00"
+    "updatedAt": "2026-12-21T18:45:20.026007+00:00"
   },
   {
     "heroId": 89,
-    "name": "Clint",
-    "title": "",
-    "role": "Fighter",
+    "name": "Wanwan",
+    "title": "the Agile Tiger",
+    "role": "Marksman",
     "damageType": "physical",
     "playStyle": "poke",
-    "mobility": "medium",
-    "crowdControl": "hard",
-    "range": "melee",
-    "survivability": "medium",
-    "powerSpike": "mid",
-    "tags": [],
-    "imageUrl": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
+    "mobility": "high",
+    "crowdControl": "none",
+    "range": "ranged",
+    "survivability": "low",
+    "powerSpike": "late",
+    "tags": [
+      "finisher",
+      "burst"
+    ],
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/2/24/Hero891-icon.png/revision/latest/scale-to-width-down/50?cb=20250118142135",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -2171,22 +2444,29 @@
       "magicDef": 0
     },
     "skills": [],
-    "updatedAt": "2026-05-31T06:34:51.807983+00:00"
+    "updatedAt": "2026-12-21T18:45:20.603776+00:00"
   },
   {
     "heroId": 90,
-    "name": "Cyclops",
-    "title": "",
+    "name": "Silvanna",
+    "title": "the Imperial Knightess",
     "role": "Fighter",
     "damageType": "physical",
     "playStyle": "sustain",
-    "mobility": "medium",
-    "crowdControl": "soft",
+    "mobility": "high",
+    "crowdControl": "hard",
     "range": "melee",
     "survivability": "medium",
     "powerSpike": "mid",
-    "tags": [],
-    "imageUrl": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
+    "tags": [
+      "initiator",
+      "magic damage",
+      "shield",
+      "summon",
+      "true_damage",
+      "anti_heal"
+    ],
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/4/40/Hero901-icon.png/revision/latest/scale-to-width-down/50?cb=20241021153056",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -2195,24 +2475,25 @@
       "magicDef": 0
     },
     "skills": [],
-    "updatedAt": "2026-05-31T06:35:03.984247+00:00"
+    "updatedAt": "2026-12-21T18:45:21.145185+00:00"
   },
   {
     "heroId": 91,
-    "name": "Diggie",
-    "title": "",
-    "role": "Fighter",
-    "damageType": "physical",
-    "playStyle": "poke",
+    "name": "Cecilion",
+    "title": "the Embrace of Night",
+    "role": "Mage",
+    "damageType": "magic",
+    "playStyle": "burst",
     "mobility": "medium",
-    "crowdControl": "hard",
-    "range": "melee",
-    "survivability": "medium",
-    "powerSpike": "mid",
+    "crowdControl": "none",
+    "range": "ranged",
+    "survivability": "low",
+    "powerSpike": "late",
     "tags": [
-      "heal"
+      "poke",
+      "burst"
     ],
-    "imageUrl": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/8/85/Hero911-icon.png/revision/latest/scale-to-width-down/50?cb=20241021153102",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -2221,25 +2502,26 @@
       "magicDef": 0
     },
     "skills": [],
-    "updatedAt": "2026-05-31T06:35:14.555180+00:00"
+    "updatedAt": "2026-12-21T18:45:21.733452+00:00"
   },
   {
     "heroId": 92,
-    "name": "Esmeralda",
-    "title": "",
-    "role": "Fighter",
+    "name": "Carmilla",
+    "title": "the Shadow of Twilight",
+    "role": "Support",
     "damageType": "physical",
-    "playStyle": "sustain",
+    "playStyle": "poke",
     "mobility": "medium",
-    "crowdControl": "soft",
-    "range": "melee",
-    "survivability": "medium",
+    "crowdControl": "hard",
+    "range": "ranged",
+    "survivability": "low",
     "powerSpike": "mid",
     "tags": [
-      "shield",
-      "anti_heal"
+      "crowd control",
+      "damage",
+      "heal"
     ],
-    "imageUrl": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/2/23/Hero921-icon.png/revision/latest/scale-to-width-down/50?cb=20241021153106",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -2248,24 +2530,26 @@
       "magicDef": 0
     },
     "skills": [],
-    "updatedAt": "2026-05-31T06:35:26.671574+00:00"
+    "updatedAt": "2026-12-21T18:45:22.350253+00:00"
   },
   {
     "heroId": 93,
-    "name": "Estes",
-    "title": "",
-    "role": "Fighter",
+    "name": "Atlas",
+    "title": "the Ocean Gladiator",
+    "role": "Tank",
     "damageType": "physical",
-    "playStyle": "poke",
+    "playStyle": "sustain",
     "mobility": "medium",
-    "crowdControl": "soft",
+    "crowdControl": "hard",
     "range": "melee",
     "survivability": "medium",
-    "powerSpike": "late",
+    "powerSpike": "mid",
     "tags": [
-      "heal"
+      "crowd control",
+      "initiator",
+      "shield"
     ],
-    "imageUrl": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/6/6e/Hero931-icon.png/revision/latest/scale-to-width-down/50?cb=20241021153111",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -2274,22 +2558,26 @@
       "magicDef": 0
     },
     "skills": [],
-    "updatedAt": "2026-05-31T06:35:36.813992+00:00"
+    "updatedAt": "2026-12-21T18:45:22.901497+00:00"
   },
   {
     "heroId": 94,
-    "name": "Eudora",
-    "title": "",
-    "role": "Fighter",
+    "name": "Popol and Kupa",
+    "title": "the Icefield Companions",
+    "role": "Marksman",
     "damageType": "physical",
-    "playStyle": "burst",
+    "playStyle": "poke",
     "mobility": "medium",
-    "crowdControl": "soft",
-    "range": "melee",
-    "survivability": "medium",
+    "crowdControl": "none",
+    "range": "ranged",
+    "survivability": "low",
     "powerSpike": "mid",
-    "tags": [],
-    "imageUrl": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
+    "tags": [
+      "push",
+      "burst",
+      "summon"
+    ],
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/a/ab/Hero941-icon.png/revision/latest/scale-to-width-down/50?cb=20261202185737",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -2298,22 +2586,25 @@
       "magicDef": 0
     },
     "skills": [],
-    "updatedAt": "2026-05-31T06:35:47.992352+00:00"
+    "updatedAt": "2026-12-21T18:45:23.488834+00:00"
   },
   {
     "heroId": 95,
-    "name": "Fanny",
-    "title": "",
+    "name": "Yu Zhong",
+    "title": "the Black Dragon",
     "role": "Fighter",
     "damageType": "physical",
     "playStyle": "sustain",
-    "mobility": "high",
+    "mobility": "medium",
     "crowdControl": "soft",
     "range": "melee",
     "survivability": "medium",
     "powerSpike": "mid",
-    "tags": [],
-    "imageUrl": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
+    "tags": [
+      "regen",
+      "damage"
+    ],
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/5/53/Hero951-icon.png/revision/latest/scale-to-width-down/50?cb=20241021153123",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -2322,24 +2613,25 @@
       "magicDef": 0
     },
     "skills": [],
-    "updatedAt": "2026-05-31T06:35:58.379062+00:00"
+    "updatedAt": "2026-12-21T18:45:24.091962+00:00"
   },
   {
     "heroId": 96,
-    "name": "Faramis",
-    "title": "",
-    "role": "Fighter",
-    "damageType": "physical",
-    "playStyle": "sustain",
-    "mobility": "medium",
-    "crowdControl": "soft",
-    "range": "melee",
-    "survivability": "medium",
+    "name": "Luo Yi",
+    "title": "the Yin-yang Geomancer",
+    "role": "Mage",
+    "damageType": "magic",
+    "playStyle": "burst",
+    "mobility": "high",
+    "crowdControl": "none",
+    "range": "ranged",
+    "survivability": "low",
     "powerSpike": "mid",
     "tags": [
-      "summon"
+      "support",
+      "crowd control"
     ],
-    "imageUrl": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/f/f0/Hero961-icon.png/revision/latest/scale-to-width-down/50?cb=20260918005444",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -2348,22 +2640,26 @@
       "magicDef": 0
     },
     "skills": [],
-    "updatedAt": "2026-05-31T06:36:08.514328+00:00"
+    "updatedAt": "2026-12-21T18:45:24.565549+00:00"
   },
   {
     "heroId": 97,
-    "name": "Freya",
-    "title": "",
-    "role": "Fighter",
+    "name": "Benedetta",
+    "title": "the Shadow Ranger",
+    "role": "Assassin",
     "damageType": "physical",
-    "playStyle": "sustain",
-    "mobility": "medium",
-    "crowdControl": "soft",
+    "playStyle": "burst",
+    "mobility": "high",
+    "crowdControl": "none",
     "range": "melee",
-    "survivability": "medium",
+    "survivability": "low",
     "powerSpike": "mid",
-    "tags": [],
-    "imageUrl": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
+    "tags": [
+      "chase",
+      "burst",
+      "stealth"
+    ],
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/4/47/Hero971-icon.png/revision/latest/scale-to-width-down/50?cb=20241021153134",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -2372,12 +2668,12 @@
       "magicDef": 0
     },
     "skills": [],
-    "updatedAt": "2026-05-31T06:36:19.674692+00:00"
+    "updatedAt": "2026-12-21T18:45:25.184779+00:00"
   },
   {
     "heroId": 98,
-    "name": "Gord",
-    "title": "",
+    "name": "Khaleed",
+    "title": "the Desert Scimitar",
     "role": "Fighter",
     "damageType": "physical",
     "playStyle": "sustain",
@@ -2385,9 +2681,12 @@
     "crowdControl": "soft",
     "range": "melee",
     "survivability": "medium",
-    "powerSpike": "mid",
-    "tags": [],
-    "imageUrl": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
+    "powerSpike": "early",
+    "tags": [
+      "damage",
+      "regen"
+    ],
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/d/d2/Hero981-icon.png/revision/latest/scale-to-width-down/50?cb=20241021153140",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -2396,22 +2695,28 @@
       "magicDef": 0
     },
     "skills": [],
-    "updatedAt": "2026-05-31T06:36:29.195768+00:00"
+    "updatedAt": "2026-12-21T18:45:25.671765+00:00"
   },
   {
     "heroId": 99,
-    "name": "Granger",
-    "title": "",
-    "role": "Fighter",
+    "name": "Barats",
+    "title": "the Dino Rider",
+    "role": "Tank",
     "damageType": "physical",
-    "playStyle": "poke",
-    "mobility": "medium",
-    "crowdControl": "soft",
+    "playStyle": "sustain",
+    "mobility": "high",
+    "crowdControl": "hard",
     "range": "melee",
     "survivability": "medium",
     "powerSpike": "mid",
-    "tags": [],
-    "imageUrl": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
+    "tags": [
+      "damage",
+      "crowd control",
+      "shield",
+      "summon",
+      "anti_heal"
+    ],
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/1/1a/Hero991-icon.png/revision/latest/scale-to-width-down/50?cb=20241021153146",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -2420,24 +2725,25 @@
       "magicDef": 0
     },
     "skills": [],
-    "updatedAt": "2026-05-31T06:36:37.930768+00:00"
+    "updatedAt": "2026-12-21T18:45:26.228157+00:00"
   },
   {
     "heroId": 100,
-    "name": "Grock",
-    "title": "",
-    "role": "Fighter",
+    "name": "Brody",
+    "title": "the  Lone Star",
+    "role": "Marksman",
     "damageType": "physical",
-    "playStyle": "sustain",
+    "playStyle": "poke",
     "mobility": "medium",
-    "crowdControl": "hard",
-    "range": "melee",
-    "survivability": "medium",
-    "powerSpike": "mid",
+    "crowdControl": "none",
+    "range": "ranged",
+    "survivability": "low",
+    "powerSpike": "late",
     "tags": [
-      "shield"
+      "burst",
+      "finisher"
     ],
-    "imageUrl": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/1/12/Hero1001-icon.png/revision/latest/scale-to-width-down/50?cb=20260916131929",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -2446,22 +2752,25 @@
       "magicDef": 0
     },
     "skills": [],
-    "updatedAt": "2026-05-31T06:36:46.245017+00:00"
+    "updatedAt": "2026-12-21T18:45:26.801537+00:00"
   },
   {
     "heroId": 101,
-    "name": "Hanabi",
-    "title": "",
-    "role": "Fighter",
-    "damageType": "physical",
+    "name": "Yve",
+    "title": "the Astrowarden",
+    "role": "Mage",
+    "damageType": "magic",
     "playStyle": "poke",
-    "mobility": "medium",
-    "crowdControl": "soft",
-    "range": "melee",
-    "survivability": "medium",
-    "powerSpike": "late",
-    "tags": [],
-    "imageUrl": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
+    "mobility": "low",
+    "crowdControl": "none",
+    "range": "ranged",
+    "survivability": "low",
+    "powerSpike": "mid",
+    "tags": [
+      "burst",
+      "poke"
+    ],
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/c/cd/Hero1011-icon.png/revision/latest/scale-to-width-down/50?cb=20241021153157",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -2470,22 +2779,28 @@
       "magicDef": 0
     },
     "skills": [],
-    "updatedAt": "2026-05-31T06:36:56.606007+00:00"
+    "updatedAt": "2026-12-21T18:45:27.367104+00:00"
   },
   {
     "heroId": 102,
-    "name": "Hanzo",
-    "title": "",
-    "role": "Fighter",
+    "name": "Mathilda",
+    "title": "the Swift Plume",
+    "role": "Support",
     "damageType": "physical",
     "playStyle": "sustain",
     "mobility": "high",
-    "crowdControl": "soft",
-    "range": "melee",
-    "survivability": "medium",
-    "powerSpike": "mid",
-    "tags": [],
-    "imageUrl": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
+    "crowdControl": "hard",
+    "range": "ranged",
+    "survivability": "low",
+    "powerSpike": "early",
+    "tags": [
+      "initiator",
+      "guard",
+      "heal",
+      "shield",
+      "anti_heal"
+    ],
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/c/cf/Hero1021-icon.png/revision/latest/scale-to-width-down/50?cb=20241021153203",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -2494,22 +2809,25 @@
       "magicDef": 0
     },
     "skills": [],
-    "updatedAt": "2026-05-31T06:37:06.836016+00:00"
+    "updatedAt": "2026-12-21T18:45:27.932738+00:00"
   },
   {
     "heroId": 103,
-    "name": "Harith",
-    "title": "",
+    "name": "Paquito",
+    "title": "the  Heavenly Fist",
     "role": "Fighter",
     "damageType": "physical",
-    "playStyle": "burst",
-    "mobility": "medium",
+    "playStyle": "sustain",
+    "mobility": "high",
     "crowdControl": "soft",
     "range": "melee",
     "survivability": "medium",
-    "powerSpike": "mid",
-    "tags": [],
-    "imageUrl": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
+    "powerSpike": "early",
+    "tags": [
+      "chase",
+      "damage"
+    ],
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/3/35/Hero1031-icon.png/revision/latest/scale-to-width-down/50?cb=20260925051951",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -2518,25 +2836,28 @@
       "magicDef": 0
     },
     "skills": [],
-    "updatedAt": "2026-05-31T06:37:15.252502+00:00"
+    "updatedAt": "2026-12-21T18:45:28.744937+00:00"
   },
   {
     "heroId": 104,
-    "name": "Hayabusa",
-    "title": "",
-    "role": "Fighter",
+    "name": "Gloo",
+    "title": "the Swamp Spirits",
+    "role": "Tank",
     "damageType": "physical",
     "playStyle": "sustain",
-    "mobility": "high",
+    "mobility": "medium",
     "crowdControl": "soft",
     "range": "melee",
     "survivability": "medium",
     "powerSpike": "mid",
     "tags": [
-      "stealth",
-      "true_damage"
+      "regen",
+      "control",
+      "shield",
+      "summon",
+      "anti_heal"
     ],
-    "imageUrl": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/4/45/Hero1041-icon.png/revision/latest/scale-to-width-down/50?cb=20250402105857",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -2545,24 +2866,25 @@
       "magicDef": 0
     },
     "skills": [],
-    "updatedAt": "2026-05-31T06:37:24.314887+00:00"
+    "updatedAt": "2026-12-21T18:45:29.369816+00:00"
   },
   {
     "heroId": 105,
-    "name": "Helcurt",
-    "title": "",
-    "role": "Fighter",
+    "name": "Beatrix",
+    "title": "the Dawnbreak Soldier",
+    "role": "Marksman",
     "damageType": "physical",
-    "playStyle": "sustain",
-    "mobility": "high",
-    "crowdControl": "hard",
-    "range": "melee",
-    "survivability": "medium",
-    "powerSpike": "early",
+    "playStyle": "poke",
+    "mobility": "medium",
+    "crowdControl": "none",
+    "range": "ranged",
+    "survivability": "low",
+    "powerSpike": "mid",
     "tags": [
-      "stealth"
+      "finisher",
+      "damage"
     ],
-    "imageUrl": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/a/a9/Hero1051-icon.png/revision/latest/scale-to-width-down/50?cb=20241021153218",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -2571,12 +2893,12 @@
       "magicDef": 0
     },
     "skills": [],
-    "updatedAt": "2026-05-31T06:37:33.768852+00:00"
+    "updatedAt": "2026-12-21T18:45:29.952536+00:00"
   },
   {
     "heroId": 106,
-    "name": "Hilda",
-    "title": "",
+    "name": "Phoveus",
+    "title": "the Chains of Sin",
     "role": "Fighter",
     "damageType": "physical",
     "playStyle": "sustain",
@@ -2586,9 +2908,10 @@
     "survivability": "medium",
     "powerSpike": "mid",
     "tags": [
-      "anti_heal"
+      "regen",
+      "damage"
     ],
-    "imageUrl": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/8/88/Hero1061-icon.png/revision/latest/scale-to-width-down/50?cb=20241021153224",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -2597,24 +2920,25 @@
       "magicDef": 0
     },
     "skills": [],
-    "updatedAt": "2026-05-31T06:37:43.517078+00:00"
+    "updatedAt": "2026-12-21T18:45:31.947078+00:00"
   },
   {
     "heroId": 107,
-    "name": "Hylos",
-    "title": "",
-    "role": "Fighter",
+    "name": "Natan",
+    "title": "the Spacetime Walker",
+    "role": "Marksman",
     "damageType": "physical",
-    "playStyle": "sustain",
+    "playStyle": "poke",
     "mobility": "medium",
-    "crowdControl": "hard",
-    "range": "melee",
-    "survivability": "medium",
-    "powerSpike": "mid",
+    "crowdControl": "none",
+    "range": "ranged",
+    "survivability": "low",
+    "powerSpike": "late",
     "tags": [
-      "shield"
+      "burst",
+      "magic damage"
     ],
-    "imageUrl": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/2/25/Hero1071-icon.png/revision/latest/scale-to-width-down/50?cb=20241021153231",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -2623,22 +2947,25 @@
       "magicDef": 0
     },
     "skills": [],
-    "updatedAt": "2026-05-31T06:37:52.910462+00:00"
+    "updatedAt": "2026-12-21T18:45:32.598064+00:00"
   },
   {
     "heroId": 108,
-    "name": "Irithel",
-    "title": "",
+    "name": "Aulus",
+    "title": "the Warrior of Ferocity",
     "role": "Fighter",
     "damageType": "physical",
-    "playStyle": "poke",
+    "playStyle": "sustain",
     "mobility": "medium",
     "crowdControl": "soft",
     "range": "melee",
     "survivability": "medium",
-    "powerSpike": "late",
-    "tags": [],
-    "imageUrl": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
+    "powerSpike": "mid",
+    "tags": [
+      "damage",
+      "charge"
+    ],
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/b/bf/Hero1081-icon.png/revision/latest/scale-to-width-down/50?cb=20260423095836",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -2647,24 +2974,25 @@
       "magicDef": 0
     },
     "skills": [],
-    "updatedAt": "2026-05-31T06:38:02.434184+00:00"
+    "updatedAt": "2026-12-21T18:45:33.087454+00:00"
   },
   {
     "heroId": 109,
-    "name": "Johnson",
-    "title": "",
-    "role": "Fighter",
+    "name": "Aamon",
+    "title": "the Duke of Shards",
+    "role": "Assassin",
     "damageType": "physical",
-    "playStyle": "sustain",
+    "playStyle": "burst",
     "mobility": "medium",
-    "crowdControl": "hard",
+    "crowdControl": "none",
     "range": "melee",
-    "survivability": "medium",
+    "survivability": "low",
     "powerSpike": "mid",
     "tags": [
-      "shield"
+      "chase",
+      "magic damage"
     ],
-    "imageUrl": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/b/bc/Hero1091-icon.png/revision/latest/scale-to-width-down/50?cb=20241021153241",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -2673,22 +3001,25 @@
       "magicDef": 0
     },
     "skills": [],
-    "updatedAt": "2026-05-31T06:38:12.078265+00:00"
+    "updatedAt": "2026-12-21T18:45:33.664708+00:00"
   },
   {
     "heroId": 110,
-    "name": "Kagura",
-    "title": "",
-    "role": "Fighter",
-    "damageType": "physical",
+    "name": "Valentina",
+    "title": "the Prophetess of the Night",
+    "role": "Mage",
+    "damageType": "magic",
     "playStyle": "burst",
-    "mobility": "high",
-    "crowdControl": "soft",
-    "range": "melee",
-    "survivability": "medium",
+    "mobility": "low",
+    "crowdControl": "hard",
+    "range": "ranged",
+    "survivability": "low",
     "powerSpike": "late",
-    "tags": [],
-    "imageUrl": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
+    "tags": [
+      "burst",
+      "finisher"
+    ],
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/6/62/Hero1101-icon.png/revision/latest/scale-to-width-down/50?cb=20241021153247",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -2697,22 +3028,27 @@
       "magicDef": 0
     },
     "skills": [],
-    "updatedAt": "2026-05-31T06:38:20.381083+00:00"
+    "updatedAt": "2026-12-21T18:45:34.296144+00:00"
   },
   {
     "heroId": 111,
-    "name": "Lancelot",
-    "title": "",
-    "role": "Fighter",
+    "name": "Edith",
+    "title": "the Ancient Guard",
+    "role": "Tank",
     "damageType": "physical",
     "playStyle": "sustain",
-    "mobility": "high",
-    "crowdControl": "soft",
+    "mobility": "medium",
+    "crowdControl": "hard",
     "range": "melee",
     "survivability": "medium",
     "powerSpike": "mid",
-    "tags": [],
-    "imageUrl": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
+    "tags": [
+      "control",
+      "burst",
+      "shield",
+      "anti_heal"
+    ],
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/3/36/Hero1111-icon.png/revision/latest/scale-to-width-down/50?cb=20241021153252",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -2721,22 +3057,26 @@
       "magicDef": 0
     },
     "skills": [],
-    "updatedAt": "2026-05-31T06:38:28.707944+00:00"
+    "updatedAt": "2026-12-21T18:45:34.780407+00:00"
   },
   {
     "heroId": 112,
-    "name": "Layla",
-    "title": "",
-    "role": "Fighter",
+    "name": "Floryn",
+    "title": "the  Budding Hope",
+    "role": "Support",
     "damageType": "physical",
     "playStyle": "poke",
-    "mobility": "medium",
+    "mobility": "low",
     "crowdControl": "soft",
-    "range": "melee",
-    "survivability": "medium",
+    "range": "ranged",
+    "survivability": "low",
     "powerSpike": "late",
-    "tags": [],
-    "imageUrl": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
+    "tags": [
+      "poke",
+      "guard",
+      "heal"
+    ],
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/2/20/Hero1121-icon.png/revision/latest/scale-to-width-down/50?cb=20241021153258",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -2745,12 +3085,12 @@
       "magicDef": 0
     },
     "skills": [],
-    "updatedAt": "2026-05-31T06:38:37.215565+00:00"
+    "updatedAt": "2026-12-21T18:45:35.271697+00:00"
   },
   {
     "heroId": 113,
-    "name": "Leomord",
-    "title": "",
+    "name": "Yin",
+    "title": "the Martial Genius",
     "role": "Fighter",
     "damageType": "physical",
     "playStyle": "sustain",
@@ -2759,8 +3099,11 @@
     "range": "melee",
     "survivability": "medium",
     "powerSpike": "mid",
-    "tags": [],
-    "imageUrl": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
+    "tags": [
+      "burst",
+      "control"
+    ],
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/b/b5/Hero1131-icon.png/revision/latest/scale-to-width-down/50?cb=20241021153303",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -2769,24 +3112,25 @@
       "magicDef": 0
     },
     "skills": [],
-    "updatedAt": "2026-05-31T06:38:45.357556+00:00"
+    "updatedAt": "2026-12-21T18:45:35.941349+00:00"
   },
   {
     "heroId": 114,
-    "name": "Ling",
-    "title": "",
-    "role": "Fighter",
+    "name": "Melissa",
+    "title": "the Cursed Needle",
+    "role": "Marksman",
     "damageType": "physical",
-    "playStyle": "sustain",
-    "mobility": "high",
-    "crowdControl": "soft",
-    "range": "melee",
-    "survivability": "medium",
-    "powerSpike": "mid",
+    "playStyle": "poke",
+    "mobility": "medium",
+    "crowdControl": "none",
+    "range": "ranged",
+    "survivability": "low",
+    "powerSpike": "late",
     "tags": [
-      "stealth"
+      "finisher",
+      "damage"
     ],
-    "imageUrl": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/0/09/Hero1141-icon.png/revision/latest/scale-to-width-down/50?cb=20241021153310",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -2795,24 +3139,26 @@
       "magicDef": 0
     },
     "skills": [],
-    "updatedAt": "2026-05-31T06:38:53.377544+00:00"
+    "updatedAt": "2026-12-21T18:45:36.550770+00:00"
   },
   {
     "heroId": 115,
-    "name": "Lunox",
-    "title": "",
-    "role": "Fighter",
-    "damageType": "physical",
+    "name": "Xavier",
+    "title": "the Defier of Light",
+    "role": "Mage",
+    "damageType": "magic",
     "playStyle": "burst",
     "mobility": "medium",
-    "crowdControl": "soft",
-    "range": "melee",
-    "survivability": "medium",
+    "crowdControl": "none",
+    "range": "ranged",
+    "survivability": "low",
     "powerSpike": "late",
     "tags": [
+      "damage",
+      "guard",
       "true_damage"
     ],
-    "imageUrl": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/8/80/Hero1151-icon.png/revision/latest/scale-to-width-down/50?cb=20241021153316",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -2821,22 +3167,25 @@
       "magicDef": 0
     },
     "skills": [],
-    "updatedAt": "2026-05-31T06:39:02.420183+00:00"
+    "updatedAt": "2026-12-21T18:45:37.034496+00:00"
   },
   {
     "heroId": 116,
-    "name": "Luo Yi",
-    "title": "",
-    "role": "Fighter",
+    "name": "Julian",
+    "title": "the Scarlet Raven",
+    "role": "Assassin",
     "damageType": "physical",
-    "playStyle": "sustain",
-    "mobility": "high",
-    "crowdControl": "soft",
+    "playStyle": "burst",
+    "mobility": "medium",
+    "crowdControl": "none",
     "range": "melee",
-    "survivability": "medium",
+    "survivability": "low",
     "powerSpike": "mid",
-    "tags": [],
-    "imageUrl": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
+    "tags": [
+      "chase",
+      "magic damage"
+    ],
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/c/c2/Hero1161-icon.png/revision/latest/scale-to-width-down/50?cb=20241021153321",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -2845,22 +3194,25 @@
       "magicDef": 0
     },
     "skills": [],
-    "updatedAt": "2026-05-31T06:39:10.755385+00:00"
+    "updatedAt": "2026-12-21T18:45:37.655388+00:00"
   },
   {
     "heroId": 117,
-    "name": "Lylia",
-    "title": "",
-    "role": "Fighter",
+    "name": "Fredrinn",
+    "title": "the Rogue Appraiser",
+    "role": "Tank",
     "damageType": "physical",
-    "playStyle": "burst",
+    "playStyle": "sustain",
     "mobility": "medium",
     "crowdControl": "soft",
     "range": "melee",
     "survivability": "medium",
     "powerSpike": "mid",
-    "tags": [],
-    "imageUrl": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
+    "tags": [
+      "damage",
+      "chase"
+    ],
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/f/f4/Hero1171-icon.png/revision/latest/scale-to-width-down/50?cb=20241021153327",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -2869,24 +3221,25 @@
       "magicDef": 0
     },
     "skills": [],
-    "updatedAt": "2026-05-31T06:39:18.685005+00:00"
+    "updatedAt": "2026-12-21T18:45:38.185572+00:00"
   },
   {
     "heroId": 118,
-    "name": "Martis",
-    "title": "",
-    "role": "Fighter",
+    "name": "Joy",
+    "title": "the Flash of Miracle",
+    "role": "Assassin",
     "damageType": "physical",
-    "playStyle": "sustain",
-    "mobility": "medium",
-    "crowdControl": "soft",
+    "playStyle": "burst",
+    "mobility": "high",
+    "crowdControl": "none",
     "range": "melee",
-    "survivability": "medium",
-    "powerSpike": "mid",
+    "survivability": "low",
+    "powerSpike": "early",
     "tags": [
-      "true_damage"
+      "chase",
+      "damage"
     ],
-    "imageUrl": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/c/c1/Hero1181-icon.png/revision/latest/scale-to-width-down/50?cb=20241021153333",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -2895,22 +3248,25 @@
       "magicDef": 0
     },
     "skills": [],
-    "updatedAt": "2026-05-31T06:39:27.250995+00:00"
+    "updatedAt": "2026-12-21T18:45:38.775708+00:00"
   },
   {
     "heroId": 119,
-    "name": "Miya",
-    "title": "",
-    "role": "Fighter",
-    "damageType": "physical",
-    "playStyle": "poke",
-    "mobility": "medium",
-    "crowdControl": "soft",
-    "range": "melee",
-    "survivability": "medium",
+    "name": "Novaria",
+    "title": "the Star Rebel",
+    "role": "Mage",
+    "damageType": "magic",
+    "playStyle": "burst",
+    "mobility": "low",
+    "crowdControl": "none",
+    "range": "ranged",
+    "survivability": "low",
     "powerSpike": "late",
-    "tags": [],
-    "imageUrl": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
+    "tags": [
+      "burst",
+      "poke"
+    ],
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/a/a1/Hero1191-icon.png/revision/latest/scale-to-width-down/50?cb=20241021153339",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -2919,12 +3275,12 @@
       "magicDef": 0
     },
     "skills": [],
-    "updatedAt": "2026-05-31T06:39:34.975843+00:00"
+    "updatedAt": "2026-12-21T18:45:39.313275+00:00"
   },
   {
     "heroId": 120,
-    "name": "Moskov",
-    "title": "",
+    "name": "Arlott",
+    "title": "the Lone Lancer",
     "role": "Fighter",
     "damageType": "physical",
     "playStyle": "sustain",
@@ -2932,9 +3288,12 @@
     "crowdControl": "soft",
     "range": "melee",
     "survivability": "medium",
-    "powerSpike": "late",
-    "tags": [],
-    "imageUrl": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
+    "powerSpike": "mid",
+    "tags": [
+      "charge",
+      "burst"
+    ],
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/2/22/Hero1201-icon.png/revision/latest/scale-to-width-down/50?cb=20241021153344",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -2943,24 +3302,25 @@
       "magicDef": 0
     },
     "skills": [],
-    "updatedAt": "2026-05-31T06:39:43.227966+00:00"
+    "updatedAt": "2026-12-21T18:45:39.869954+00:00"
   },
   {
     "heroId": 121,
-    "name": "Natalia",
-    "title": "",
-    "role": "Fighter",
+    "name": "Ixia",
+    "title": "the Arclight Outlaw",
+    "role": "Marksman",
     "damageType": "physical",
-    "playStyle": "sustain",
-    "mobility": "high",
-    "crowdControl": "soft",
-    "range": "melee",
-    "survivability": "medium",
+    "playStyle": "poke",
+    "mobility": "medium",
+    "crowdControl": "none",
+    "range": "ranged",
+    "survivability": "low",
     "powerSpike": "mid",
     "tags": [
-      "stealth"
+      "finisher",
+      "damage"
     ],
-    "imageUrl": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/a/a2/Hero1211-icon.png/revision/latest/scale-to-width-down/50?cb=20241021153350",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -2969,22 +3329,25 @@
       "magicDef": 0
     },
     "skills": [],
-    "updatedAt": "2026-05-31T06:39:51.528115+00:00"
+    "updatedAt": "2026-12-21T18:45:40.487709+00:00"
   },
   {
     "heroId": 122,
-    "name": "Pharsa",
-    "title": "",
-    "role": "Fighter",
+    "name": "Nolan",
+    "title": "the Cosmic Wayfinder",
+    "role": "Assassin",
     "damageType": "physical",
-    "playStyle": "poke",
-    "mobility": "medium",
-    "crowdControl": "hard",
+    "playStyle": "burst",
+    "mobility": "high",
+    "crowdControl": "none",
     "range": "melee",
-    "survivability": "medium",
-    "powerSpike": "late",
-    "tags": [],
-    "imageUrl": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
+    "survivability": "low",
+    "powerSpike": "early",
+    "tags": [
+      "chase",
+      "burst"
+    ],
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/e/e1/Hero1221-icon.png/revision/latest/scale-to-width-down/50?cb=20241021153356",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -2993,25 +3356,25 @@
       "magicDef": 0
     },
     "skills": [],
-    "updatedAt": "2026-05-31T06:40:00.261989+00:00"
+    "updatedAt": "2026-12-21T18:45:41.020675+00:00"
   },
   {
     "heroId": 123,
-    "name": "Rafaela",
-    "title": "",
+    "name": "Cici",
+    "title": "the Buoyant Performer",
     "role": "Fighter",
     "damageType": "physical",
-    "playStyle": "poke",
+    "playStyle": "sustain",
     "mobility": "medium",
     "crowdControl": "soft",
     "range": "melee",
     "survivability": "medium",
-    "powerSpike": "late",
+    "powerSpike": "mid",
     "tags": [
-      "heal",
-      "shield"
+      "damage",
+      "regen"
     ],
-    "imageUrl": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/6/65/Hero1231-icon.png/revision/latest/scale-to-width-down/50?cb=20241021153402",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -3020,76 +3383,80 @@
       "magicDef": 0
     },
     "skills": [],
-    "updatedAt": "2026-05-31T06:40:09.841519+00:00"
+    "updatedAt": "2026-12-21T18:45:41.552024+00:00"
   },
   {
     "heroId": 124,
-    "name": "Selena",
-    "title": "",
-    "role": "Fighter",
+    "name": "Chip",
+    "title": "the Phase Technician",
+    "role": "Support",
+    "damageType": "physical",
+    "playStyle": "sustain",
+    "mobility": "high",
+    "crowdControl": "hard",
+    "range": "ranged",
+    "survivability": "low",
+    "powerSpike": "early",
+    "tags": [
+      "support",
+      "crowd control"
+    ],
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/9/94/Hero1241-icon.png/revision/latest/scale-to-width-down/50?cb=20241021153409",
+    "stats": {
+      "hp": 2500,
+      "physicalAttack": 0,
+      "magicPower": 0,
+      "physicalDef": 0,
+      "magicDef": 0
+    },
+    "skills": [],
+    "updatedAt": "2026-12-21T18:45:42.072815+00:00"
+  },
+  {
+    "heroId": 125,
+    "name": "Zhuxin",
+    "title": "the Beacon of Spirits",
+    "role": "Mage",
+    "damageType": "magic",
+    "playStyle": "burst",
+    "mobility": "low",
+    "crowdControl": "none",
+    "range": "ranged",
+    "survivability": "low",
+    "powerSpike": "mid",
+    "tags": [
+      "damage",
+      "crowd control"
+    ],
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/0/05/Hero1251-icon.png/revision/latest/scale-to-width-down/50?cb=20250406000840",
+    "stats": {
+      "hp": 2500,
+      "physicalAttack": 0,
+      "magicPower": 0,
+      "physicalDef": 0,
+      "magicDef": 0
+    },
+    "skills": [],
+    "updatedAt": "2026-12-21T18:45:42.580480+00:00"
+  },
+  {
+    "heroId": 126,
+    "name": "Suyou",
+    "title": "the Mask of the Immortal",
+    "role": "Assassin",
     "damageType": "physical",
     "playStyle": "burst",
     "mobility": "high",
     "crowdControl": "hard",
     "range": "melee",
-    "survivability": "medium",
-    "powerSpike": "early",
-    "tags": [
-      "stealth"
-    ],
-    "imageUrl": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
-    "stats": {
-      "hp": 2500,
-      "physicalAttack": 0,
-      "magicPower": 0,
-      "physicalDef": 0,
-      "magicDef": 0
-    },
-    "skills": [],
-    "updatedAt": "2026-05-31T06:40:18.522496+00:00"
-  },
-  {
-    "heroId": 125,
-    "name": "Sun",
-    "title": "",
-    "role": "Fighter",
-    "damageType": "physical",
-    "playStyle": "sustain",
-    "mobility": "medium",
-    "crowdControl": "soft",
-    "range": "melee",
-    "survivability": "medium",
-    "powerSpike": "late",
-    "tags": [
-      "summon"
-    ],
-    "imageUrl": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
-    "stats": {
-      "hp": 2500,
-      "physicalAttack": 0,
-      "magicPower": 0,
-      "physicalDef": 0,
-      "magicDef": 0
-    },
-    "skills": [],
-    "updatedAt": "2026-05-31T06:40:27.056870+00:00"
-  },
-  {
-    "heroId": 126,
-    "name": "Terizla",
-    "title": "",
-    "role": "Fighter",
-    "damageType": "physical",
-    "playStyle": "sustain",
-    "mobility": "medium",
-    "crowdControl": "soft",
-    "range": "melee",
-    "survivability": "medium",
+    "survivability": "low",
     "powerSpike": "mid",
     "tags": [
-      "anti_heal"
+      "chase",
+      "burst",
+      "true_damage"
     ],
-    "imageUrl": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/c/c4/Hero1261-icon.png/revision/latest/scale-to-width-down/50?cb=20241021153421",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -3098,12 +3465,12 @@
       "magicDef": 0
     },
     "skills": [],
-    "updatedAt": "2026-05-31T06:40:34.744490+00:00"
+    "updatedAt": "2026-12-21T18:45:43.087203+00:00"
   },
   {
     "heroId": 127,
-    "name": "Thamuz",
-    "title": "",
+    "name": "Lukas",
+    "title": "the Beast of Light",
     "role": "Fighter",
     "damageType": "physical",
     "playStyle": "sustain",
@@ -3113,9 +3480,10 @@
     "survivability": "medium",
     "powerSpike": "mid",
     "tags": [
-      "anti_heal"
+      "regen",
+      "damage"
     ],
-    "imageUrl": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/1/1c/Hero1271-icon.png/revision/latest/scale-to-width-down/50?cb=20250125233414",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -3124,12 +3492,93 @@
       "magicDef": 0
     },
     "skills": [],
-    "updatedAt": "2026-05-31T06:40:42.892657+00:00"
+    "updatedAt": "2026-12-21T18:45:43.735745+00:00"
   },
   {
     "heroId": 128,
-    "name": "Uranus",
-    "title": "",
+    "name": "Kalea",
+    "title": "the Surging Wave",
+    "role": "Support",
+    "damageType": "physical",
+    "playStyle": "poke",
+    "mobility": "low",
+    "crowdControl": "soft",
+    "range": "ranged",
+    "survivability": "low",
+    "powerSpike": "mid",
+    "tags": [
+      "control",
+      "regen"
+    ],
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/5/56/Hero1281-icon.png/revision/latest/scale-to-width-down/50?cb=20250402015050",
+    "stats": {
+      "hp": 2500,
+      "physicalAttack": 0,
+      "magicPower": 0,
+      "physicalDef": 0,
+      "magicDef": 0
+    },
+    "skills": [],
+    "updatedAt": "2026-12-21T18:45:44.287168+00:00"
+  },
+  {
+    "heroId": 129,
+    "name": "Zetian",
+    "title": "the Celestial Empress",
+    "role": "Mage",
+    "damageType": "magic",
+    "playStyle": "burst",
+    "mobility": "low",
+    "crowdControl": "none",
+    "range": "ranged",
+    "survivability": "low",
+    "powerSpike": "mid",
+    "tags": [
+      "damage",
+      "crowd control"
+    ],
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/5/5c/Hero1291-icon.png/revision/latest/scale-to-width-down/50?cb=20250402020310",
+    "stats": {
+      "hp": 2500,
+      "physicalAttack": 0,
+      "magicPower": 0,
+      "physicalDef": 0,
+      "magicDef": 0
+    },
+    "skills": [],
+    "updatedAt": "2026-12-21T18:45:44.806419+00:00"
+  },
+  {
+    "heroId": 130,
+    "name": "Obsidia",
+    "title": "the Sovereign of Dark's End",
+    "role": "Marksman",
+    "damageType": "physical",
+    "playStyle": "poke",
+    "mobility": "low",
+    "crowdControl": "none",
+    "range": "ranged",
+    "survivability": "low",
+    "powerSpike": "mid",
+    "tags": [
+      "finisher",
+      "damage"
+    ],
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/9/9b/Hero1301-icon.png/revision/latest/scale-to-width-down/50?cb=20250928040150",
+    "stats": {
+      "hp": 2500,
+      "physicalAttack": 0,
+      "magicPower": 0,
+      "physicalDef": 0,
+      "magicDef": 0
+    },
+    "skills": [],
+    "updatedAt": "2026-12-21T18:45:45.297266+00:00"
+  },
+  {
+    "heroId": 131,
+    "name": "Sora",
+    "title": "the Shifting Cloud",
     "role": "Fighter",
     "damageType": "physical",
     "playStyle": "sustain",
@@ -3138,8 +3587,11 @@
     "range": "melee",
     "survivability": "medium",
     "powerSpike": "mid",
-    "tags": [],
-    "imageUrl": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
+    "tags": [
+      "charge",
+      "burst"
+    ],
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/c/cc/Hero1311-icon.png/revision/latest/scale-to-width-down/50?cb=20251220013450",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -3148,46 +3600,52 @@
       "magicDef": 0
     },
     "skills": [],
-    "updatedAt": "2026-05-31T06:40:50.976307+00:00"
+    "updatedAt": "2026-12-21T18:45:45.812045+00:00"
   },
   {
-    "heroId": 129,
-    "name": "Vale",
-    "title": "",
-    "role": "Fighter",
+    "heroId": 132,
+    "name": "Marcel",
+    "title": "the Soul Photographer",
+    "role": "Support",
+    "damageType": "physical",
+    "playStyle": "poke",
+    "mobility": "low",
+    "crowdControl": "soft",
+    "range": "ranged",
+    "survivability": "low",
+    "powerSpike": "mid",
+    "tags": [
+      "crowd control",
+      "support"
+    ],
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/e/ee/Hero1321-icon.png/revision/latest/scale-to-width-down/50?cb=20260312135432",
+    "stats": {
+      "hp": 2500,
+      "physicalAttack": 0,
+      "magicPower": 0,
+      "physicalDef": 0,
+      "magicDef": 0
+    },
+    "skills": [],
+    "updatedAt": "2026-12-21T18:45:46.337386+00:00"
+  },
+  {
+    "heroId": 133,
+    "name": "Hirara",
+    "title": "the Fallen Scarlet",
+    "role": "Assassin",
     "damageType": "physical",
     "playStyle": "burst",
     "mobility": "medium",
-    "crowdControl": "hard",
+    "crowdControl": "none",
     "range": "melee",
-    "survivability": "medium",
-    "powerSpike": "late",
-    "tags": [],
-    "imageUrl": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
-    "stats": {
-      "hp": 2500,
-      "physicalAttack": 0,
-      "magicPower": 0,
-      "physicalDef": 0,
-      "magicDef": 0
-    },
-    "skills": [],
-    "updatedAt": "2026-05-31T06:40:58.431231+00:00"
-  },
-  {
-    "heroId": 130,
-    "name": "Valir",
-    "title": "",
-    "role": "Fighter",
-    "damageType": "physical",
-    "playStyle": "sustain",
-    "mobility": "medium",
-    "crowdControl": "hard",
-    "range": "melee",
-    "survivability": "medium",
+    "survivability": "low",
     "powerSpike": "mid",
-    "tags": [],
-    "imageUrl": "data:image/gif;base64,R0lGODlhAQABAIABAAAAAP///yH5BAEAAAEALAAAAAABAAEAQAICTAEAOw%3D%3D",
+    "tags": [
+      "chase",
+      "finisher"
+    ],
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/0/02/Hero1331-icon.png/revision/latest/scale-to-width-down/50?cb=20260619074900",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -3196,6 +3654,6 @@
       "magicDef": 0
     },
     "skills": [],
-    "updatedAt": "2026-05-31T06:41:07.272688+00:00"
+    "updatedAt": "2026-12-21T18:45:46.879155+00:00"
   }
 ]

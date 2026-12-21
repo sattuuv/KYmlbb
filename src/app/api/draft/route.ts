@@ -29,16 +29,8 @@ export async function POST(request: NextRequest) {
     const { action, format = 'classic', heroId, blueTeamHeroes, redTeamHeroes, state: incomingState } = body;
 
     // Load heroes data
-    let allHeroes;
-    try {
-      const { connectToDatabase } = await import("@/lib/db/mongodb");
-      await connectToDatabase();
-      const Hero = (await import("@/lib/models/Hero")).default;
-      allHeroes = await Hero.find({}).lean();
-    } catch {
-      const heroesData = await import("@/data/heroes.json").then(m => m.default);
-      allHeroes = heroesData as unknown as any[];
-    }
+    const heroesData = await import("@/data/heroes.json").then(m => m.default);
+    const allHeroes = heroesData as unknown as any[];
 
     if (!allHeroes || allHeroes.length === 0) {
       return NextResponse.json(

@@ -58,7 +58,7 @@ export async function POST(request: NextRequest) {
     // Run the counter engine - it handles MongoDB fallback internally
     const standardResult = await analyzeEnemyTeam(sanitizedHeroes);
     
-    // Try to enhance with AI analysis if Gemini API key is configured
+    // Try to enhance with AI analysis if an AI provider key is configured (Groq/OpenRouter)
     let enhancedResult = standardResult;
     let aiAnalysis = null;
     let isAiEnhanced = false;

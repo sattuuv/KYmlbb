@@ -63,24 +63,27 @@ _session = requests.Session(impersonate="chrome124")
 
 
 def fetch_html(url: str) -> str:
-    """Fetch HTML with retry logic and exponential backoff."""
-    last_exc = None
-    for attempt in range(1, MAX_RETRIES + 1):
-        try:
-            resp = _session.get(url, timeout=REQUEST_TIMEOUT)
-            resp.raise_for_status()
-            return resp.text
-        except requests.RequestException as exc:
-            last_exc = exc
-            logger.warning(
-                "Attempt %d/%d failed fetching %s: %s",
-                attempt, MAX_RETRIES, url, exc,
-            )
-            if attempt < MAX_RETRIES:
-                sleep_sec = RETRY_BACKOFF ** attempt
-                logger.info("Retrying in %ds...", sleep_sec)
-                time.sleep(sleep_sec)
-    raise RuntimeError(f"Failed to fetch {url} after {MAX_RETRIES} attempts") from last_exc
+    """Fetch via MediaWiki API (parse) - Fandom blocks plain page scrapes.
+    Falls back to direct GET for non-wiki URLs."""
+    from urllib.parse import quote
+    if "/wiki/" in url:
+        page = url.split("/wiki/", 1)[1]
+        api_url = f"{BASE_URL}/api.php?action=parse&page={quote(page)}&prop=text&format=json&formatversion=2"
+        last_exc = None
+        for attempt in range(1, MAX_RETRIES + 1):
+            try:
+                resp = _session.get(api_url, timeout=REQUEST_TIMEOUT)
+                resp.raise_for_status()
+                return resp.json()["parse"]["text"]
+            except Exception as exc:
+                last_exc = exc
+                logger.warning("Attempt %d/%d failed fetching %s: %s", attempt, MAX_RETRIES, url, exc)
+                if attempt < MAX_RETRIES:
+                    time.sleep(RETRY_BACKOFF ** attempt)
+        raise RuntimeError(f"Failed to fetch {url} after {MAX_RETRIES} attempts") from last_exc
+    resp = _session.get(url, timeout=REQUEST_TIMEOUT)
+    resp.raise_for_status()
+    return resp.text
 
 
 def safe_get_text(el: Optional[Tag], strip: bool = True) -> str:
@@ -295,95 +298,49 @@ def extract_tags(soup: Tag, name_lower: str, role: str) -> List[str]:
 
 
 def scrape_hero_list() -> List[Dict[str, Any]]:
-    """
-    Scrape the MLBB hero list page to get all hero names and profile URLs.
-    Returns list of dicts with name, title, imageUrl, heroUrl.
+    """Parse the roster table (header contains 'Hero order') on List_of_heroes.
+    Columns: (blank) | Icon | Hero | Hero order | Role(s) | Specialty | Lane | Region | Price | Release.
     """
     logger.info("Fetching hero list from %s", HERO_LIST_URL)
-    html = fetch_html(HERO_LIST_URL)
-    soup = BeautifulSoup(html, "html.parser")
-
-    heroes = []
-    hero_id_counter = 1
-
-    # Strategy 1: Look for the hero gallery/table (most common Fandom structure)
-    hero_links = soup.select("a[href*='/wiki/']") or []
-    # Better: find the hero roster table
-    hero_table = soup.find("table", class_=lambda c: c and ("hero" in c.lower() or "roster" in c.lower() or "wikitable" in c.lower()))
-    
-    if hero_table:
-        rows = safe_find_all(hero_table, "tr")
-        for row in rows:
-            cells = safe_find_all(row, "td")
-            if not cells:
-                continue
-            # Find the <a> tag with hero name
-            link = safe_find(row, "a", href=True)
-            img = safe_find(row, "img", src=True)
-            if not link:
-                continue
-            
-            name = safe_get_text(link)
-            # Skip headers / non-hero entries
-            if not name or len(name) < 2:
-                continue
-            name = name.strip()
-            
-            # Filter out non-hero entries
-            skip_words = ["list", "hero", "role", "damage", "type", "cost", "special"]
-            if name.lower() in skip_words:
-                continue
-            
-            href = link.get("href", "")
-            hero_url = urljoin(BASE_URL, href) if href.startswith("/") else href
-            
-            image_url = ""
-            if img and img.get("src"):
-                image_url = img["src"] if img["src"].startswith("http") else urljoin(BASE_URL, img["src"])
-            
-            title_tag = safe_find(row, "span", class_=lambda c: c and "title" in c.lower()) if False else None
-            title = safe_get_text(title_tag) if title_tag else ""
-            
-            heroes.append({
-                "heroId": hero_id_counter,
-                "name": name,
-                "title": title,
-                "imageUrl": image_url,
-                "heroUrl": hero_url,
-            })
-            hero_id_counter += 1
-    
-    # Strategy 2: Fallback - parse all wiki links with hero-sounding names
-    if not heroes:
-        logger.warning("Hero table not found; falling back to link-based extraction.")
-        all_links = soup.find_all("a", href=True)
-        seen_names = set()
-        for link in all_links:
-            href = link.get("href", "")
-            name = safe_get_text(link)
-            if not name or len(name) < 2 or name in seen_names:
-                continue
-            # Filter: only get links that look like hero pages
-            if href.startswith("/wiki/") and ":" not in href.replace("/wiki/", ""):
-                # Check if there's an image nearby
-                parent = link.find_parent("div") or link.find_parent("td") or link
-                img = safe_find(parent, "img", src=True)
-                image_url = ""
-                if img and img.get("src"):
-                    image_url = img["src"] if img["src"].startswith("http") else urljoin(BASE_URL, img["src"])
-                hero_url = urljoin(BASE_URL, href)
-                heroes.append({
-                    "heroId": hero_id_counter,
-                    "name": name,
-                    "title": "",
-                    "imageUrl": image_url,
-                    "heroUrl": hero_url,
-                })
-                seen_names.add(name)
-                hero_id_counter += 1
-                if hero_id_counter > 130:  # Sanity cap
-                    break
-
+    soup = BeautifulSoup(fetch_html(HERO_LIST_URL), "html.parser")
+    table = None
+    for t in soup.find_all("table"):
+        headers = [safe_get_text(th).lower() for th in t.find_all("th")]
+        if any("hero order" in h for h in headers):
+            table = t
+            break
+    if table is None:
+        raise RuntimeError("Hero roster table (Hero order header) not found; refusing to guess")
+    heroes, seen = [], set()
+    for row in table.find_all("tr"):
+        cells = row.find_all("td", recursive=False)
+        if len(cells) < 6:
+            continue
+        hero_cell = cells[2]
+        bold = hero_cell.find("b")
+        link = hero_cell.find("a", href=True)
+        name = safe_get_text(bold).rstrip(",").strip() if bold else ""
+        if not name or name.lower() in seen:
+            continue
+        cell_text = safe_get_text(hero_cell)
+        title = cell_text[len(name):].lstrip(", ").strip() if cell_text.startswith(name) else ""
+        img = cells[1].find("img")
+        image_url = ""
+        if img:
+            image_url = img.get("data-src") or img.get("src") or ""
+        roles = [safe_get_text(a) for a in cells[4].find_all("a")] or [safe_get_text(cells[4])]
+        role = next((ROLE_MAP[r.lower()] for r in roles if r.lower() in ROLE_MAP), "")
+        specialties = [safe_get_text(a) for a in cells[5].find_all("a")]
+        seen.add(name.lower())
+        heroes.append({
+            "heroId": len(heroes) + 1,
+            "name": name,
+            "title": title,
+            "imageUrl": image_url,
+            "heroUrl": urljoin(BASE_URL, link["href"]) if link else f"{BASE_URL}/wiki/{name.replace(chr(32), chr(95))}",
+            "role": role,
+            "tags": [t.lower() for t in specialties if t],
+        })
     logger.info("Found %d heroes on list page", len(heroes))
     return heroes
 
@@ -422,6 +379,8 @@ def scrape_hero_details(hero: Dict[str, Any]) -> Optional[Dict[str, Any]]:
                     if value_el:
                         role = safe_get_text(value_el)
     
+    if hero.get("role"):
+        role = hero["role"]
     # Normalize role
     for key, val in ROLE_MAP.items():
         if key in role.lower():
@@ -485,7 +444,7 @@ def scrape_hero_details(hero: Dict[str, Any]) -> Optional[Dict[str, Any]]:
                         pass
 
     # --- Classify derived attributes ---
-    tags = extract_tags(soup, name_lower, role)
+    tags = list(dict.fromkeys((hero.get("tags") or []) + extract_tags(soup, name_lower, role)))
     play_style = classify_playstyle(name_lower, tags, role)
     mobility = classify_mobility(name_lower, role, tags)
     cc = classify_cc(name_lower, role, tags)
@@ -573,7 +532,7 @@ def scrape_all_heroes() -> List[Dict[str, Any]]:
                 "updatedAt": datetime.now(timezone.utc).isoformat(),
             })
         # Small delay to be polite
-        time.sleep(0.5)
+        time.sleep(0.1)
 
     return heroes
 
@@ -816,6 +775,13 @@ def main():
         logger.info("Starting hero scrape...")
         logger.info("=" * 60)
         heroes = scrape_all_heroes()
+        junk = {"history", "official server", "advanced server", "marksman", "fighter",
+                "assassin", "mage", "tank", "support", "gold lane", "exp lane", "jungle"}
+        names = [h["name"].lower() for h in heroes]
+        if len(heroes) < 100 or len(set(names)) != len(names) or junk.intersection(names):
+            logger.error("Validation failed (%d heroes, junk=%s); keeping previous data",
+                         len(heroes), sorted(junk.intersection(names)))
+            sys.exit(1)
         save_json(heroes, output_dir / "heroes.json")
         logger.info("Hero scrape complete: %d heroes", len(heroes))
 
@@ -824,6 +790,9 @@ def main():
         logger.info("Starting item scrape...")
         logger.info("=" * 60)
         items = scrape_items()
+        if len(items) < 10:
+            logger.error("Item validation failed (%d items); keeping previous data", len(items))
+            sys.exit(1)
         save_json(items, output_dir / "items.json")
         logger.info("Item scrape complete: %d items", len(items))
 
