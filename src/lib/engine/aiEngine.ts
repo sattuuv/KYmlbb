@@ -1,11 +1,11 @@
 /**
- * MLBB Counter Pro - AI Engine (Gemini Integration)
+ * MLBB Counter Pro - AI Engine (Groq primary, OpenRouter fallback)
  * ---------------------------------------------------
- * Integrates with Google's Gemini API for AI-powered counter recommendations
+ * Integrates with Groq (primary) and OpenRouter (fallback) chat APIs for AI-powered counter recommendations
  * and build suggestions.
  */
 
-import { IHero } from "@/lib/models/Hero";
+import type { IHero } from "@/types/ihero";
 import { CounterScore, ItemRecommendation } from "./counterEngine";
 
 // ---------------------------------------------------------------------------
@@ -86,13 +86,49 @@ export interface AIAnalysisResponse {
 }
 
 // ---------------------------------------------------------------------------
-// Gemini API Configuration
+// AI Provider Configuration (Groq primary, OpenRouter fallback)
 // ---------------------------------------------------------------------------
 
-const GEMINI_API_URL = "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent";
+const PROVIDERS = [
+  { name: "groq", url: "https://api.groq.com/openai/v1/chat/completions",
+    key: () => process.env.GROQ_API_KEY,
+    model: () => process.env.GROQ_MODEL || "llama-3.3-70b-versatile" },
+  { name: "openrouter", url: "https://openrouter.ai/api/v1/chat/completions",
+    key: () => process.env.OPENROUTER_API_KEY,
+    model: () => process.env.OPENROUTER_MODEL || "meta-llama/llama-3.3-70b-instruct:free" },
+];
 
-function getGeminiApiKey(): string | undefined {
-  return process.env.GEMINI_API_KEY;
+/** Groq primary, OpenRouter fallback. Returns raw model text or null. */
+async function callAI(prompt: string, maxTokens: number, temperature: number): Promise<string | null> {
+  for (const provider of PROVIDERS) {
+    const apiKey = provider.key();
+    if (!apiKey) continue;
+    try {
+      const response = await fetch(provider.url, {
+        method: "POST",
+        headers: { "Content-Type": "application/json", Authorization: `Bearer ${apiKey}` },
+        body: JSON.stringify({
+          model: provider.model(),
+          messages: [{ role: "user", content: prompt }],
+          temperature, max_tokens: maxTokens,
+          response_format: { type: "json_object" },
+        }),
+        signal: AbortSignal.timeout(20000),
+      });
+      if (!response.ok) { console.error(`${provider.name} API error:`, response.status); continue; }
+      const data: any = await response.json();
+      const text = data.choices?.[0]?.message?.content;
+      if (text) return text;
+    } catch (error) { console.error(`${provider.name} call failed:`, error); }
+  }
+  return null;
+}
+
+function parseJSON(text: string): any {
+  let jsonStr = text;
+  if (jsonStr.includes("```json")) jsonStr = jsonStr.split("```json")[1].split("```")[0].trim();
+  else if (jsonStr.includes("```")) jsonStr = jsonStr.split("```")[1].split("```")[0].trim();
+  return JSON.parse(jsonStr);
 }
 
 // ---------------------------------------------------------------------------
@@ -185,66 +221,11 @@ Provide your analysis now.`;
 // API Functions
 // ---------------------------------------------------------------------------
 
-export async function analyzeWithGemini(request: AIAnalysisRequest): Promise<AIAnalysisResponse | null> {
-  const apiKey = getGeminiApiKey();
-  
-  if (!apiKey) {
-    console.warn('Gemini API key not configured. Falling back to standard analysis.');
-    return null;
-  }
-
-  try {
-    const prompt = buildPrompt(request);
-    
-    const response = await fetch(`${GEMINI_API_URL}?key=${apiKey}`, {
-      method: 'POST',
-      headers: {
-        'Content-Type': 'application/json',
-      },
-      body: JSON.stringify({
-        contents: [{
-          parts: [{
-            text: prompt
-          }]
-        }],
-        generationConfig: {
-          temperature: 0.7,
-          topK: 40,
-          topP: 0.95,
-          maxOutputTokens: 4096,
-        },
-      }),
-    });
-
-    if (!response.ok) {
-      console.error('Gemini API error:', response.status, response.statusText);
-      return null;
-    }
-
-    const data = await response.json();
-    
-    // Extract the text response
-    const textResponse = data.candidates?.[0]?.content?.parts?.[0]?.text;
-    if (!textResponse) {
-      console.error('No text response from Gemini');
-      return null;
-    }
-
-    // Parse JSON from response (handle markdown code blocks)
-    let jsonStr = textResponse;
-    if (jsonStr.includes('```json')) {
-      jsonStr = jsonStr.split('```json')[1].split('```')[0].trim();
-    } else if (jsonStr.includes('```')) {
-      jsonStr = jsonStr.split('```')[1].split('```')[0].trim();
-    }
-
-    const analysis: AIAnalysisResponse = JSON.parse(jsonStr);
-    return analysis;
-
-  } catch (error) {
-    console.error('Error calling Gemini API:', error);
-    return null;
-  }
+export async function analyzeWithAI(request: AIAnalysisRequest): Promise<AIAnalysisResponse | null> {
+  const text = await callAI(buildPrompt(request), 4096, 0.7);
+  if (!text) return null;
+  try { return parseJSON(text) as AIAnalysisResponse; }
+  catch (error) { console.error("AI JSON parse failed:", error); return null; }
 }
 
 // ---------------------------------------------------------------------------
@@ -288,7 +269,7 @@ export async function getEnhancedCounterAnalysis(
   };
 
   // Get AI analysis
-  const aiAnalysis = await analyzeWithGemini(aiRequest);
+  const aiAnalysis = await analyzeWithAI(aiRequest);
 
   // Combine standard and AI recommendations
   const combinedRecommendations = standardCounters.map(counter => {
@@ -358,11 +339,6 @@ export async function getDraftRecommendations(
   availableHeroes: IHero[],
   turn: 'ban' | 'pick'
 ): Promise<DraftAIRecommendation | null> {
-  const apiKey = getGeminiApiKey();
-  
-  if (!apiKey) {
-    return null;
-  }
 
   const enemyStr = enemyPicks.map(h => `${h.name} (${h.role})`).join(', ') || 'None yet';
   const teamStr = teamPicks.map(h => `${h.name} (${h.role})`).join(', ') || 'None yet';
@@ -391,40 +367,9 @@ Respond with JSON:
 }`;
 
   try {
-    const response = await fetch(`${GEMINI_API_URL}?key=${apiKey}`, {
-      method: 'POST',
-      headers: {
-        'Content-Type': 'application/json',
-      },
-      body: JSON.stringify({
-        contents: [{
-          parts: [{
-            text: prompt
-          }]
-        }],
-        generationConfig: {
-          temperature: 0.5,
-          topK: 40,
-          topP: 0.95,
-          maxOutputTokens: 2048,
-        },
-      }),
-    });
-
-    if (!response.ok) return null;
-
-    const data = await response.json();
-    const textResponse = data.candidates?.[0]?.content?.parts?.[0]?.text;
+    const textResponse = await callAI(prompt, 2048, 0.5);
     if (!textResponse) return null;
-
-    let jsonStr = textResponse;
-    if (jsonStr.includes('```json')) {
-      jsonStr = jsonStr.split('```json')[1].split('```')[0].trim();
-    } else if (jsonStr.includes('```')) {
-      jsonStr = jsonStr.split('```')[1].split('```')[0].trim();
-    }
-
-    const parsed = JSON.parse(jsonStr);
+    const parsed = parseJSON(textResponse);
     
     if (turn === 'ban') {
       return {

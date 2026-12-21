@@ -28,7 +28,7 @@ export default function HeroGrid({ selectedHeroes, onHeroSelect, onHeroesLoad }:
       } catch {
         // Fallback: extract from static JSON
         const staticData = await import('@/data/heroes.json')
-        const heroesData = staticData.default as Hero[]
+        const heroesData = staticData.default as unknown as Hero[]
         setHeroes(heroesData)
         if (onHeroesLoad) {
           onHeroesLoad(heroesData)

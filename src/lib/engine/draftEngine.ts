@@ -5,7 +5,7 @@
  * Supports different draft formats (Classic, Tournament, etc.)
  */
 
-import { IHero } from "@/lib/models/Hero";
+import type { IHero } from "@/types/ihero";
 
 // ---------------------------------------------------------------------------
 // Types

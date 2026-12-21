@@ -6,7 +6,7 @@
  * Works with both MongoDB (when available) and static JSON data.
  */
 
-import { IHero } from "@/lib/models/Hero";
+import type { IHero } from "@/types/ihero";
 
 // ---------------------------------------------------------------------------
 // Types
@@ -255,26 +255,18 @@ function analyzeTeam(enemies: IHero[]) {
 }
 
 // ---------------------------------------------------------------------------
-// Main Engine - works with any array of heroes (MongoDB or static data)
+// Main Engine - static JSON dataset, refreshed daily by GitHub Action
 // ---------------------------------------------------------------------------
 
 export async function analyzeEnemyTeam(enemyHeroNames: string[], allHeroes?: IHero[]): Promise<CounterResult> {
   // If no heroes provided, try to load from MongoDB (will fail gracefully if no connection)
   if (!allHeroes) {
-    try {
-      const { connectToDatabase } = await import("@/lib/db/mongodb");
-      await connectToDatabase();
-      const Hero = (await import("@/lib/models/Hero")).default;
-      allHeroes = await Hero.find({}).lean<IHero[]>();
-    } catch {
-      // Fallback to static data if MongoDB is not available
-      const heroesData = await import("@/data/heroes.json").then(m => m.default);
-      allHeroes = heroesData as unknown as IHero[];
-    }
+    const heroesData = await import("@/data/heroes.json").then(m => m.default);
+    allHeroes = heroesData as unknown as IHero[];
   }
 
   if (!allHeroes || allHeroes.length === 0) {
-    throw new Error("No hero data available. Please set up MongoDB or seed the database.");
+    throw new Error("No hero data available in static dataset.");
   }
 
   const enemyHeroes: IHero[] = [];
