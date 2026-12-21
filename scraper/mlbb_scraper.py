@@ -327,7 +327,7 @@ def scrape_hero_list() -> List[Dict[str, Any]]:
         img = cells[1].find("img")
         image_url = ""
         if img:
-            image_url = img.get("data-src") or img.get("src") or ""
+            image_url = (img.get("data-src") or img.get("src") or "").replace("scale-to-width-down/50", "scale-to-width-down/200")
         roles = [safe_get_text(a) for a in cells[4].find_all("a")] or [safe_get_text(cells[4])]
         role = next((ROLE_MAP[r.lower()] for r in roles if r.lower() in ROLE_MAP), "")
         specialties = [safe_get_text(a) for a in cells[5].find_all("a")]

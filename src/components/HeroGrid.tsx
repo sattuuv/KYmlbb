@@ -3,6 +3,7 @@
 import { useEffect, useState } from 'react'
 import { Hero, FrontendHeroesResult } from '@/types/hero'
 import { getRoleColor, getDamageTypeColor, getPlayStyleBadge, getSurvivabilityColor, getRangeLabel, getPowerSpikeLabel } from '@/lib/utils'
+import HeroAvatar from './HeroAvatar'
 import { Shield, Sword, Heart, Brain, Crosshair, Zap } from 'lucide-react'
 
 interface HeroGridProps {
@@ -97,13 +98,8 @@ export default function HeroGrid({ selectedHeroes, onHeroSelect, onHeroesLoad }:
           >
             {/* Avatar Area */}
             <div className="relative">
-              <div className="w-full h-32 bg-gradient-to-br from-gaming-border to-gaming-surface rounded-lg mb-3 flex items-center justify-center">
-                <div className="w-20 h-20 rounded-full flex items-center justify-center" 
-                     style={{ background: `${getRoleColor(hero.role)}33` }}>
-                  <span className="text-2xl font-bold text-white">
-                    {hero.name.charAt(0)}
-                  </span>
-                </div>
+              <div className="w-full h-32 bg-gradient-to-br from-gaming-border to-gaming-surface rounded-lg mb-3 flex items-center justify-center overflow-hidden">
+                <HeroAvatar heroId={hero.heroId} name={hero.name} imageUrl={hero.imageUrl} className="w-24 h-24" textClass="text-2xl" />
               </div>
               
               {/* Role Badge */}

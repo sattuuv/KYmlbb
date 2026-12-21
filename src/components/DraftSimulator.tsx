@@ -3,6 +3,7 @@
 import { useEffect, useState } from 'react'
 import { Hero, DraftState, DraftResponse, DraftRecommendation } from '@/types/hero'
 import { getRoleColor, getRoleColorHex } from '@/lib/utils'
+import HeroAvatar from './HeroAvatar'
 import { 
   Sword, Shield, Users, Brain, RefreshCw, Play, 
   ChevronRight, Trophy, XCircle, CheckCircle, Sparkles,
@@ -332,10 +333,7 @@ export default function DraftSimulator({ allHeroes }: DraftSimulatorProps) {
           <div className="space-y-1">
             {blueTeam.map(h => (
               <div key={h.id} className="flex items-center gap-2 text-xs">
-                <div className="w-4 h-4 rounded-full flex items-center justify-center text-[8px] font-bold text-white"
-                     style={{ background: getRoleColorHex(h.role) }}>
-                  {h.role.charAt(0)}
-                </div>
+                <HeroAvatar heroId={h.id} name={h.name} className="w-6 h-6" textClass="text-[8px]" />
                 <span className="text-gray-300 truncate">{h.name}</span>
               </div>
             ))}
@@ -357,10 +355,7 @@ export default function DraftSimulator({ allHeroes }: DraftSimulatorProps) {
           <div className="space-y-1">
             {redTeam.map(h => (
               <div key={h.id} className="flex items-center gap-2 text-xs">
-                <div className="w-4 h-4 rounded-full flex items-center justify-center text-[8px] font-bold text-white"
-                     style={{ background: getRoleColorHex(h.role) }}>
-                  {h.role.charAt(0)}
-                </div>
+                <HeroAvatar heroId={h.id} name={h.name} className="w-6 h-6" textClass="text-[8px]" />
                 <span className="text-gray-300 truncate">{h.name}</span>
               </div>
             ))}
@@ -451,10 +446,7 @@ export default function DraftSimulator({ allHeroes }: DraftSimulatorProps) {
                   : 'bg-red-500/10 border-red-500/30 hover:border-red-500/60'
               } disabled:opacity-50 disabled:cursor-not-allowed`}
             >
-              <div className="w-8 h-8 rounded-full flex items-center justify-center text-xs font-bold text-white mb-1"
-                   style={{ background: getRoleColorHex(hero.role) }}>
-                {hero.name.charAt(0)}
-              </div>
+              <HeroAvatar heroId={hero.id} name={hero.name} className="w-12 h-12 mb-1" />
               <div className="text-[10px] text-white truncate">{hero.name}</div>
               <div className="text-[8px] text-gray-500">{hero.role}</div>
             </button>
