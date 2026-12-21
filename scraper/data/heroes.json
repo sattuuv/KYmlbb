@@ -15,7 +15,7 @@
       "finisher",
       "damage"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/8/8c/Hero011-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145035",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/8/8c/Hero011-icon.png/revision/latest/scale-to-width-down/200?cb=20241021145035",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -44,7 +44,7 @@
       "true_damage",
       "anti_heal"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/9/93/Hero021-icon.png/revision/latest/scale-to-width-down/50?cb=20251110110542",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/9/93/Hero021-icon.png/revision/latest/scale-to-width-down/200?cb=20251110110542",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -71,7 +71,7 @@
       "charge",
       "finisher"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/8/87/Hero031-icon.png/revision/latest/scale-to-width-down/50?cb=20250406000724",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/8/87/Hero031-icon.png/revision/latest/scale-to-width-down/200?cb=20250406000724",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -98,7 +98,7 @@
       "charge",
       "regen"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/f/fd/Hero041-icon.png/revision/latest/scale-to-width-down/50?cb=20250917073910",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/f/fd/Hero041-icon.png/revision/latest/scale-to-width-down/200?cb=20250917073910",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -126,7 +126,7 @@
       "burst",
       "summon"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/c/c3/Hero051-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145100",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/c/c3/Hero051-icon.png/revision/latest/scale-to-width-down/200?cb=20241021145100",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -152,7 +152,7 @@
     "tags": [
       "crowd control"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/f/f2/Hero061-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145106",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/f/f2/Hero061-icon.png/revision/latest/scale-to-width-down/200?cb=20241021145106",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -179,7 +179,7 @@
       "chase",
       "damage"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/c/c7/Hero071-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145111",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/c/c7/Hero071-icon.png/revision/latest/scale-to-width-down/200?cb=20241021145111",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -207,7 +207,7 @@
       "magic damage",
       "stealth"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/8/8a/Hero081-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145117",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/8/8a/Hero081-icon.png/revision/latest/scale-to-width-down/200?cb=20241021145117",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -235,7 +235,7 @@
       "crowd control",
       "anti_heal"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/b/be/Hero091-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145133",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/b/be/Hero091-icon.png/revision/latest/scale-to-width-down/200?cb=20241021145133",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -262,7 +262,7 @@
       "initiator",
       "control"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/2/25/Hero101-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145139",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/2/25/Hero101-icon.png/revision/latest/scale-to-width-down/200?cb=20241021145139",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -289,7 +289,7 @@
       "push",
       "burst"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/e/e7/Hero111-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145146",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/e/e7/Hero111-icon.png/revision/latest/scale-to-width-down/200?cb=20241021145146",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -316,7 +316,7 @@
       "finisher",
       "burst"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/f/f9/Hero121-icon.png/revision/latest/scale-to-width-down/50?cb=20260916132625",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/f/f9/Hero121-icon.png/revision/latest/scale-to-width-down/200?cb=20260916132625",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -343,7 +343,7 @@
       "finisher",
       "burst"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/7/73/Hero131-icon.png/revision/latest/scale-to-width-down/50?cb=20260918135606",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/7/73/Hero131-icon.png/revision/latest/scale-to-width-down/200?cb=20260918135606",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -372,7 +372,7 @@
       "heal",
       "shield"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/5/5e/Hero141-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145203",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/5/5e/Hero141-icon.png/revision/latest/scale-to-width-down/200?cb=20241021145203",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -399,7 +399,7 @@
       "control",
       "burst"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/2/2a/Hero151-icon.png/revision/latest/scale-to-width-down/50?cb=20260129103003",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/2/2a/Hero151-icon.png/revision/latest/scale-to-width-down/200?cb=20260129103003",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -426,7 +426,7 @@
       "chase",
       "damage"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/5/5f/Hero161-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145216",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/5/5f/Hero161-icon.png/revision/latest/scale-to-width-down/200?cb=20241021145216",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -453,7 +453,7 @@
       "chase",
       "finisher"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/7/78/Hero171-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145223",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/7/78/Hero171-icon.png/revision/latest/scale-to-width-down/200?cb=20241021145223",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -480,7 +480,7 @@
       "finisher",
       "damage"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/0/02/Hero181-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145229",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/0/02/Hero181-icon.png/revision/latest/scale-to-width-down/200?cb=20241021145229",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -507,7 +507,7 @@
       "crowd control",
       "heal"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/0/08/Hero191-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145234",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/0/08/Hero191-icon.png/revision/latest/scale-to-width-down/200?cb=20241021145234",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -535,7 +535,7 @@
       "crowd control",
       "shield"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/1/17/Hero201-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145241",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/1/17/Hero201-icon.png/revision/latest/scale-to-width-down/200?cb=20241021145241",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -564,7 +564,7 @@
       "stealth",
       "true_damage"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/c/cb/Hero211-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145247",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/c/cb/Hero211-icon.png/revision/latest/scale-to-width-down/200?cb=20241021145247",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -591,7 +591,7 @@
       "chase",
       "damage"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/4/4e/Hero221-icon.png/revision/latest/scale-to-width-down/50?cb=20251110105914",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/4/4e/Hero221-icon.png/revision/latest/scale-to-width-down/200?cb=20251110105914",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -618,7 +618,7 @@
       "poke",
       "burst"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/2/27/Hero231-icon.png/revision/latest/scale-to-width-down/50?cb=20250109162109",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/2/27/Hero231-icon.png/revision/latest/scale-to-width-down/200?cb=20250109162109",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -646,7 +646,7 @@
       "finisher",
       "stealth"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/6/6a/Hero241-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145304",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/6/6a/Hero241-icon.png/revision/latest/scale-to-width-down/200?cb=20241021145304",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -673,7 +673,7 @@
       "poke",
       "finisher"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/e/ef/Hero251-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145310",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/e/ef/Hero251-icon.png/revision/latest/scale-to-width-down/200?cb=20241021145310",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -700,7 +700,7 @@
       "chase",
       "control"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/a/a9/Hero261-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145315",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/a/a9/Hero261-icon.png/revision/latest/scale-to-width-down/200?cb=20241021145315",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -728,7 +728,7 @@
       "damage",
       "summon"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/f/fe/Hero271-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145321",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/f/fe/Hero271-icon.png/revision/latest/scale-to-width-down/200?cb=20241021145321",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -757,7 +757,7 @@
       "true_damage",
       "anti_heal"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/3/38/Hero281-icon.png/revision/latest/scale-to-width-down/50?cb=20250802155834",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/3/38/Hero281-icon.png/revision/latest/scale-to-width-down/200?cb=20250802155834",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -785,7 +785,7 @@
       "regen",
       "anti_heal"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/1/1d/Hero291-icon.png/revision/latest/scale-to-width-down/50?cb=20250802152451",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/1/1d/Hero291-icon.png/revision/latest/scale-to-width-down/200?cb=20250802152451",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -813,7 +813,7 @@
       "chase",
       "summon"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/e/ed/Hero301-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145338",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/e/ed/Hero301-icon.png/revision/latest/scale-to-width-down/200?cb=20241021145338",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -840,7 +840,7 @@
       "finisher",
       "chase"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/2/2e/Hero311-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145343",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/2/2e/Hero311-icon.png/revision/latest/scale-to-width-down/200?cb=20241021145343",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -868,7 +868,7 @@
       "crowd control",
       "shield"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/7/73/Hero321-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145350",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/7/73/Hero321-icon.png/revision/latest/scale-to-width-down/200?cb=20241021145350",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -895,7 +895,7 @@
       "poke",
       "control"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/9/96/Hero331-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145355",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/9/96/Hero331-icon.png/revision/latest/scale-to-width-down/200?cb=20241021145355",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -923,7 +923,7 @@
       "guard",
       "heal"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/9/92/Hero341-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145400",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/9/92/Hero341-icon.png/revision/latest/scale-to-width-down/200?cb=20241021145400",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -951,7 +951,7 @@
       "regen",
       "anti_heal"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/1/11/Hero351-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145405",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/1/11/Hero351-icon.png/revision/latest/scale-to-width-down/200?cb=20241021145405",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -978,7 +978,7 @@
       "crowd control",
       "poke"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/2/2c/Hero361-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145411",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/2/2c/Hero361-icon.png/revision/latest/scale-to-width-down/200?cb=20241021145411",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -1006,7 +1006,7 @@
       "burst",
       "anti_heal"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/e/ee/Hero371-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145417",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/e/ee/Hero371-icon.png/revision/latest/scale-to-width-down/200?cb=20241021145417",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -1034,7 +1034,7 @@
       "control",
       "summon"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/6/6d/Hero381-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145423",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/6/6d/Hero381-icon.png/revision/latest/scale-to-width-down/200?cb=20241021145423",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -1061,7 +1061,7 @@
       "finisher",
       "burst"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/9/97/Hero391-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145430",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/9/97/Hero391-icon.png/revision/latest/scale-to-width-down/200?cb=20241021145430",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -1089,7 +1089,7 @@
       "damage",
       "true_damage"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/d/de/Hero401-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145437",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/d/de/Hero401-icon.png/revision/latest/scale-to-width-down/200?cb=20241021145437",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -1116,7 +1116,7 @@
       "crowd control",
       "burst"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/c/cb/Hero411-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145443",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/c/cb/Hero411-icon.png/revision/latest/scale-to-width-down/200?cb=20241021145443",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -1143,7 +1143,7 @@
       "burst",
       "poke"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/9/92/Hero421-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145449",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/9/92/Hero421-icon.png/revision/latest/scale-to-width-down/200?cb=20241021145449",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -1170,7 +1170,7 @@
       "finisher",
       "burst"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/5/58/Hero431-icon.png/revision/latest/scale-to-width-down/50?cb=20260618090441",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/5/58/Hero431-icon.png/revision/latest/scale-to-width-down/200?cb=20260618090441",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -1198,7 +1198,7 @@
       "initiator",
       "shield"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/d/dd/Hero441-icon.png/revision/latest/scale-to-width-down/50?cb=20250811073945",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/d/dd/Hero441-icon.png/revision/latest/scale-to-width-down/200?cb=20250811073945",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -1225,7 +1225,7 @@
       "charge",
       "burst"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/c/c7/Hero451-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145507",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/c/c7/Hero451-icon.png/revision/latest/scale-to-width-down/200?cb=20241021145507",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -1252,7 +1252,7 @@
       "burst",
       "poke"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/a/a9/Hero461-icon.png/revision/latest/scale-to-width-down/50?cb=20250118142124",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/a/a9/Hero461-icon.png/revision/latest/scale-to-width-down/200?cb=20250118142124",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -1279,7 +1279,7 @@
       "chase",
       "burst"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/2/29/Hero471-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145518",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/2/29/Hero471-icon.png/revision/latest/scale-to-width-down/200?cb=20241021145518",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -1307,7 +1307,7 @@
       "poke",
       "heal"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/e/e3/Hero481-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145524",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/e/e3/Hero481-icon.png/revision/latest/scale-to-width-down/200?cb=20241021145524",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -1335,7 +1335,7 @@
       "initiator",
       "shield"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/0/0c/Hero491-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145529",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/0/0c/Hero491-icon.png/revision/latest/scale-to-width-down/200?cb=20241021145529",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -1363,7 +1363,7 @@
       "damage",
       "summon"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/5/54/Hero501-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145534",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/5/54/Hero501-icon.png/revision/latest/scale-to-width-down/200?cb=20241021145534",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -1391,7 +1391,7 @@
       "burst",
       "stealth"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/e/eb/Hero511-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145541",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/e/eb/Hero511-icon.png/revision/latest/scale-to-width-down/200?cb=20241021145541",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -1418,7 +1418,7 @@
       "burst",
       "poke"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/e/ef/Hero521-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145546",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/e/ef/Hero521-icon.png/revision/latest/scale-to-width-down/200?cb=20241021145546",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -1446,7 +1446,7 @@
       "burst",
       "stealth"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/8/82/Hero531-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145551",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/8/82/Hero531-icon.png/revision/latest/scale-to-width-down/200?cb=20241021145551",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -1473,7 +1473,7 @@
       "charge",
       "burst"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/1/1c/Hero541-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145558",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/1/1c/Hero541-icon.png/revision/latest/scale-to-width-down/200?cb=20241021145558",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -1502,7 +1502,7 @@
       "heal",
       "shield"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/1/13/Hero551-icon.png/revision/latest/scale-to-width-down/50?cb=20250406000608",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/1/13/Hero551-icon.png/revision/latest/scale-to-width-down/200?cb=20250406000608",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -1529,7 +1529,7 @@
       "burst",
       "magic damage"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/9/94/Hero561-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145610",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/9/94/Hero561-icon.png/revision/latest/scale-to-width-down/200?cb=20241021145610",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -1556,7 +1556,7 @@
       "damage",
       "guard"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/6/60/Hero571-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145616",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/6/60/Hero571-icon.png/revision/latest/scale-to-width-down/200?cb=20241021145616",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -1584,7 +1584,7 @@
       "charge",
       "true_damage"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/a/ac/Hero581-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145622",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/a/ac/Hero581-icon.png/revision/latest/scale-to-width-down/200?cb=20241021145622",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -1610,7 +1610,7 @@
     "tags": [
       "regen"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/b/ba/Hero591-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145629",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/b/ba/Hero591-icon.png/revision/latest/scale-to-width-down/200?cb=20241021145629",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -1637,7 +1637,7 @@
       "finisher",
       "damage"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/f/ff/Hero601-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145634",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/f/ff/Hero601-icon.png/revision/latest/scale-to-width-down/200?cb=20241021145634",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -1664,7 +1664,7 @@
       "poke",
       "burst"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/5/5c/Hero611-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145640",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/5/5c/Hero611-icon.png/revision/latest/scale-to-width-down/200?cb=20241021145640",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -1691,7 +1691,7 @@
       "initiator",
       "charge"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/2/28/Hero621-icon.png/revision/latest/scale-to-width-down/50?cb=20260805104508",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/2/28/Hero621-icon.png/revision/latest/scale-to-width-down/200?cb=20260805104508",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -1719,7 +1719,7 @@
       "finisher",
       "stealth"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/d/d4/Hero631-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145650",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/d/d4/Hero631-icon.png/revision/latest/scale-to-width-down/200?cb=20241021145650",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -1746,7 +1746,7 @@
       "burst",
       "support"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/9/95/Hero641-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145655",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/9/95/Hero641-icon.png/revision/latest/scale-to-width-down/200?cb=20241021145655",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -1773,7 +1773,7 @@
       "burst",
       "chase"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/2/29/Hero651-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145701",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/2/29/Hero651-icon.png/revision/latest/scale-to-width-down/200?cb=20241021145701",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -1800,7 +1800,7 @@
       "burst",
       "crowd control"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/f/fb/Hero661-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145708",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/f/fb/Hero661-icon.png/revision/latest/scale-to-width-down/200?cb=20241021145708",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -1827,7 +1827,7 @@
       "chase",
       "burst"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/8/88/Hero671-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145713",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/8/88/Hero671-icon.png/revision/latest/scale-to-width-down/200?cb=20241021145713",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -1855,7 +1855,7 @@
       "damage",
       "true_damage"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/f/f6/Hero681-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145719",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/f/f6/Hero681-icon.png/revision/latest/scale-to-width-down/200?cb=20241021145719",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -1882,7 +1882,7 @@
       "burst",
       "poke"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/f/f4/Hero691-icon.png/revision/latest/scale-to-width-down/50?cb=20250118142130",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/f/f4/Hero691-icon.png/revision/latest/scale-to-width-down/200?cb=20250118142130",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -1911,7 +1911,7 @@
       "shield",
       "anti_heal"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/d/d7/Hero701-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145730",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/d/d7/Hero701-icon.png/revision/latest/scale-to-width-down/200?cb=20241021145730",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -1938,7 +1938,7 @@
       "damage",
       "magic damage"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/1/15/Hero711-icon.png/revision/latest/scale-to-width-down/50?cb=20250402105900",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/1/15/Hero711-icon.png/revision/latest/scale-to-width-down/200?cb=20250402105900",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -1966,7 +1966,7 @@
       "damage",
       "anti_heal"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/1/17/Hero721-icon.png/revision/latest/scale-to-width-down/50?cb=20250917080704",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/1/17/Hero721-icon.png/revision/latest/scale-to-width-down/200?cb=20250917080704",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -1993,7 +1993,7 @@
       "chase",
       "damage"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/5/5a/Hero731-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145748",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/5/5a/Hero731-icon.png/revision/latest/scale-to-width-down/200?cb=20241021145748",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -2020,7 +2020,7 @@
       "initiator",
       "crowd control"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/1/1e/Hero741-icon.png/revision/latest/scale-to-width-down/50?cb=20241021145754",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/1/1e/Hero741-icon.png/revision/latest/scale-to-width-down/200?cb=20241021145754",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -2047,7 +2047,7 @@
       "burst",
       "charge"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/4/46/Hero751-icon.png/revision/latest/scale-to-width-down/50?cb=20260925052928",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/4/46/Hero751-icon.png/revision/latest/scale-to-width-down/200?cb=20260925052928",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -2075,7 +2075,7 @@
       "charge",
       "summon"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/3/34/Hero761-icon.png/revision/latest/scale-to-width-down/50?cb=20241021152934",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/3/34/Hero761-icon.png/revision/latest/scale-to-width-down/200?cb=20241021152934",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -2103,7 +2103,7 @@
       "burst",
       "true_damage"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/a/a4/Hero771-icon.png/revision/latest/scale-to-width-down/50?cb=20260919020751",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/a/a4/Hero771-icon.png/revision/latest/scale-to-width-down/200?cb=20260919020751",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -2131,7 +2131,7 @@
       "crowd control",
       "anti_heal"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/c/cd/Hero781-icon.png/revision/latest/scale-to-width-down/50?cb=20241021152946",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/c/cd/Hero781-icon.png/revision/latest/scale-to-width-down/200?cb=20241021152946",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -2158,7 +2158,7 @@
       "burst",
       "finisher"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/7/7c/Hero791-icon.png/revision/latest/scale-to-width-down/50?cb=20241108062800",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/7/7c/Hero791-icon.png/revision/latest/scale-to-width-down/200?cb=20241108062800",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -2186,7 +2186,7 @@
       "magic damage",
       "shield"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/f/f1/Hero801-icon.png/revision/latest/scale-to-width-down/50?cb=20241021152957",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/f/f1/Hero801-icon.png/revision/latest/scale-to-width-down/200?cb=20241021152957",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -2215,7 +2215,7 @@
       "shield",
       "anti_heal"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/8/88/Hero811-icon.png/revision/latest/scale-to-width-down/50?cb=20241021153002",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/8/88/Hero811-icon.png/revision/latest/scale-to-width-down/200?cb=20241021153002",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -2243,7 +2243,7 @@
       "crowd control",
       "anti_heal"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/a/ab/Hero821-icon.png/revision/latest/scale-to-width-down/50?cb=20250802150120",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/a/ab/Hero821-icon.png/revision/latest/scale-to-width-down/200?cb=20250802150120",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -2270,7 +2270,7 @@
       "regen",
       "burst"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/7/7a/Hero831-icon.png/revision/latest/scale-to-width-down/50?cb=20241021153015",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/7/7a/Hero831-icon.png/revision/latest/scale-to-width-down/200?cb=20241021153015",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -2298,7 +2298,7 @@
       "burst",
       "stealth"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/c/ca/Hero841-icon.png/revision/latest/scale-to-width-down/50?cb=20241021153020",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/c/ca/Hero841-icon.png/revision/latest/scale-to-width-down/200?cb=20241021153020",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -2326,7 +2326,7 @@
       "burst",
       "true_damage"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/6/62/Hero851-icon.png/revision/latest/scale-to-width-down/50?cb=20250917081355",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/6/62/Hero851-icon.png/revision/latest/scale-to-width-down/200?cb=20250917081355",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -2353,7 +2353,7 @@
       "push",
       "damage"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/a/a4/Hero861-icon.png/revision/latest/scale-to-width-down/50?cb=20241021153033",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/a/a4/Hero861-icon.png/revision/latest/scale-to-width-down/200?cb=20241021153033",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -2381,7 +2381,7 @@
       "damage",
       "anti_heal"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/0/09/Hero871-icon.png/revision/latest/scale-to-width-down/50?cb=20241021153038",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/0/09/Hero871-icon.png/revision/latest/scale-to-width-down/200?cb=20241021153038",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -2408,7 +2408,7 @@
       "push",
       "damage"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/c/c5/Hero881-icon.png/revision/latest/scale-to-width-down/50?cb=20260918142337",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/c/c5/Hero881-icon.png/revision/latest/scale-to-width-down/200?cb=20260918142337",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -2435,7 +2435,7 @@
       "finisher",
       "burst"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/2/24/Hero891-icon.png/revision/latest/scale-to-width-down/50?cb=20250118142135",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/2/24/Hero891-icon.png/revision/latest/scale-to-width-down/200?cb=20250118142135",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -2466,7 +2466,7 @@
       "true_damage",
       "anti_heal"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/4/40/Hero901-icon.png/revision/latest/scale-to-width-down/50?cb=20241021153056",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/4/40/Hero901-icon.png/revision/latest/scale-to-width-down/200?cb=20241021153056",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -2493,7 +2493,7 @@
       "poke",
       "burst"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/8/85/Hero911-icon.png/revision/latest/scale-to-width-down/50?cb=20241021153102",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/8/85/Hero911-icon.png/revision/latest/scale-to-width-down/200?cb=20241021153102",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -2521,7 +2521,7 @@
       "damage",
       "heal"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/2/23/Hero921-icon.png/revision/latest/scale-to-width-down/50?cb=20241021153106",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/2/23/Hero921-icon.png/revision/latest/scale-to-width-down/200?cb=20241021153106",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -2549,7 +2549,7 @@
       "initiator",
       "shield"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/6/6e/Hero931-icon.png/revision/latest/scale-to-width-down/50?cb=20241021153111",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/6/6e/Hero931-icon.png/revision/latest/scale-to-width-down/200?cb=20241021153111",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -2577,7 +2577,7 @@
       "burst",
       "summon"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/a/ab/Hero941-icon.png/revision/latest/scale-to-width-down/50?cb=20261202185737",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/a/ab/Hero941-icon.png/revision/latest/scale-to-width-down/200?cb=20261202185737",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -2604,7 +2604,7 @@
       "regen",
       "damage"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/5/53/Hero951-icon.png/revision/latest/scale-to-width-down/50?cb=20241021153123",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/5/53/Hero951-icon.png/revision/latest/scale-to-width-down/200?cb=20241021153123",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -2631,7 +2631,7 @@
       "support",
       "crowd control"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/f/f0/Hero961-icon.png/revision/latest/scale-to-width-down/50?cb=20260918005444",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/f/f0/Hero961-icon.png/revision/latest/scale-to-width-down/200?cb=20260918005444",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -2659,7 +2659,7 @@
       "burst",
       "stealth"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/4/47/Hero971-icon.png/revision/latest/scale-to-width-down/50?cb=20241021153134",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/4/47/Hero971-icon.png/revision/latest/scale-to-width-down/200?cb=20241021153134",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -2686,7 +2686,7 @@
       "damage",
       "regen"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/d/d2/Hero981-icon.png/revision/latest/scale-to-width-down/50?cb=20241021153140",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/d/d2/Hero981-icon.png/revision/latest/scale-to-width-down/200?cb=20241021153140",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -2716,7 +2716,7 @@
       "summon",
       "anti_heal"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/1/1a/Hero991-icon.png/revision/latest/scale-to-width-down/50?cb=20241021153146",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/1/1a/Hero991-icon.png/revision/latest/scale-to-width-down/200?cb=20241021153146",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -2743,7 +2743,7 @@
       "burst",
       "finisher"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/1/12/Hero1001-icon.png/revision/latest/scale-to-width-down/50?cb=20260916131929",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/1/12/Hero1001-icon.png/revision/latest/scale-to-width-down/200?cb=20260916131929",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -2770,7 +2770,7 @@
       "burst",
       "poke"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/c/cd/Hero1011-icon.png/revision/latest/scale-to-width-down/50?cb=20241021153157",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/c/cd/Hero1011-icon.png/revision/latest/scale-to-width-down/200?cb=20241021153157",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -2800,7 +2800,7 @@
       "shield",
       "anti_heal"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/c/cf/Hero1021-icon.png/revision/latest/scale-to-width-down/50?cb=20241021153203",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/c/cf/Hero1021-icon.png/revision/latest/scale-to-width-down/200?cb=20241021153203",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -2827,7 +2827,7 @@
       "chase",
       "damage"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/3/35/Hero1031-icon.png/revision/latest/scale-to-width-down/50?cb=20260925051951",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/3/35/Hero1031-icon.png/revision/latest/scale-to-width-down/200?cb=20260925051951",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -2857,7 +2857,7 @@
       "summon",
       "anti_heal"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/4/45/Hero1041-icon.png/revision/latest/scale-to-width-down/50?cb=20250402105857",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/4/45/Hero1041-icon.png/revision/latest/scale-to-width-down/200?cb=20250402105857",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -2884,7 +2884,7 @@
       "finisher",
       "damage"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/a/a9/Hero1051-icon.png/revision/latest/scale-to-width-down/50?cb=20241021153218",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/a/a9/Hero1051-icon.png/revision/latest/scale-to-width-down/200?cb=20241021153218",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -2911,7 +2911,7 @@
       "regen",
       "damage"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/8/88/Hero1061-icon.png/revision/latest/scale-to-width-down/50?cb=20241021153224",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/8/88/Hero1061-icon.png/revision/latest/scale-to-width-down/200?cb=20241021153224",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -2938,7 +2938,7 @@
       "burst",
       "magic damage"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/2/25/Hero1071-icon.png/revision/latest/scale-to-width-down/50?cb=20241021153231",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/2/25/Hero1071-icon.png/revision/latest/scale-to-width-down/200?cb=20241021153231",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -2965,7 +2965,7 @@
       "damage",
       "charge"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/b/bf/Hero1081-icon.png/revision/latest/scale-to-width-down/50?cb=20260423095836",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/b/bf/Hero1081-icon.png/revision/latest/scale-to-width-down/200?cb=20260423095836",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -2992,7 +2992,7 @@
       "chase",
       "magic damage"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/b/bc/Hero1091-icon.png/revision/latest/scale-to-width-down/50?cb=20241021153241",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/b/bc/Hero1091-icon.png/revision/latest/scale-to-width-down/200?cb=20241021153241",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -3019,7 +3019,7 @@
       "burst",
       "finisher"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/6/62/Hero1101-icon.png/revision/latest/scale-to-width-down/50?cb=20241021153247",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/6/62/Hero1101-icon.png/revision/latest/scale-to-width-down/200?cb=20241021153247",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -3048,7 +3048,7 @@
       "shield",
       "anti_heal"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/3/36/Hero1111-icon.png/revision/latest/scale-to-width-down/50?cb=20241021153252",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/3/36/Hero1111-icon.png/revision/latest/scale-to-width-down/200?cb=20241021153252",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -3076,7 +3076,7 @@
       "guard",
       "heal"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/2/20/Hero1121-icon.png/revision/latest/scale-to-width-down/50?cb=20241021153258",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/2/20/Hero1121-icon.png/revision/latest/scale-to-width-down/200?cb=20241021153258",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -3103,7 +3103,7 @@
       "burst",
       "control"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/b/b5/Hero1131-icon.png/revision/latest/scale-to-width-down/50?cb=20241021153303",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/b/b5/Hero1131-icon.png/revision/latest/scale-to-width-down/200?cb=20241021153303",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -3130,7 +3130,7 @@
       "finisher",
       "damage"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/0/09/Hero1141-icon.png/revision/latest/scale-to-width-down/50?cb=20241021153310",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/0/09/Hero1141-icon.png/revision/latest/scale-to-width-down/200?cb=20241021153310",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -3158,7 +3158,7 @@
       "guard",
       "true_damage"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/8/80/Hero1151-icon.png/revision/latest/scale-to-width-down/50?cb=20241021153316",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/8/80/Hero1151-icon.png/revision/latest/scale-to-width-down/200?cb=20241021153316",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -3185,7 +3185,7 @@
       "chase",
       "magic damage"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/c/c2/Hero1161-icon.png/revision/latest/scale-to-width-down/50?cb=20241021153321",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/c/c2/Hero1161-icon.png/revision/latest/scale-to-width-down/200?cb=20241021153321",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -3212,7 +3212,7 @@
       "damage",
       "chase"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/f/f4/Hero1171-icon.png/revision/latest/scale-to-width-down/50?cb=20241021153327",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/f/f4/Hero1171-icon.png/revision/latest/scale-to-width-down/200?cb=20241021153327",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -3239,7 +3239,7 @@
       "chase",
       "damage"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/c/c1/Hero1181-icon.png/revision/latest/scale-to-width-down/50?cb=20241021153333",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/c/c1/Hero1181-icon.png/revision/latest/scale-to-width-down/200?cb=20241021153333",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -3266,7 +3266,7 @@
       "burst",
       "poke"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/a/a1/Hero1191-icon.png/revision/latest/scale-to-width-down/50?cb=20241021153339",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/a/a1/Hero1191-icon.png/revision/latest/scale-to-width-down/200?cb=20241021153339",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -3293,7 +3293,7 @@
       "charge",
       "burst"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/2/22/Hero1201-icon.png/revision/latest/scale-to-width-down/50?cb=20241021153344",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/2/22/Hero1201-icon.png/revision/latest/scale-to-width-down/200?cb=20241021153344",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -3320,7 +3320,7 @@
       "finisher",
       "damage"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/a/a2/Hero1211-icon.png/revision/latest/scale-to-width-down/50?cb=20241021153350",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/a/a2/Hero1211-icon.png/revision/latest/scale-to-width-down/200?cb=20241021153350",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -3347,7 +3347,7 @@
       "chase",
       "burst"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/e/e1/Hero1221-icon.png/revision/latest/scale-to-width-down/50?cb=20241021153356",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/e/e1/Hero1221-icon.png/revision/latest/scale-to-width-down/200?cb=20241021153356",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -3374,7 +3374,7 @@
       "damage",
       "regen"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/6/65/Hero1231-icon.png/revision/latest/scale-to-width-down/50?cb=20241021153402",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/6/65/Hero1231-icon.png/revision/latest/scale-to-width-down/200?cb=20241021153402",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -3401,7 +3401,7 @@
       "support",
       "crowd control"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/9/94/Hero1241-icon.png/revision/latest/scale-to-width-down/50?cb=20241021153409",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/9/94/Hero1241-icon.png/revision/latest/scale-to-width-down/200?cb=20241021153409",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -3428,7 +3428,7 @@
       "damage",
       "crowd control"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/0/05/Hero1251-icon.png/revision/latest/scale-to-width-down/50?cb=20250406000840",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/0/05/Hero1251-icon.png/revision/latest/scale-to-width-down/200?cb=20250406000840",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -3456,7 +3456,7 @@
       "burst",
       "true_damage"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/c/c4/Hero1261-icon.png/revision/latest/scale-to-width-down/50?cb=20241021153421",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/c/c4/Hero1261-icon.png/revision/latest/scale-to-width-down/200?cb=20241021153421",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -3483,7 +3483,7 @@
       "regen",
       "damage"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/1/1c/Hero1271-icon.png/revision/latest/scale-to-width-down/50?cb=20250125233414",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/1/1c/Hero1271-icon.png/revision/latest/scale-to-width-down/200?cb=20250125233414",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -3510,7 +3510,7 @@
       "control",
       "regen"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/5/56/Hero1281-icon.png/revision/latest/scale-to-width-down/50?cb=20250402015050",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/5/56/Hero1281-icon.png/revision/latest/scale-to-width-down/200?cb=20250402015050",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -3537,7 +3537,7 @@
       "damage",
       "crowd control"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/5/5c/Hero1291-icon.png/revision/latest/scale-to-width-down/50?cb=20250402020310",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/5/5c/Hero1291-icon.png/revision/latest/scale-to-width-down/200?cb=20250402020310",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -3564,7 +3564,7 @@
       "finisher",
       "damage"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/9/9b/Hero1301-icon.png/revision/latest/scale-to-width-down/50?cb=20250928040150",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/9/9b/Hero1301-icon.png/revision/latest/scale-to-width-down/200?cb=20250928040150",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -3591,7 +3591,7 @@
       "charge",
       "burst"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/c/cc/Hero1311-icon.png/revision/latest/scale-to-width-down/50?cb=20251220013450",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/c/cc/Hero1311-icon.png/revision/latest/scale-to-width-down/200?cb=20251220013450",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -3618,7 +3618,7 @@
       "crowd control",
       "support"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/e/ee/Hero1321-icon.png/revision/latest/scale-to-width-down/50?cb=20260312135432",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/e/ee/Hero1321-icon.png/revision/latest/scale-to-width-down/200?cb=20260312135432",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,
@@ -3645,7 +3645,7 @@
       "chase",
       "finisher"
     ],
-    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/0/02/Hero1331-icon.png/revision/latest/scale-to-width-down/50?cb=20260619074900",
+    "imageUrl": "https://static.wikia.nocookie.net/mobile-legends/images/0/02/Hero1331-icon.png/revision/latest/scale-to-width-down/200?cb=20260619074900",
     "stats": {
       "hp": 2500,
       "physicalAttack": 0,

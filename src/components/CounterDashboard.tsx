@@ -3,6 +3,7 @@
 import { useEffect, useState } from 'react'
 import { Hero, FrontendCounterResult, CounterScore, ItemRecommendation, CounterResult } from '@/types/hero'
 import { getRoleColor, getRoleColorHex, getDamageTypeColor, getPlayStyleBadge } from '@/lib/utils'
+import HeroAvatar from './HeroAvatar'
 import { Shield, Sword, TrendingUp, AlertTriangle, Users, Heart, Brain, Crosshair, Star, ChevronRight, Zap } from 'lucide-react'
 
 interface CounterDashboardProps {
@@ -202,10 +203,7 @@ export default function CounterDashboard({ selectedHeroes }: CounterDashboardPro
                   </div>
                   
                   {/* Hero Avatar */}
-                  <div className="w-9 h-9 rounded-full flex items-center justify-center text-sm font-bold text-white"
-                       style={{ background: `${getRoleColorHex(counter.role)}44` }}>
-                    {counter.heroName.charAt(0)}
-                  </div>
+                  <HeroAvatar heroId={counter.heroId} name={counter.heroName} className="w-11 h-11" />
 
                   {/* Hero Info */}
                   <div className="flex-1 min-w-0">
@@ -290,10 +288,7 @@ export default function CounterDashboard({ selectedHeroes }: CounterDashboardPro
                   </div>
                   
                   {/* Hero Avatar */}
-                  <div className="w-8 h-8 rounded-full flex items-center justify-center text-sm font-bold text-white"
-                       style={{ background: `${getRoleColorHex(counter.role)}44` }}>
-                    {counter.heroName.charAt(0)}
-                  </div>
+                  <HeroAvatar heroId={counter.heroId} name={counter.heroName} className="w-10 h-10" />
 
                   {/* Hero Info */}
                   <div className="flex-1 min-w-0">
@@ -373,10 +368,7 @@ export default function CounterDashboard({ selectedHeroes }: CounterDashboardPro
         <div className="flex flex-wrap gap-2">
           {brainResult.enemyTeam.map((enemy: { heroId: number; name: string; role: string }) => (
             <div key={enemy.heroId} className="flex items-center gap-1.5 bg-gaming-bg rounded px-2 py-1 border border-gaming-border">
-              <div className="w-5 h-5 rounded-full flex items-center justify-center text-[9px] font-bold text-white"
-                   style={{ background: `${getRoleColorHex(enemy.role)}66` }}>
-                {enemy.name.charAt(0)}
-              </div>
+              <HeroAvatar heroId={enemy.heroId} name={enemy.name} className="w-6 h-6" textClass="text-[9px]" />
               <span className="text-xs text-gray-300">{enemy.name}</span>
               <span className="text-[9px] text-gray-500">{enemy.role}</span>
             </div>
