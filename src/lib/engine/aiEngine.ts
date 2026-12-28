@@ -6,7 +6,7 @@
  */
 
 import type { IHero } from "@/types/ihero";
-import { CounterScore, ItemRecommendation } from "./counterEngine";
+import type { CounterScore, ItemRecommendation } from "./counterEngine";
 
 // ---------------------------------------------------------------------------
 // Types
@@ -92,10 +92,10 @@ export interface AIAnalysisResponse {
 const PROVIDERS = [
   { name: "groq", url: "https://api.groq.com/openai/v1/chat/completions",
     key: () => process.env.GROQ_API_KEY,
-    model: () => process.env.GROQ_MODEL || "llama-3.3-70b-versatile" },
+    model: () => process.env.GROQ_MODEL || "openai/gpt-oss-120b" },
   { name: "openrouter", url: "https://openrouter.ai/api/v1/chat/completions",
     key: () => process.env.OPENROUTER_API_KEY,
-    model: () => process.env.OPENROUTER_MODEL || "meta-llama/llama-3.3-70b-instruct:free" },
+    model: () => process.env.OPENROUTER_MODEL || "openrouter/free" },
 ];
 
 /** Groq primary, OpenRouter fallback. Returns raw model text or null. */
@@ -277,14 +277,17 @@ export async function getEnhancedCounterAnalysis(
     let isAiRecommended = false;
     let aiReasons: string[] | undefined;
 
-    if (aiAnalysis) {
+    const aiHeroes = aiAnalysis?.counterAnalysis?.recommendedHeroes;
+    if (Array.isArray(aiHeroes)) {
       // Check if AI recommended this hero
-      const aiRecommended = aiAnalysis.counterAnalysis.recommendedHeroes.find(
-        h => h.name.toLowerCase() === counter.heroName.toLowerCase()
+      const aiRecommended = aiHeroes.find(
+        h => typeof h?.name === "string" && h.name.toLowerCase() === counter.heroName.toLowerCase()
       );
-      
+
       if (aiRecommended) {
-        aiBoost = aiRecommended.matchupScore / 100; // Normalize to 0-1
+        // Model may return 0-1, 0-100, or junk; clamp so finalScore stays sane.
+        const raw = Number(aiRecommended.matchupScore);
+        aiBoost = Number.isFinite(raw) ? Math.min(1, Math.max(0, raw > 1 ? raw / 100 : raw)) : 0;
         isAiRecommended = true;
         aiReasons = aiRecommended.reasons;
       }
@@ -370,26 +373,31 @@ Respond with JSON:
     const textResponse = await callAI(prompt, 2048, 0.5);
     if (!textResponse) return null;
     const parsed = parseJSON(textResponse);
-    
+    if (!Array.isArray(parsed?.recommendations)) return null;
+
     if (turn === 'ban') {
       return {
-        banRecommendations: parsed.recommendations.map((r: any) => ({
-          heroName: r.heroName,
-          priority: r.priority,
-          reasoning: r.reasoning,
-        })),
+        banRecommendations: parsed.recommendations
+          .filter((r: any) => typeof r?.heroName === "string")
+          .map((r: any) => ({
+            heroName: r.heroName,
+            priority: Number(r.priority) || 0,
+            reasoning: String(r.reasoning ?? ""),
+          })),
         pickRecommendations: [],
       };
     } else {
       return {
         banRecommendations: [],
-        pickRecommendations: parsed.recommendations.map((r: any) => ({
-          heroName: r.heroName,
-          role: r.role || 'Unknown',
-          confidence: r.confidence,
-          reasoning: r.reasoning,
-          synergyWithTeam: r.synergyWithTeam || [],
-        })),
+        pickRecommendations: parsed.recommendations
+          .filter((r: any) => typeof r?.heroName === "string")
+          .map((r: any) => ({
+            heroName: r.heroName,
+            role: r.role || 'Unknown',
+            confidence: Number(r.confidence) || 0,
+            reasoning: String(r.reasoning ?? ""),
+            synergyWithTeam: Array.isArray(r.synergyWithTeam) ? r.synergyWithTeam : [],
+          })),
       };
     }
   } catch (error) {

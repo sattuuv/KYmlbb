@@ -12,7 +12,9 @@ export async function POST(request: NextRequest) {
   const startTime = Date.now();
 
   try {
-    const body = await request.json();
+    let body: any;
+    try { body = await request.json(); }
+    catch { return NextResponse.json({ success: false, error: "Invalid JSON body" }, { status: 400 }); }
     const { enemyHeroes } = body as { enemyHeroes: string[] };
 
     if (!enemyHeroes || !Array.isArray(enemyHeroes)) {
@@ -55,8 +57,15 @@ export async function POST(request: NextRequest) {
       );
     }
 
-    // Run the counter engine - it handles MongoDB fallback internally
+    // Run the counter engine on the static dataset
     const standardResult = await analyzeEnemyTeam(sanitizedHeroes);
+
+    if (standardResult.unknownHeroes.length > 0) {
+      return NextResponse.json(
+        { success: false, error: `Unknown hero name(s): ${standardResult.unknownHeroes.join(", ")}` },
+        { status: 400 }
+      );
+    }
     
     // Try to enhance with AI analysis if an AI provider key is configured (Groq/OpenRouter)
     let enhancedResult = standardResult;
@@ -64,8 +73,10 @@ export async function POST(request: NextRequest) {
     let isAiEnhanced = false;
     
     try {
+      const heroesData = await import("@/data/heroes.json").then(m => m.default) as any[];
+      const enemyIds = new Set(standardResult.enemyTeam.map(h => h.heroId));
       const enhanced = await getEnhancedCounterAnalysis(
-        standardResult.enemyTeam as any[],
+        heroesData.filter(h => enemyIds.has(h.heroId)),
         standardResult.heroCounters,
         standardResult.sameRoleCounters,
         standardResult.itemRecommendations

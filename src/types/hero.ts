@@ -73,6 +73,7 @@ export interface CounterResult {
   heroCounters: CounterScore[];
   sameRoleCounters: CounterScore[]; // Counters from same role as enemy heroes
   itemRecommendations: ItemRecommendation[];
+  unknownHeroes?: string[];
   analysis: {
     teamDamageProfile: { physical: number; magic: number };
     teamCCLevel: string;
