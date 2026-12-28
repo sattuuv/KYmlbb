@@ -1,6 +1,6 @@
 'use client'
 
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { Hero, DraftState, DraftResponse, DraftRecommendation } from '@/types/hero'
 import { getRoleColor, getRoleColorHex } from '@/lib/utils'
 import HeroAvatar from './HeroAvatar'
@@ -29,6 +29,8 @@ export default function DraftSimulator({ allHeroes }: DraftSimulatorProps) {
     pickRecommendations: DraftRecommendation[]
   } | null>(null)
   const [showRecommendations, setShowRecommendations] = useState(false)
+  const draftStateRef = useRef<DraftState | null>(null)
+  draftStateRef.current = draftState
 
   // Initialize draft
   const createDraft = async () => {
@@ -119,7 +121,13 @@ export default function DraftSimulator({ allHeroes }: DraftSimulatorProps) {
       if (!response.ok) return
 
       const result = await response.json()
-      if (result.data.basicRecommendations) {
+      // Ignore stale responses for an earlier turn.
+      if (draftStateRef.current && draftStateRef.current.turnNumber !== state.turnNumber) return
+      const ai = result.data.aiRecommendations
+      const aiHasRecs = ai && (ai.banRecommendations?.length > 0 || ai.pickRecommendations?.length > 0)
+      if (aiHasRecs) {
+        setRecommendations(ai)
+      } else if (result.data.basicRecommendations) {
         setRecommendations(result.data.basicRecommendations)
       }
     } catch (err) {

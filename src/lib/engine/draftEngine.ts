@@ -88,30 +88,33 @@ export function generateDraftSequence(config: DraftConfig): DraftStep[] {
   const totalBans = config.blueBans + config.redBans;
   const totalPicks = 10; // 5 per team
 
-  // Ban phase - alternating, blue starts
+  // Ban phase - alternating while both teams still have bans, blue starts;
+  // any remainder goes to the team that still has bans left.
+  const bansLeft = { blue: config.blueBans, red: config.redBans };
+  const banCount = { blue: 0, red: 0 };
+  let banTurn: DraftTurn = 'blue';
   for (let i = 0; i < totalBans; i++) {
-    const isBlueTurn = i % 2 === 0;
-    const banNumber = isBlueTurn 
-      ? Math.floor(i / 2) + 1 
-      : Math.floor(i / 2) + 1;
+    if (bansLeft[banTurn] === 0) banTurn = banTurn === 'blue' ? 'red' : 'blue';
+    bansLeft[banTurn]--;
+    banCount[banTurn]++;
     sequence.push({
       type: 'ban',
-      team: isBlueTurn ? 'blue' : 'red',
-      description: `${isBlueTurn ? 'Blue' : 'Red'} Team Ban #${banNumber}`,
+      team: banTurn,
+      description: `${banTurn === 'blue' ? 'Blue' : 'Red'} Team Ban #${banCount[banTurn]}`,
     });
+    banTurn = banTurn === 'blue' ? 'red' : 'blue';
   }
 
   // Pick phase - alternating, blue starts (if blueFirstPick)
-  const firstPicker = config.blueFirstPick ? 'blue' : 'red';
+  const pickCount = { blue: 0, red: 0 };
   for (let i = 0; i < totalPicks; i++) {
     const isBlueTurn = (i % 2 === 0) === config.blueFirstPick;
-    const pickNumber = isBlueTurn 
-      ? Math.floor(i / 2) + 1 
-      : Math.floor(i / 2) + 1;
+    const team: DraftTurn = isBlueTurn ? 'blue' : 'red';
+    pickCount[team]++;
     sequence.push({
       type: 'pick',
-      team: isBlueTurn ? 'blue' : 'red',
-      description: `${isBlueTurn ? 'Blue' : 'Red'} Team Pick #${pickNumber}`,
+      team,
+      description: `${isBlueTurn ? 'Blue' : 'Red'} Team Pick #${pickCount[team]}`,
     });
   }
 
@@ -333,7 +336,7 @@ export async function simulateDraft(
           const result = executeDraftAction(state, hero.heroId, allHeroes);
           if (result.error) {
             console.error('Draft simulation error:', result.error);
-            continue;
+            return state;
           }
           state = result.state;
           continue;
@@ -347,7 +350,7 @@ export async function simulateDraft(
     const result = executeDraftAction(state, selectedHero.heroId, allHeroes);
     if (result.error) {
       console.error('Draft simulation error:', result.error);
-      continue;
+      return state;
     }
     state = result.state;
   }

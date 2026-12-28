@@ -28,6 +28,9 @@ export default function CounterDashboard({ selectedHeroes }: CounterDashboardPro
       return
     }
 
+    const controller = new AbortController()
+    let superseded = false
+    const timeout = setTimeout(() => controller.abort(), 45000)
     const fetchCounters = async () => {
       setLoading(true)
       setError(null)
@@ -35,6 +38,7 @@ export default function CounterDashboard({ selectedHeroes }: CounterDashboardPro
         const response = await fetch('/api/counter', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
+          signal: controller.signal,
           body: JSON.stringify({
             enemyHeroes: selectedHeroes.map(h => h.name)
           }),
@@ -50,16 +54,26 @@ export default function CounterDashboard({ selectedHeroes }: CounterDashboardPro
         setMeta(result.meta)
         setAiAnalysis(result.aiAnalysis)
       } catch (err: any) {
+        if (err.name === 'AbortError') {
+          // Superseded by a newer selection (cleanup aborts) or timed out;
+          // only surface the timeout, not the stale-request abort.
+          if (!superseded) {
+            setError('Counter analysis timed out — please reselect heroes to retry')
+          }
+          return
+        }
         setError(err.message || 'Failed to compute counter recommendations')
         setBrainResult(null)
         setMeta(null)
         setAiAnalysis(null)
       } finally {
-        setLoading(false)
+        clearTimeout(timeout)
+        if (!superseded) setLoading(false)
       }
     }
 
     fetchCounters()
+    return () => { superseded = true; clearTimeout(timeout); controller.abort() }
   }, [selectedHeroes])
 
   if (selectedHeroes.length === 0) {

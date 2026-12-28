@@ -18,17 +18,17 @@ export async function GET(_request: NextRequest) {
       survivability: h.survivability || 'medium',
       powerSpike: h.powerSpike || 'mid',
       tags: h.tags || [],
-      imageUrl: h.imageUrl || `/heroes/${h.name.toLowerCase()}.png`,
+      imageUrl: h.imageUrl || '',
       stats: h.stats || { hp: 2500, physicalAttack: 0, magicPower: 0, physicalDef: 0, magicDef: 0 },
       skills: h.skills || [],
       difficulty: h.difficulty || 'Medium',
-      avatar: h.avatar || `/heroes/${h.name.toLowerCase()}.png`,
+      avatar: h.avatar || h.imageUrl || '',
       description: h.description || '',
     }))
 
     return NextResponse.json({
       data: heroes,
-      lastUpdated: new Date().toISOString(),
+      lastUpdated: heroesData.reduce((max: string, h: any) => (h.updatedAt > max ? h.updatedAt : max), ''),
       version: '2.0.0'
     }, {
       headers: {

@@ -23,9 +23,33 @@ import { getDraftRecommendations } from "@/lib/engine/aiEngine";
  * - blueTeamHeroes: array of hero names for blue team (for simulation)
  * - redTeamHeroes: array of hero names for red team (for simulation)
  */
+function isValidDraftState(state: any): boolean {
+  if (!state || typeof state !== "object") return false;
+  const idArrays = ["blueBans", "redBans", "bluePicks", "redPicks"];
+  for (const key of idArrays) {
+    if (!Array.isArray(state[key]) || !state[key].every((v: any) => Number.isInteger(v))) return false;
+  }
+  if (!Array.isArray(state.actions)) return false;
+  if (!["ban", "pick", "complete"].includes(state.phase)) return false;
+  if (!["blue", "red"].includes(state.currentTurn)) return false;
+  if (!Number.isInteger(state.turnNumber) || state.turnNumber < 0) return false;
+  // Config must be one of the known formats, not client-invented.
+  const cfg = state.config;
+  if (!cfg || !Object.values(DRAFT_FORMATS).some(
+    f => f.blueBans === cfg.blueBans && f.redBans === cfg.redBans && f.blueFirstPick === cfg.blueFirstPick
+  )) return false;
+  const sequence = generateDraftSequence(cfg);
+  if (state.turnNumber > sequence.length) return false;
+  const used = [...state.blueBans, ...state.redBans, ...state.bluePicks, ...state.redPicks];
+  if (new Set(used).size !== used.length) return false;
+  return true;
+}
+
 export async function POST(request: NextRequest) {
   try {
-    const body = await request.json();
+    let body: any;
+    try { body = await request.json(); }
+    catch { return NextResponse.json({ success: false, error: "Invalid JSON body" }, { status: 400 }); }
     const { action, format = 'classic', heroId, blueTeamHeroes, redTeamHeroes, state: incomingState } = body;
 
     // Load heroes data
@@ -59,14 +83,21 @@ export async function POST(request: NextRequest) {
 
       case 'pick':
       case 'ban': {
-        if (!incomingState) {
+        if (!isValidDraftState(incomingState)) {
           return NextResponse.json(
-            { success: false, error: "Draft state required for pick/ban action" },
+            { success: false, error: "Valid draft state required for pick/ban action" },
             { status: 400 }
           );
         }
 
-        if (!heroId) {
+        if (incomingState.phase !== action) {
+          return NextResponse.json(
+            { success: false, error: `Current phase is '${incomingState.phase}', not '${action}'` },
+            { status: 400 }
+          );
+        }
+
+        if (!Number.isInteger(heroId)) {
           return NextResponse.json(
             { success: false, error: "Hero ID required for pick/ban action" },
             { status: 400 }
@@ -125,9 +156,9 @@ export async function POST(request: NextRequest) {
       }
 
       case 'recommend': {
-        if (!incomingState) {
+        if (!isValidDraftState(incomingState)) {
           return NextResponse.json(
-            { success: false, error: "Draft state required for recommendations" },
+            { success: false, error: "Valid draft state required for recommendations" },
             { status: 400 }
           );
         }
@@ -157,6 +188,14 @@ export async function POST(request: NextRequest) {
           availableHeroesList,
           turn
         );
+
+        const availableNames = new Set(availableHeroesList.map(h => h.name.toLowerCase()));
+        if (recommendations) {
+          recommendations.banRecommendations = recommendations.banRecommendations.filter(
+            r => availableNames.has(r.heroName.toLowerCase()));
+          recommendations.pickRecommendations = recommendations.pickRecommendations.filter(
+            r => availableNames.has(r.heroName.toLowerCase()));
+        }
 
         return NextResponse.json({
           success: true,
@@ -218,14 +257,15 @@ function getBasicDraftRecommendations(
     return { banRecommendations: highPriorityBans, pickRecommendations: [] };
   } else {
     // Pick heroes that fill role gaps and counter enemy
-    const neededRoles = ['Tank', 'Support', 'Mage', 'Marksman', 'Assassin'].filter(
+    const neededRoles = ['Tank', 'Fighter', 'Support', 'Mage', 'Marksman', 'Assassin'].filter(
       role => !teamRoles.includes(role)
     );
 
-    const pickRecommendations = availableHeroes
-      .filter(h => neededRoles.includes(h.role))
+    const pickRecommendations = neededRoles
+      .map(role => availableHeroes.find(h => h.role === role))
+      .filter(Boolean)
       .slice(0, 3)
-      .map(h => ({
+      .map((h: any) => ({
         heroName: h.name,
         role: h.role,
         confidence: 0.8,

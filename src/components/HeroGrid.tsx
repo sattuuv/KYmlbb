@@ -21,7 +21,9 @@ export default function HeroGrid({ selectedHeroes, onHeroSelect, onHeroesLoad }:
     const loadHeroes = async () => {
       try {
         const response = await fetch('/api/heroes')
+        if (!response.ok) throw new Error(`Heroes API ${response.status}`)
         const result: FrontendHeroesResult = await response.json()
+        if (!Array.isArray(result.data) || result.data.length === 0) throw new Error('Empty heroes payload')
         setHeroes(result.data)
         if (onHeroesLoad) {
           onHeroesLoad(result.data)
@@ -137,7 +139,8 @@ export default function HeroGrid({ selectedHeroes, onHeroSelect, onHeroesLoad }:
               </span>
             </div>
 
-            {/* Brain Stats: HP, Phys Def, Magic Def */}
+            {/* Brain Stats: only when real scraped stats exist (placeholder 2500/0/0 is not data) */}
+            {(hero.stats.physicalDef > 0 || hero.stats.magicDef > 0) && (
             <div className="grid grid-cols-3 gap-1 mt-2 pt-2 border-t border-gaming-border">
               <div className="text-center">
                 <Heart className="w-3 h-3 text-red-400 mx-auto" />
@@ -164,6 +167,7 @@ export default function HeroGrid({ selectedHeroes, onHeroSelect, onHeroesLoad }:
                 <span className="text-[10px] text-gray-400">{hero.stats.magicDef}</span>
               </div>
             </div>
+            )}
 
             {/* Tags */}
             {hero.tags && hero.tags.length > 0 && (

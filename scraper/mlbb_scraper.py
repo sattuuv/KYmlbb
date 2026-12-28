@@ -74,7 +74,12 @@ def fetch_html(url: str) -> str:
             try:
                 resp = _session.get(api_url, timeout=REQUEST_TIMEOUT)
                 resp.raise_for_status()
-                return resp.json()["parse"]["text"]
+                payload = resp.json()
+                if "error" in payload:
+                    raise RuntimeError(f"MediaWiki API error for {url}: {payload['error'].get('code', 'unknown')}")
+                return payload["parse"]["text"]
+            except RuntimeError:
+                raise  # deterministic API error; retrying cannot help
             except Exception as exc:
                 last_exc = exc
                 logger.warning("Attempt %d/%d failed fetching %s: %s", attempt, MAX_RETRIES, url, exc)
@@ -512,8 +517,9 @@ def scrape_all_heroes() -> List[Dict[str, Any]]:
         if details:
             heroes.append(details)
         else:
-            # Fallback: add basic hero entry
+            # Fallback: add basic hero entry (marked; validation rejects mass fallback)
             heroes.append({
+                "_detailFallback": True,
                 "heroId": hero["heroId"],
                 "name": hero["name"],
                 "title": hero.get("title", ""),
@@ -682,6 +688,17 @@ def scrape_items() -> List[Dict[str, Any]]:
             })
             item_id_counter += 1
 
+    seen_names = set()
+    deduped = []
+    for item in items:
+        key = item["name"].lower()
+        if key in seen_names:
+            continue
+        seen_names.add(key)
+        item["itemId"] = len(deduped) + 1
+        deduped.append(item)
+    items = deduped
+
     # Fallback: Add known key items if scraping produced nothing
     if not items:
         logger.warning("No items scraped from wiki; using built-in item data as fallback.")
@@ -778,9 +795,21 @@ def main():
         junk = {"history", "official server", "advanced server", "marksman", "fighter",
                 "assassin", "mage", "tank", "support", "gold lane", "exp lane", "jungle"}
         names = [h["name"].lower() for h in heroes]
-        if len(heroes) < 100 or len(set(names)) != len(names) or junk.intersection(names):
-            logger.error("Validation failed (%d heroes, junk=%s); keeping previous data",
-                         len(heroes), sorted(junk.intersection(names)))
+        fallback_count = sum(1 for h in heroes if h.pop("_detailFallback", False))
+        missing_images = sum(1 for h in heroes if not h.get("imageUrl"))
+        role_counts = {}
+        for h in heroes:
+            role_counts[h.get("role", "")] = role_counts.get(h.get("role", ""), 0) + 1
+        dominant_role = max(role_counts.values()) if role_counts else 0
+        problems = []
+        if len(heroes) < 100: problems.append(f"only {len(heroes)} heroes")
+        if len(set(names)) != len(names): problems.append("duplicate names")
+        if junk.intersection(names): problems.append(f"junk names {sorted(junk.intersection(names))}")
+        if fallback_count > len(heroes) * 0.2: problems.append(f"{fallback_count} detail-fallback heroes (>20%)")
+        if missing_images > len(heroes) * 0.1: problems.append(f"{missing_images} heroes missing imageUrl (>10%)")
+        if dominant_role > len(heroes) * 0.6: problems.append(f"one role dominates ({dominant_role}/{len(heroes)})")
+        if problems:
+            logger.error("Validation failed (%s); keeping previous data", "; ".join(problems))
             sys.exit(1)
         save_json(heroes, output_dir / "heroes.json")
         logger.info("Hero scrape complete: %d heroes", len(heroes))

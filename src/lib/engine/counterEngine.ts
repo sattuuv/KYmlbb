@@ -42,6 +42,7 @@ export interface CounterResult {
     name: string;
     role: string;
   }>;
+  unknownHeroes: string[];
   heroCounters: CounterScore[];
   sameRoleCounters: CounterScore[]; // Counters from same role as enemy heroes
   itemRecommendations: ItemRecommendation[];
@@ -108,11 +109,13 @@ function scoreRoleAdvantage(hero: IHero, enemies: IHero[]): number {
 
 function scoreDamageTypeEdge(hero: IHero, enemies: IHero[]): number {
   if (enemies.length === 0) return 0;
+  // Enemy team stacking one damage type builds defense against that type,
+  // so a hero dealing the OTHER type exploits the gap (LOGIC.md: resist vs
+  // exploit enemy damage). Do not subtract a mirrored "defense" term: the
+  // matrix is symmetric, so that cancelled the edge to exactly 0 always.
   let total = 0;
   for (const enemy of enemies) {
-    const attackEdge = DAMAGE_MATRIX[hero.damageType]?.[enemy.damageType] ?? 0;
-    const defenseEdge = -(DAMAGE_MATRIX[enemy.damageType]?.[hero.damageType] ?? 0);
-    total += attackEdge + defenseEdge;
+    total += DAMAGE_MATRIX[hero.damageType]?.[enemy.damageType] ?? 0;
   }
   return total / enemies.length;
 }
@@ -182,8 +185,11 @@ function scoreItems(enemies: IHero[]): ItemRecommendation[] {
   const enemyPlayStyles = enemies.map(e => e.playStyle);
   const enemyTags = enemies.flatMap(e => e.tags);
 
-  const isPhysicalHeavy = enemyDamageTypes.filter(d => d === "physical").length >= 3;
-  const isMagicHeavy = enemyDamageTypes.filter(d => d === "magic").length >= 3;
+  // Proportion-based so 1-2 hero selections are judged fairly too
+  // (absolute >=3 could never trigger for a single selected enemy).
+  const heavyThreshold = Math.max(2, Math.ceil(enemies.length * 0.6));
+  const isPhysicalHeavy = enemyDamageTypes.filter(d => d === "physical").length >= heavyThreshold;
+  const isMagicHeavy = enemyDamageTypes.filter(d => d === "magic").length >= heavyThreshold;
   const hasHealers = enemyTags.includes("heal");
   const hasHighCC = enemies.filter(e => e.crowdControl === "hard").length >= 2;
   const hasBurst = enemyPlayStyles.filter(s => s === "burst").length >= 2;
@@ -224,7 +230,7 @@ function scoreItems(enemies: IHero[]): ItemRecommendation[] {
   const ctx = { isPhysicalHeavy, isMagicHeavy, hasHealers, hasHighCC, hasBurst, hasAutoAttackers, hasSustain };
   for (const item of ITEM_KNOWLEDGE_BASE) {
     const result = item.scoreFn(ctx);
-    if (result.score > 0) recommendations.push({ itemId: 0, itemName: item.name, score: result.score, reason: result.reason, tags: item.tags });
+    if (result.score >= 60) recommendations.push({ itemId: 0, itemName: item.name, score: result.score, reason: result.reason, tags: item.tags });
   }
   recommendations.sort((a, b) => b.score - a.score);
   return recommendations.slice(0, 3);
@@ -335,6 +341,7 @@ export async function analyzeEnemyTeam(enemyHeroNames: string[], allHeroes?: IHe
     heroCounters: topCounters,
     sameRoleCounters: sameRoleCounters.slice(0, 5), // Return up to 5 same-role counters
     itemRecommendations,
+    unknownHeroes,
     analysis: teamAnalysis,
   };
 }
