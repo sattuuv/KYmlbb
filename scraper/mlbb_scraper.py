@@ -81,10 +81,12 @@ def fetch_html(url: str) -> str:
             except RuntimeError:
                 raise  # deterministic API error; retrying cannot help
             except Exception as exc:
+                if getattr(getattr(exc, "response", None), "status_code", None) == 403:
+                    raise RuntimeError(f"403 blocked fetching {url}; not retrying") from exc
                 last_exc = exc
                 logger.warning("Attempt %d/%d failed fetching %s: %s", attempt, MAX_RETRIES, url, exc)
                 if attempt < MAX_RETRIES:
-                    time.sleep(RETRY_BACKOFF ** attempt)
+                    time.sleep(min(2 ** attempt, 15))
         raise RuntimeError(f"Failed to fetch {url} after {MAX_RETRIES} attempts") from last_exc
     resp = _session.get(url, timeout=REQUEST_TIMEOUT)
     resp.raise_for_status()
@@ -337,8 +339,12 @@ def scrape_hero_list() -> List[Dict[str, Any]]:
         role = next((ROLE_MAP[r.lower()] for r in roles if r.lower() in ROLE_MAP), "")
         specialties = [safe_get_text(a) for a in cells[5].find_all("a")]
         seen.add(name.lower())
+        # heroId = wiki "Hero order" column, NOT row position: one skipped/
+        # broken row must not shift every later hero's id.
+        order_text = safe_get_text(cells[3]) if len(cells) > 3 else ""
+        hero_id = int(order_text) if order_text.isdigit() else len(heroes) + 1
         heroes.append({
-            "heroId": len(heroes) + 1,
+            "heroId": hero_id,
             "name": name,
             "title": title,
             "imageUrl": image_url,
@@ -766,6 +772,28 @@ def _get_fallback_items() -> List[Dict[str, Any]]:
 # Main entry point
 # ---------------------------------------------------------------------------
 
+def validate_against_previous(heroes: List[Dict[str, Any]],
+                              previous: List[Dict[str, Any]]) -> List[str]:
+    """Guard against wiki vandalism / partial scrape silently replacing good
+    data (e.g. Lolita renamed on the wiki, roster shrinking). Pure additions
+    (new hero release) pass; any vanished name blocks the sync for a human
+    to check — a real in-game rename is rare, vandalism is not."""
+    problems = []
+    if not previous:
+        return problems
+    new_names = {h.get("name", "").lower() for h in heroes}
+    vanished = sorted(h.get("name", "") for h in previous
+                      if h.get("name", "").lower() not in new_names)
+    if vanished:
+        problems.append(f"heroes vanished vs previous data: {vanished}")
+    if len(heroes) < len(previous):
+        problems.append(f"roster shrank {len(previous)} -> {len(heroes)}")
+    ids = [h.get("heroId") for h in heroes if h.get("heroId") is not None]
+    if len(ids) == len(heroes) and len(set(ids)) != len(ids):
+        problems.append("duplicate heroIds")
+    return problems
+
+
 def save_json(data: Any, filepath: Path):
     """Save data as JSON."""
     filepath.parent.mkdir(parents=True, exist_ok=True)
@@ -808,6 +836,14 @@ def main():
         if fallback_count > len(heroes) * 0.2: problems.append(f"{fallback_count} detail-fallback heroes (>20%)")
         if missing_images > len(heroes) * 0.1: problems.append(f"{missing_images} heroes missing imageUrl (>10%)")
         if dominant_role > len(heroes) * 0.6: problems.append(f"one role dominates ({dominant_role}/{len(heroes)})")
+        prev_path = output_dir / "heroes.json"
+        if prev_path.exists():
+            try:
+                previous = json.loads(prev_path.read_text(encoding="utf-8"))
+                if isinstance(previous, list):
+                    problems += validate_against_previous(heroes, previous)
+            except Exception as exc:
+                logger.warning("Could not read previous heroes.json (%s); skipping diff guard", exc)
         if problems:
             logger.error("Validation failed (%s); keeping previous data", "; ".join(problems))
             sys.exit(1)
@@ -820,10 +856,15 @@ def main():
         logger.info("=" * 60)
         items = scrape_items()
         if len(items) < 10:
-            logger.error("Item validation failed (%d items); keeping previous data", len(items))
-            sys.exit(1)
-        save_json(items, output_dir / "items.json")
-        logger.info("Item scrape complete: %d items", len(items))
+            # Items are not even imported by the app (counter items are
+            # hardcoded); a broken items scrape must NOT kill the heroes
+            # sync — previously this exit(1) failed the whole workflow
+            # step, so fresh heroes were never committed.
+            logger.error("Item validation failed (%d items); keeping previous items, heroes sync continues", len(items))
+            items = None
+        if items is not None:
+            save_json(items, output_dir / "items.json")
+            logger.info("Item scrape complete: %d items", len(items))
 
     logger.info("All done! Output saved to %s", output_dir.resolve())
 
